@@ -1,0 +1,52 @@
+{
+ "experiment": "T2_8b_recall",
+ "seed": 16,
+ "seconds": 5.918582439422607,
+ "rows": [
+  {
+   "cond": "Type II",
+   "metric": "success_rate",
+   "value": 1.0
+  },
+  {
+   "cond": "Type II",
+   "metric": "memory_error",
+   "value": 1.2197163460812679
+  },
+  {
+   "cond": "Type II",
+   "metric": "approach_when_sated",
+   "value": -0.0676403256065794
+  },
+  {
+   "cond": "Type II, memory erased",
+   "metric": "success_rate",
+   "value": 0.0
+  },
+  {
+   "cond": "Type II, memory erased",
+   "metric": "memory_error",
+   "value": 35.51693890326875
+  },
+  {
+   "cond": "Type II, memory erased",
+   "metric": "approach_when_sated",
+   "value": -0.0676403256065794
+  },
+  {
+   "cond": "Type I",
+   "metric": "success_rate",
+   "value": 0.0
+  },
+  {
+   "cond": "Type I",
+   "metric": "memory_error",
+   "value": 33.873181011236156
+  },
+  {
+   "cond": "Type I",
+   "metric": "approach_when_sated",
+   "value": -0.03542239746181908
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "experiment": "T2_8e_internal_rep",
+ "seed": 4,
+ "seconds": 14.915807485580444,
+ "rows": [
+  {
+   "cond": "sigma_pi=0.0",
+   "metric": "memory_error",
+   "value": 1.2129631272288428
+  },
+  {
+   "cond": "sigma_pi=0.0",
+   "metric": "belief_drift",
+   "value": 0.0
+  },
+  {
+   "cond": "sigma_pi=0.0",
+   "metric": "corr_error_vs_drift",
+   "value": null
+  },
+  {
+   "cond": "sigma_pi=0.05",
+   "metric": "memory_error",
+   "value": 1.1217193231484122
+  },
+  {
+   "cond": "sigma_pi=0.05",
+   "metric": "belief_drift",
+   "value": 0.8332979656983723
+  },
+  {
+   "cond": "sigma_pi=0.05",
+   "metric": "corr_error_vs_drift",
+   "value": -0.3765100884207019
+  },
+  {
+   "cond": "sigma_pi=0.1",
+   "metric": "memory_error",
+   "value": 1.4782175178661272
+  },
+  {
+   "cond": "sigma_pi=0.1",
+   "metric": "belief_drift",
+   "value": 1.5464559855915208
+  },
+  {
+   "cond": "sigma_pi=0.1",
+   "metric": "corr_error_vs_drift",
+   "value": 0.11196857427759016
+  },
+  {
+   "cond": "sigma_pi=0.2",
+   "metric": "memory_error",
+   "value": 3.3305683388230483
+  },
+  {
+   "cond": "sigma_pi=0.2",
+   "metric": "belief_drift",
+   "value": 3.794162905945514
+  },
+  {
+   "cond": "sigma_pi=0.2",
+   "metric": "corr_error_vs_drift",
+   "value": 0.5456942278310201
+  },
+  {
+   "cond": "sigma_pi=0.4",
+   "metric": "memory_error",
+   "value": 6.478728477950235
+  },
+  {
+   "cond": "sigma_pi=0.4",
+   "metric": "belief_drift",
+   "value": 7.127137820457393
+  },
+  {
+   "cond": "sigma_pi=0.4",
+   "metric": "corr_error_vs_drift",
+   "value": 0.6522291000815204
+  }
+ ]
+}

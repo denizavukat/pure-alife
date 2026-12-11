@@ -1,0 +1,121 @@
+experiment,seed,cond,metric,value
+T3_D1_dependence,0,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,0,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,0,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,0,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,0,(b) norm (Type III),newbie_norm_n,0.7957632237882902
+T3_D1_dependence,0,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,1,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,1,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,1,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,1,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,1,(b) norm (Type III),newbie_norm_n,0.7957632237885567
+T3_D1_dependence,1,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,2,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,2,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,2,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,2,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,2,(b) norm (Type III),newbie_norm_n,0.7957632237881879
+T3_D1_dependence,2,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,3,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,3,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,3,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,3,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,3,(b) norm (Type III),newbie_norm_n,0.7957632237876759
+T3_D1_dependence,3,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,4,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,4,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,4,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,4,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,4,(b) norm (Type III),newbie_norm_n,0.7957632237883819
+T3_D1_dependence,4,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,5,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,5,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,5,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,5,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,5,(b) norm (Type III),newbie_norm_n,0.795763223787959
+T3_D1_dependence,5,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,6,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,6,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,6,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,6,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,6,(b) norm (Type III),newbie_norm_n,0.7957632237885208
+T3_D1_dependence,6,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,7,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,7,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,7,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,7,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,7,(b) norm (Type III),newbie_norm_n,0.7957632237885169
+T3_D1_dependence,7,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,8,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,8,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,8,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,8,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,8,(b) norm (Type III),newbie_norm_n,0.7957632237884118
+T3_D1_dependence,8,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,9,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,9,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,9,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,9,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,9,(b) norm (Type III),newbie_norm_n,0.7957632237879286
+T3_D1_dependence,9,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,10,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,10,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,10,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,10,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,10,(b) norm (Type III),newbie_norm_n,0.7957632237882396
+T3_D1_dependence,10,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,11,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,11,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,11,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,11,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,11,(b) norm (Type III),newbie_norm_n,0.7957632237884626
+T3_D1_dependence,11,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,12,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,12,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,12,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,12,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,12,(b) norm (Type III),newbie_norm_n,0.7957632237883678
+T3_D1_dependence,12,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,13,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,13,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,13,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,13,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,13,(b) norm (Type III),newbie_norm_n,0.7957632237882518
+T3_D1_dependence,13,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,14,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,14,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,14,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,14,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,14,(b) norm (Type III),newbie_norm_n,0.7957632237877361
+T3_D1_dependence,14,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,15,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,15,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,15,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,15,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,15,(b) norm (Type III),newbie_norm_n,0.7957632237881513
+T3_D1_dependence,15,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,16,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,16,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,16,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,16,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,16,(b) norm (Type III),newbie_norm_n,0.79576322378813
+T3_D1_dependence,16,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,17,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,17,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,17,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,17,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,17,(b) norm (Type III),newbie_norm_n,0.7957632237878808
+T3_D1_dependence,17,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,18,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,18,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,18,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,18,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,18,(b) norm (Type III),newbie_norm_n,0.7957632237878839
+T3_D1_dependence,18,(b) norm (Type III),newbie_w_danger_max,0.0
+T3_D1_dependence,19,(a) social learning (Type II),goal_kept_group_present,1.0
+T3_D1_dependence,19,(a) social learning (Type II),goal_kept_group_absent,1.0
+T3_D1_dependence,19,(b) norm (Type III),goal_kept_group_present,1.0
+T3_D1_dependence,19,(b) norm (Type III),goal_kept_group_absent,0.0
+T3_D1_dependence,19,(b) norm (Type III),newbie_norm_n,0.7957632237875923
+T3_D1_dependence,19,(b) norm (Type III),newbie_w_danger_max,0.0

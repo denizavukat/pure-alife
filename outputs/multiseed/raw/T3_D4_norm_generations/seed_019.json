@@ -1,0 +1,107 @@
+{
+ "experiment": "T3_D4_norm_generations",
+ "seed": 19,
+ "seconds": 223.04345607757568,
+ "rows": [
+  {
+   "cond": "Type II (personal memory only)",
+   "metric": "time_in_zone_after_founders",
+   "value": 0.2907666666666667
+  },
+  {
+   "cond": "Type II (personal memory only)",
+   "metric": "time_in_zone_400_1200",
+   "value": 0.30515238095238095
+  },
+  {
+   "cond": "Type II (personal memory only)",
+   "metric": "time_in_zone_1200_2400",
+   "value": 0.2830205128205128
+  },
+  {
+   "cond": "Type II (personal memory only)",
+   "metric": "final_norm_n",
+   "value": 0.0
+  },
+  {
+   "cond": "Type II (personal memory only)",
+   "metric": "t_last_founder_died",
+   "value": 399.99999999998585
+  },
+  {
+   "cond": "Type III, conformity c=0.05",
+   "metric": "time_in_zone_after_founders",
+   "value": 0.08058
+  },
+  {
+   "cond": "Type III, conformity c=0.05",
+   "metric": "time_in_zone_400_1200",
+   "value": 0.02101904761904762
+  },
+  {
+   "cond": "Type III, conformity c=0.05",
+   "metric": "time_in_zone_1200_2400",
+   "value": 0.11265128205128204
+  },
+  {
+   "cond": "Type III, conformity c=0.05",
+   "metric": "final_norm_n",
+   "value": 0.025995029928191703
+  },
+  {
+   "cond": "Type III, conformity c=0.05",
+   "metric": "t_last_founder_died",
+   "value": 399.99999999998585
+  },
+  {
+   "cond": "Type III, conformity c=0.3",
+   "metric": "time_in_zone_after_founders",
+   "value": 0.02673333333333333
+  },
+  {
+   "cond": "Type III, conformity c=0.3",
+   "metric": "time_in_zone_400_1200",
+   "value": 0.001438095238095238
+  },
+  {
+   "cond": "Type III, conformity c=0.3",
+   "metric": "time_in_zone_1200_2400",
+   "value": 0.04035384615384615
+  },
+  {
+   "cond": "Type III, conformity c=0.3",
+   "metric": "final_norm_n",
+   "value": 0.141915160627475
+  },
+  {
+   "cond": "Type III, conformity c=0.3",
+   "metric": "t_last_founder_died",
+   "value": 399.99999999998585
+  },
+  {
+   "cond": "Type III, conformity c=0.6",
+   "metric": "time_in_zone_after_founders",
+   "value": 0.010716666666666666
+  },
+  {
+   "cond": "Type III, conformity c=0.6",
+   "metric": "time_in_zone_400_1200",
+   "value": 0.005561904761904762
+  },
+  {
+   "cond": "Type III, conformity c=0.6",
+   "metric": "time_in_zone_1200_2400",
+   "value": 0.013492307692307692
+  },
+  {
+   "cond": "Type III, conformity c=0.6",
+   "metric": "final_norm_n",
+   "value": 0.1706179256464074
+  },
+  {
+   "cond": "Type III, conformity c=0.6",
+   "metric": "t_last_founder_died",
+   "value": 399.99999999998585
+  }
+ ]
+}

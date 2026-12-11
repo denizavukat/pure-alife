@@ -1,0 +1,112 @@
+{
+ "experiment": "T1_5c_horizon",
+ "seed": 10,
+ "seconds": 9.750822067260742,
+ "rows": [
+  {
+   "cond": "k=0.01",
+   "metric": "tau",
+   "value": 356.40000000000003
+  },
+  {
+   "cond": "k=0.01",
+   "metric": "tau_upper_bound",
+   "value": 727.9004113358595
+  },
+  {
+   "cond": "k=0.01",
+   "metric": "tau_times_k",
+   "value": 3.5640000000000005
+  },
+  {
+   "cond": "k=0.015",
+   "metric": "tau",
+   "value": 257.40000000000003
+  },
+  {
+   "cond": "k=0.015",
+   "metric": "tau_upper_bound",
+   "value": 469.4464187008308
+  },
+  {
+   "cond": "k=0.015",
+   "metric": "tau_times_k",
+   "value": 3.861
+  },
+  {
+   "cond": "k=0.02",
+   "metric": "tau",
+   "value": 204.20000000000002
+  },
+  {
+   "cond": "k=0.02",
+   "metric": "tau_upper_bound",
+   "value": 343.9107722256221
+  },
+  {
+   "cond": "k=0.02",
+   "metric": "tau_times_k",
+   "value": 4.0840000000000005
+  },
+  {
+   "cond": "k=0.03",
+   "metric": "tau",
+   "value": 145.4
+  },
+  {
+   "cond": "k=0.03",
+   "metric": "tau_upper_bound",
+   "value": 219.3499737795875
+  },
+  {
+   "cond": "k=0.03",
+   "metric": "tau_times_k",
+   "value": 4.362
+  },
+  {
+   "cond": "k=0.05",
+   "metric": "tau",
+   "value": 93.4
+  },
+  {
+   "cond": "k=0.05",
+   "metric": "tau_upper_bound",
+   "value": 121.5050513003147
+  },
+  {
+   "cond": "k=0.05",
+   "metric": "tau_times_k",
+   "value": 4.670000000000001
+  },
+  {
+   "cond": "k=0.08",
+   "metric": "tau",
+   "value": 62.0
+  },
+  {
+   "cond": "k=0.08",
+   "metric": "tau_upper_bound",
+   "value": 68.30120436962753
+  },
+  {
+   "cond": "k=0.08",
+   "metric": "tau_times_k",
+   "value": 4.96
+  },
+  {
+   "cond": "fit",
+   "metric": "slope_tau_vs_1/k",
+   "value": 3.3559830009807112
+  },
+  {
+   "cond": "fit",
+   "metric": "intercept",
+   "value": 28.45580037049146
+  },
+  {
+   "cond": "fit",
+   "metric": "pearson_r",
+   "value": 0.9979162903948056
+  }
+ ]
+}

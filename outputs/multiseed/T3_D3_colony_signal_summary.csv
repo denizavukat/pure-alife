@@ -1,0 +1,13 @@
+experiment,cond,metric,n,mean,sd,median,min,max,n_seeds,sem,ci95_lo,ci95_hi
+T3_D3_colony_signal,proto-Type III (store signal),deliveries_per_agent_100t@deficit=0.0,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0
+T3_D3_colony_signal,proto-Type III (store signal),deliveries_per_agent_100t@deficit=0.25,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0
+T3_D3_colony_signal,proto-Type III (store signal),deliveries_per_agent_100t@deficit=0.5,20,0.050277777777777775,0.019536124716557034,0.05555555555555555,0.016666666666666666,0.08888888888888889,20,0.004368410288313534,0.041134695044337546,0.059420860511218004
+T3_D3_colony_signal,proto-Type III (store signal),deliveries_per_agent_100t@deficit=0.75,20,0.5338888888888889,0.018548708334994286,0.5388888888888889,0.4888888888888889,0.5611111111111111,20,0.004147617273186416,0.5252079259361097,0.5425698518416681
+T3_D3_colony_signal,proto-Type III (store signal),deliveries_per_agent_100t@deficit=1.0,20,0.7338888888888888,0.013355245153100537,0.7305555555555556,0.7055555555555556,0.7555555555555555,20,0.0029863236018507384,0.7276385135902153,0.7401392641875624
+T3_D3_colony_signal,proto-Type III (store signal),slope_deliveries_vs_deficit,20,0.8006666666666667,0.01629966295190419,0.8011111111111112,0.7666666666666669,0.828888888888889,20,0.0036447154370792653,0.7930382772568598,0.8082950560764737
+T3_D3_colony_signal,Type II (no signal),deliveries_per_agent_100t@deficit=0.0,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0
+T3_D3_colony_signal,Type II (no signal),deliveries_per_agent_100t@deficit=0.25,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0
+T3_D3_colony_signal,Type II (no signal),deliveries_per_agent_100t@deficit=0.5,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0
+T3_D3_colony_signal,Type II (no signal),deliveries_per_agent_100t@deficit=0.75,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0
+T3_D3_colony_signal,Type II (no signal),deliveries_per_agent_100t@deficit=1.0,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0
+T3_D3_colony_signal,Type II (no signal),slope_deliveries_vs_deficit,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0

@@ -2,4 +2,23 @@ __pycache__/
 .ipynb_checkpoints/
 .venv*/
 .DS_Store
-outputs/
+
+# notebook outputs are large and regenerable; keep only the multi-seed results
+outputs/*
+!outputs/multiseed/
+
+# the paper itself is not ours to publish
+ERDAMG-2.pdf
+
+# report: build files, scratch and old versions
+report_overleaf.zip
+report/_old/
+report/_word/
+report/*.aux
+report/*.log
+report/*.fls
+report/*.fdb_latexmk
+report/*.out
+report/*.toc
+report/*.synctex.gz
+~$*

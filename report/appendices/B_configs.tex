@@ -1,0 +1,105 @@
+\section{Configurations}
+\label{app:configs}
+
+This appendix lists every parameter. \Cref{tab:params} gives the model configuration; \cref{tab:cfg:t1,tab:cfg:t2,tab:cfg:t3} give the setup of each experiment. The code names (\texttt{DEFAULT\_CFG}, \texttt{CFG2}, \texttt{CFG3}) are the dictionaries in the model files; an experiment changes only the entries listed in its row. Time step $dt=0.2$ and grid $100\times100$ throughout.
+
+\subsection{Model configuration}
+\begin{table}[!htb]
+\centering\footnotesize
+\caption{Parameters. \TI\ defaults (\texttt{DEFAULT\_CFG}); \TII\ overrides them as listed (\texttt{CFG2}); \TIII\ adds the social shell (\texttt{CFG3}, values of the $N=30$ notebook).}
+\label{tab:params}
+\begin{tabular}{@{}llll@{}}
+\toprule
+Symbol & Meaning & \TI & \TII \\
+\midrule
+$D$ & odour diffusion & 1.0 & 1.0 \\
+$k$ & odour decay & 0.005 & 0.005 \\
+$v_0$ & speed & 0.5 & 0.5 \\
+$\sigma_\theta$ & heading noise & 0.3 & 0.15 \\
+$g_{\mathrm{th}}$ & sensing threshold & $10^{-4}$ & $10^{-4}$ \\
+$m$ & metabolism & 0.01 & 0.002 \\
+$\delta$ & danger damage & 0.5 & 0.05 \\
+$E_0$ / $E_{\max}$ & initial / max energy & 1.0 / 2.0 & 2.0 / 2.0 \\
+$\eta_f,\eta_d$ & Hebbian learning rates & -- & 0.5, 0.5 \\
+$\lambda_w$ & weight forgetting & -- & 0.001 \\
+$\eta_c,\lambda_c$ & cell--cell learning / forgetting & -- & 0.05, 0.001 \\
+$\alpha,\gamma,\kappa,\varepsilon$ & decision weights & -- & 1, 20, 15, 1 \\
+$R,\ \sigma_p$ & map range, place width & -- & 45, $0.6\times$spacing \\
+$\sigma_\pi$ & path-integration noise & -- & 0 \\
+\bottomrule
+\end{tabular}
+\vspace{6pt}
+
+\begin{tabular}{@{}lll@{\hspace{2em}}lll@{}}
+\toprule
+Symbol & Meaning & Value & Symbol & Meaning & Value \\
+\midrule
+$N$ & agents & 30 & $\eta_n$ & norm from harm & 0.5 \\
+$r_{\mathrm{enc}}$ & encounter radius & 8 & $c$ & conformity & 0.3 \\
+$r_{\mathrm{perc}}$ & perception radius & 15 & $c_{\mathrm{up}}$ & old-from-young factor & 0.1 \\
+$K$ & ``recently met'' window & 100 & $\lambda_n$ & norm decay & 0.0005 \\
+cooldown & between encounters & 10 & $\eta_s$ & sanction & 0.3 \\
+$\eta_D, T_c$ & dominance rate, temperature & 0.3, 0.15 & $\kappa_s$ & norm push & 10 \\
+$\eta_P$ & prestige rate & 0.3 & $\kappa_{\mathrm{col}}$ & colony signal weight & 2 \\
+$\lambda_R$ & relation decay & 0.002 & & colony signal decay & 0.01 \\
+$\beta$ & social drive gain & 3 & & lifespan & $\infty$ (D4: 400) \\
+$b_0$ & baseline contribution & 1 & & nest at & (50, 50) \\
+\bottomrule
+\end{tabular}
+\end{table}
+\note{\texttt{mgcf\_type3.py} currently sets $r_{\mathrm{enc}}=30$, $r_{\mathrm{perc}}=35$; these were used only in the aware-society variant (\cref{app:aware}). The main results use 8 and 15, as in the $N=30$ notebook.}
+
+\subsection{Experiment configurations}
+The ``min/seed'' column is the mean wall-clock time of one seed on one core, averaged over the laptop and the server.
+
+\begin{table}[!htb]
+\centering\scriptsize
+\caption{\TI\ experiments (\texttt{multiseed/exp\_type1.py}).}
+\label{tab:cfg:t1}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.6cm} r@{}}
+\toprule
+ID & Config changes & Protocol & Varies with seed & min/seed \\
+\midrule
+5c & \texttt{v0=0.05}, \texttt{noise=0.2}; $k\in\{0.01, 0.015, 0.02,$ $0.03, 0.05, 0.08\}$ & 40 cells on a ring of radius 10--16 around the food; warm-up $\max(1.5/k,100)$; source off at $t_0=20$; run $t_0+8/k$ & start positions, heading noise & \res{meta/T1-5c-horizon/minutes-per-seed} \\
+5d & \texttt{metab=0.001}; $E_0\in\{0.3,0.6,1.0,1.5,2.0\}$ & food and danger zone (radius 8) at $(50,50)$; 40 cells at radius 20--30; 200 time units & start positions, heading noise & \res{meta/T1-5d-satiety/minutes-per-seed} \\
+5b & \texttt{noise=0} & cells at $(48,50)$ and $(3,3)$ for 500 steps; 200 test points (notebook only) & -- & -- \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htb]
+\centering\scriptsize
+\caption{\TII\ experiments (\texttt{multiseed/exp\_type2.py}). $S_0=(30,30)$, $A=(65,60)$.}
+\label{tab:cfg:t2}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.6cm} r@{}}
+\toprule
+ID & Config changes & Protocol & Varies with seed & min/seed \\
+\midrule
+8a & \texttt{noise=0} & teach food at $A$ (organism A); naive organism B; blackout; 200 random test points in $[10,90]^2$ & organism, test points & \res{meta/T2-8a-parts-vs-whole/minutes-per-seed} \\
+8b & -- & teach at $A$; blackout; 8 starts at distance 35; sated 40 t ($h=0$), then hungry 100 t ($h=1$); success radius 4 & organism, start angle, trial noise & \res{meta/T2-8b-recall/minutes-per-seed} \\
+8c & $\kappa\in\{0,5,15,30\}$; $h\in\{0,0.1,\dots,1\}$ & danger $B=(55,50)$, radius 8; one forced pass from $(20,50)$; food at $B$; 12 starts at distance 22 on the near half-circle; 80 t & organism, start angles ($\pm0.15$ rad), trial noise & \res{meta/T2-8c-conflict/minutes-per-seed} \\
+8c-ext & $\kappa=15$, $h=0.6$; $\lambda_w\in\{0.002,0.004,0.008\}$ & as 8c, danger deactivated; 4 starts; up to 2000 t & as 8c & \res{meta/T2-8c-extinction/minutes-per-seed} \\
+8d & $k$-scan: $k\in\{0.005,0.01,0.02\}$, \texttt{metab=0}, $\lambda_w=0.002$; $\lambda_w$-scan: $\{0.001,0.002,0.004,0.008\}$ & food $(60,55)$, trained from $(30,30)$; source off at $t=0$; 14 delays $\Delta$ from 0 to 3200 (0, 25, 50, 100, 150, 200, 300, 400, 600, 800, 1200, 1600, 2400, 3200); 8 starts at distance 20; 80 t hungry; success radius 4 & organism, start angle, trial noise & \res{meta/T2-8d-horizon/minutes-per-seed} \\
+8d-ctrl & as 8d $k$-scan & as 8d, run with the food at $(60,55)$ and at $(50,50)$; full success curves and the distance between the odour maximum and the food recorded at every $\Delta$ & as 8d & \res{meta/T2-8d-centred/minutes-per-seed} \\
+8e & $\sigma_\pi\in\{0,0.05,0.1,0.2,0.4\}$ & 8 organisms; teach at $A$; blackout; walk 30 units away; 120 t hungry; settle = mean of last 150 steps & organisms, walk-away angle & \res{meta/T2-8e-internal-rep/minutes-per-seed} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[!htb]
+\centering\scriptsize
+\caption{\TIII\ experiments (\texttt{multiseed/exp\_type3.py}), $N=30$, \texttt{enc\_r=8}, \texttt{perc\_r=15}.}
+\label{tab:cfg:t3}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{2.6cm} r@{}}
+\toprule
+ID & Config changes & Protocol & Varies with seed & min/seed \\
+\midrule
+D1 & (a) none; (b) \texttt{mode='prestige'}, zone $(70,50)$ r=8 & (a) tutor and novice, 80 t following; blackout; 8 starts at distance 20 from the nest; 120 t. (b) society 200 t with founders $n=1$; newborn replaces agent 0; 250 t; 12 trials of 60 t at $h=0.7$ just outside the zone & tutor/novice, society, trial noise & \res{meta/T3-D1-dependence/minutes-per-seed} \\
+D2 & mode $\in$ \{dominance, prestige, combined, off\} & abundance world; $h=0$ for all; 1000 t; measures averaged over $t>500$ & society & \res{meta/T3-D2-abundance/minutes-per-seed} \\
+D3 & \texttt{mode='off'}; \texttt{kappa\_col} $\in\{2,0\}$ & demo world; $h=0$; store clamped at deficit $\{0,0.25,0.5,0.75,1\}$; 600 t & society & \res{meta/T3-D3-colony-signal/minutes-per-seed} \\
+D4 & \texttt{lifespan=400}; combined with \texttt{conform} $\in\{0.05,0.3,0.6\}$; \TII: \texttt{mode='off'}, \texttt{conform=0}, \texttt{kappa\_s=0} & zone world with danger; founders walked through the zone ($n=1$); danger removed; 2400 t; recorded every 100 t & society & \res{meta/T3-D4-norm-generations/minutes-per-seed} \\
+D5 & mode $\in$ \{dominance, prestige, combined\} & demo world; 1000 t; then 3 arms $\times$ 6 repetitions of 150 t & society, repetition noise, removed agents & \res{meta/T3-D5-where-hierarchy/minutes-per-seed} \\
+D6 & \texttt{mode='combined'}; flags \texttt{no\_pi}, \texttt{no\_social\_memory} & abundance world; $h=0$; 1000 t; averages over $t>250$ & society & \res{meta/T3-D6-needs-typeII/minutes-per-seed} \\
+\bottomrule
+\end{tabularx}
+\end{table}

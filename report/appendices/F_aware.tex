@@ -1,0 +1,30 @@
+\section{A society with global rank information}
+\label{app:aware}
+
+In the main model, an agent knows only its relations with the agents it has met. The variant \texttt{type3\_complicated} (``aware society'') instead broadcasts the global status table to everyone, optionally with a delay and noise. It also changes the social rules:
+\begin{itemize}
+  \item agents contest only those within a rank window $W$;
+  \item agents may harm those far below them (probability $p_{\mathrm{harm}}$);
+  \item agents avoid those far above them.
+\end{itemize}
+
+\paragraph{Caveat on comparability.} The variant was run with $N=10$ and with the encounter and perception radii of the current module ($r_{\mathrm{enc}}=30$, $r_{\mathrm{perc}}=35$), whereas the main model uses 8 and 15. Its local-versus-global comparison is internally consistent, because both arms use the same radii. Its absolute values are not comparable with \cref{sec:typeIII}.
+
+\paragraph{Results (single seed).}
+\begin{itemize}
+  \item \textbf{Local vs.\ global.} Global information makes the dominance hierarchy steeper (Gini 0.18 $\to$ 0.28) and slightly more stable (\cref{fig:app:aware}a).
+  \item \textbf{Harm towards subordinates.} Harm towards those far below appears only when the contestable rank window is narrow. With $W=1$, 496 harm events and 19 starvation deaths occur (\cref{fig:app:aware}b,c).
+  \item \textbf{Information quality.} Delay and noise in the broadcast table reduce linearity (\cref{fig:app:aware}d).
+  \item \textbf{Collective dependence.} The D1 criterion still separates the two cases: a goal tied to the live broadcast vanishes when the broadcast stops (0.63 $\to$ 0), while a memorised copy persists (0.67 $\to$ 0.67).
+  \item \textbf{Abundance.} The fraction of agents with a positive social drive rises from 0.40--0.59 (local) to 0.9 (global) for dominance and combined.
+\end{itemize}
+
+\begin{figure}[h]
+\centering
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{t3c_local_vs_global.png}\caption{local vs.\ global}\end{subfigure}\hfill
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{t3c_harm.png}\caption{harm probability}\end{subfigure}\\[4pt]
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{t3c_window.png}\caption{contestable rank window}\end{subfigure}\hfill
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{t3c_info.png}\caption{information delay and noise}\end{subfigure}
+\caption{Aware-society variant ($N=10$). \note{Notebook figures, Turkish labels.}}
+\label{fig:app:aware}
+\end{figure}

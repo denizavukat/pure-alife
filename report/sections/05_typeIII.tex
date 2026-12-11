@@ -1,0 +1,148 @@
+\section{\TIII\ experiments}
+\label{sec:typeIII}
+
+Notebook: \texttt{type3\_n30\_simulation\_2.ipynb}. All experiments use $N=30$ agents; the nest is at $(50,50)$. The same experiments with $N=10$ are compared in \cref{app:scale}. Worlds used:
+\begin{itemize}
+  \item \emph{demo world}: 4 food sources around the nest;
+  \item \emph{abundance world}: 8 food sources in a ring of radius 25 around the nest;
+  \item \emph{zone world}: food in a marked zone at $(70,50)$, closest to the nest, plus 2 other sources.
+\end{itemize}
+
+\subsection{D1: Does the goal need the group?}
+\begin{card}
+\item[Question] The paper's criterion for \TIII\ (A.4): the target needs the collective to keep existing, not just to be acquired. Does the model separate \TIII\ from socially learned \TII\ goals?
+\item[Setup] Two cases, each tested with the group present and with the group absent.
+  \begin{itemize}
+    \item \emph{(a) Social learning.} A novice follows a tutor to food for 80 time units, which writes the location into its own weights. Then a blackout. The novice starts at 8 points 20 units from the nest and searches hungry, with the tutor present or absent.
+    \item \emph{(b) Norm.} Prestige society in the zone world; the founders disapprove of the zone ($n=1$). After 200 time units, one agent is replaced by a newborn that acquires the norm only through encounters over 250 time units. The newborn is then placed just outside the zone (12 directions) with hunger 0.7, with the others standing nearby or removed.
+  \end{itemize}
+\item[Measure] Fraction of trials in which the goal is kept: (a) reaching the food; (b) \emph{not} entering the zone.
+\item[Result] See \cref{fig:t3}a.
+  \begin{itemize}
+    \item (a) Kept with the group present (\res{T3-D1-dependence/a-social-learning-Type-II/goal-kept-group-present}) and absent (\res{T3-D1-dependence/a-social-learning-Type-II/goal-kept-group-absent}).
+    \item (b) The newborn reached $n=$\,\res{T3-D1-dependence/b-norm-Type-III/newbie-norm-n} with no danger memory of its own (\res{T3-D1-dependence/b-norm-Type-III/newbie-w-danger-max}). It kept the norm with the group present (\res{T3-D1-dependence/b-norm-Type-III/goal-kept-group-present}) but not without it (\res{T3-D1-dependence/b-norm-Type-III/goal-kept-group-absent}).
+  \end{itemize}
+\item[Note] Part (b) is partly built in, since the norm pushes through the disapproval of visible agents. The informative part is the contrast with (a), which uses the same agents. All outcomes, including the newborn's norm value, are identical in every seed, so in this protocol the result does not depend on the random state. The 20 seeds therefore confirm robustness but add no spread. \todo{check why the newborn's encounter history is the same in every seed.}
+\end{card}
+
+\begin{figure}[!tbp]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=3 by 2, horizontal sep=1.5cm, vertical sep=2.1cm},
+  width=0.315\textwidth, height=0.31\textwidth, tick label style={font=\scriptsize},
+  label style={font=\small}, title style={font=\small}, legend style={font=\scriptsize, draw=none, fill=none},
+  error bars/error bar style={thin}, unbounded coords=jump]
+\nextgroupplot[title={(a) D1 group dependence}, ybar, bar width=9pt, ymin=0, ymax=1.55, ytick={0,0.5,1}, ylabel={goal kept},
+  xtick=data, xticklabels={social learning, norm}, enlarge x limits=0.5, legend pos=north east, legend columns=1, area legend]
+  \addplot[fill=cII!60, draw=cII] table[x=x, y=present]{data/t3_d1.dat}; \addlegendentry{group present}
+  \addplot[fill=cIII!60, draw=cIII] table[x=x, y=absent]{data/t3_d1.dat}; \addlegendentry{group absent}
+\nextgroupplot[title={(b) D2 abundance}, ybar, bar width=12pt, ymin=0, ylabel={social gradient $\langle G^+\rangle$},
+  xtick=data, xticklabels={off, dom., prest., comb.}, enlarge x limits=0.2]
+  \addplot[fill=cIII!60, draw=cIII, error bars/.cd, y dir=both, y explicit]
+    table[x=x, y=G, y error plus=G_ep, y error minus=G_em]{data/t3_d2.dat};
+\nextgroupplot[title={(c) D3 colony signal}, xlabel={store deficit}, ylabel={deliveries / agent / 100\,t}, legend pos=north west, ymin=0]
+  \addplot[cIIIb, mark=*, mark size=1.5pt, error bars/.cd, y dir=both, y explicit]
+    table[x=deficit, y=III, y error plus=III_ep, y error minus=III_em]{data/t3_d3.dat}; \addlegendentry{proto-\TIII}
+  \addplot[cII, mark=square*, mark size=1.5pt, dashed] table[x=deficit, y=II]{data/t3_d3.dat}; \addlegendentry{\TII}
+\nextgroupplot[title={(d) D4 after founders died}, ybar, bar width=12pt, ymin=0, ylabel={time in zone},
+  xtick=data, xticklabels={II, $.05$, $.3$, $.6$}, xlabel={conformity $c$}, enlarge x limits=0.2]
+  \addplot[fill=cIII!60, draw=cIII, error bars/.cd, y dir=both, y explicit]
+    table[x=x, y=after, y error plus=after_ep, y error minus=after_em]{data/t3_d4.dat};
+\nextgroupplot[title={(e) D5 hierarchy location}, ybar, bar width=6pt, ymin=-0.3, ymax=1.75, ytick={0,0.5,1}, ylabel={Kendall $\tau$ to old rank},
+  xtick=data, xticklabels={dom., prest., comb.}, enlarge x limits=0.25, legend pos=north east, legend columns=1, area legend]
+  \addplot[fill=cI!50, draw=cI, error bars/.cd, y dir=both, y explicit] table[x=x, y=ctrl, y error plus=ctrl_ep, y error minus=ctrl_em]{data/t3_d5.dat}; \addlegendentry{control}
+  \addplot[fill=cII!60, draw=cII, error bars/.cd, y dir=both, y explicit] table[x=x, y=rm, y error plus=rm_ep, y error minus=rm_em]{data/t3_d5.dat}; \addlegendentry{remove agents}
+  \addplot[fill=cIII!60, draw=cIII, error bars/.cd, y dir=both, y explicit] table[x=x, y=erase, y error plus=erase_ep, y error minus=erase_em]{data/t3_d5.dat}; \addlegendentry{erase relations}
+\nextgroupplot[title={(f) D6 \TII\ capacities}, ybar, bar width=12pt, ymin=0, ylabel={social drive},
+  xtick=data, xticklabels={full, no PI, no SM, none}, x tick label style={font=\tiny}, enlarge x limits=0.2]
+  \addplot[fill=cIIIc!60, draw=cIIIc, error bars/.cd, y dir=both, y explicit]
+    table[x=x, y=drive, y error plus=drive_ep, y error minus=drive_em]{data/t3_d6.dat};
+\end{groupplot}
+\end{tikzpicture}
+\caption{\TIII\ results ($N=30$). PI: path integration; SM: social memory. Error bars: 95\% CI over seeds.}
+\label{fig:t3}
+\end{figure}
+
+\subsection{D2: Social gradients under abundance}
+\begin{card}
+\item[Question] Does the social system keep generating gradients when every biological need is met (paper \S3.4, ``endogenous gradient proliferation'')?
+\item[Setup] Abundance world; hunger of all agents clamped at 0. 1000 time units for each mode: \texttt{dominance}, \texttt{prestige}, \texttt{combined}, and \texttt{off} (a \TII\ group with no social layer).
+\item[Measure] Mean positive social gradient $\langle G^+\rangle$ and status variance, averaged over the second half of the run.
+\item[Result] See \cref{fig:t3}b.
+  \begin{itemize}
+    \item \texttt{off}: \res{T3-D2-abundance/off/G-plus-late};
+    \item dominance: \resci{T3-D2-abundance/dominance/G-plus-late};
+    \item prestige: \resci{T3-D2-abundance/prestige/G-plus-late};
+    \item combined: \resci{T3-D2-abundance/combined/G-plus-late}.
+  \end{itemize}
+  The status variance stays positive in all social modes.
+\item[Note] Prestige alone produces status differences but a very small perceived gradient.
+\end{card}
+
+\subsection{D3: Colony signal overrides satiety}
+\begin{card}
+\item[Question] The paper's ant example (\S4.4): does a sated individual forage because the colony signals a deficit?
+\item[Setup] Relational layer off; all agents sated. The nest store is clamped at deficit $\in\{0,0.25,0.5,0.75,1\}$ for 600 time units. Control: agents that cannot sense the store ($\kappa_{\mathrm{col}}=0$).
+\item[Measure] Deliveries per agent per 100 time units; slope against the deficit.
+\item[Result] Deliveries rise with the deficit (slope \resci{T3-D3-colony-signal/proto-Type-III-store-signal/slope-deliveries-vs-deficit}). Agents without the signal make no deliveries (slope \res{T3-D3-colony-signal/Type-II-no-signal/slope-deliveries-vs-deficit}) (\cref{fig:t3}c).
+\end{card}
+
+\subsection{D4: A norm across generations}
+\begin{card}
+\item[Question] Can a socially held target outlast every individual who acquired it first-hand (paper A.4, A.6)?
+\item[Setup] Zone world, combined mode, lifespan 400 with ages spread at the start. Every founder is walked through the zone while it is still dangerous and learns to avoid it ($n=1$). The danger is then removed; the zone holds the food closest to the nest. Dead agents are replaced by newborns with empty memory, so after $t\approx$\,\res{T3-D4-norm-generations/Type-II-personal-memory-only/t-last-founder-died} nobody alive has been harmed. Run for 2400 time units (6 lifespans). Conditions:
+  \begin{itemize}
+    \item \TII: personal memory only, no norm transmission;
+    \item \TIII\ with conformity $c\in\{0.05,0.3,0.6\}$.
+  \end{itemize}
+\item[Measure] Fraction of agent-time spent in the zone after the last founder died; mean norm at the end.
+\item[Result] See \cref{fig:t3}d.
+  \begin{itemize}
+    \item \TII: \resci{T3-D4-norm-generations/Type-II-personal-memory-only/time-in-zone-after-founders}.
+    \item \TIII, $c=0.05$: \resci{T3-D4-norm-generations/Type-III-conformity-c-0-05/time-in-zone-after-founders};
+    \item \TIII, $c=0.3$: \resci{T3-D4-norm-generations/Type-III-conformity-c-0-3/time-in-zone-after-founders};
+    \item \TIII, $c=0.6$: \resci{T3-D4-norm-generations/Type-III-conformity-c-0-6/time-in-zone-after-founders}.
+  \end{itemize}
+  The avoidance is carried by agents who were never harmed.
+\item[Note] The norm slowly fades: the mean norm at $t=2400$ is \res{T3-D4-norm-generations/Type-III-conformity-c-0-3/final-norm-n} at $c=0.3$. At $c=0.05$, zone use rises from \res{T3-D4-norm-generations/Type-III-conformity-c-0-05/time-in-zone-400-1200} to \res{T3-D4-norm-generations/Type-III-conformity-c-0-05/time-in-zone-1200-2400} over the run. Long-lived, but not indefinite.
+\end{card}
+
+\subsection{D5: Where is the hierarchy stored?}
+\begin{card}
+\item[Question] Is status a property of the agents or of the relations between them (paper \S4.4, A.5)?
+\item[Setup] Demo world; a society runs for 1000 time units in each mode and its status ranking is recorded. Three arms, each run for 150 more time units with 6 repetitions:
+  \begin{itemize}
+    \item control: no change;
+    \item agent removal: 3 agents leave the group;
+    \item relation erasure: all agents stay, but all relations are reset.
+  \end{itemize}
+\item[Measure] Kendall's $\tau$ between the old and the new ranking of the agents present.
+\item[Result] See \cref{fig:t3}e. For dominance: control \res{T3-D5-where-hierarchy/dominance-control/kendall-tau}, removal \res{T3-D5-where-hierarchy/dominance-remove-3-agents/kendall-tau}, erasure \res{T3-D5-where-hierarchy/dominance-erase-relations/kendall-tau}. Prestige shows the same pattern (\res{T3-D5-where-hierarchy/prestige-control/kendall-tau}, \res{T3-D5-where-hierarchy/prestige-remove-3-agents/kendall-tau}, \res{T3-D5-where-hierarchy/prestige-erase-relations/kendall-tau}). Removing agents keeps the order; erasing relations destroys it although nobody is missing.
+\item[Note] In combined mode, the ranking is less stable even in the control arm (\res{T3-D5-where-hierarchy/combined-control/kendall-tau}). Under prestige, the effect of erasure varies strongly between seeds ($\tau=$\,\ressd{T3-D5-where-hierarchy/prestige-erase-relations/kendall-tau}, mean $\pm$ sd). In some societies the old order partly re-forms within 150 time units, probably because the same agents are again the ones who deliver: delivery depends on where an agent forages, not only on its relations. \todo{check this explanation on the seeds with high $\tau$.}
+\end{card}
+
+\subsection{D6: \TIII\ needs \TII\ capacities}
+\begin{card}
+\item[Question] Do social gradients require \TII\ organisms as their carriers (paper A.4, A.5)?
+\item[Setup] Abundance world, combined mode, all agents sated, 1000 time units. Four arms: full agents; no path integration (the estimate is fixed at the nest, so agents cannot find their way back); no social memory (agents do not remember whom they met); neither.
+\item[Measure] Total deliveries, $\langle G^+\rangle$, and the size of the social drive, averaged after $t=250$.
+\item[Result] See \cref{tab:d6} and \cref{fig:t3}f. Without path integration, deliveries stop. Without social memory, $G^+=0$ and the drive falls to its constant baseline. With neither, the drive collapses.
+\item[Note] The ``no path integration'' arm is partly built in.
+\end{card}
+
+\begin{table}[!htb]
+\centering\small
+\caption{D6: switching off \TII\ capacities of \TIII\ agents.}
+\label{tab:d6}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Agents & deliveries & $\langle G^+\rangle$ & social drive \\
+\midrule
+Full \TII & \res{T3-D6-needs-typeII/Full-Type-II-agents/deliveries-total} & \res{T3-D6-needs-typeII/Full-Type-II-agents/G-plus} & \res{T3-D6-needs-typeII/Full-Type-II-agents/social-drive} \\
+No path integration & \res{T3-D6-needs-typeII/No-path-integration/deliveries-total} & \res{T3-D6-needs-typeII/No-path-integration/G-plus} & \res{T3-D6-needs-typeII/No-path-integration/social-drive} \\
+No social memory & \res{T3-D6-needs-typeII/No-social-memory/deliveries-total} & \res{T3-D6-needs-typeII/No-social-memory/G-plus} & \res{T3-D6-needs-typeII/No-social-memory/social-drive} \\
+Neither & \res{T3-D6-needs-typeII/Neither/deliveries-total} & \res{T3-D6-needs-typeII/Neither/G-plus} & \res{T3-D6-needs-typeII/Neither/social-drive} \\
+\bottomrule
+\end{tabular}
+\end{table}
+

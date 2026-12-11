@@ -1,0 +1,60 @@
+\section{Runs and reproducibility}
+\label{app:runs}
+
+\subsection{Files}
+\begin{center}\footnotesize
+\begin{tabular}{@{}ll@{}}
+\toprule
+File & Content \\
+\midrule
+\texttt{mgcf\_common.py}, \texttt{mgcf\_type2.py}, \texttt{mgcf\_type3.py} & model code \\
+\texttt{type1\_simulation.ipynb} & \TI\ model and experiments 5a--5d \\
+\texttt{type2\_simulation.ipynb} & \TII\ model and experiments 8a--8g \\
+\texttt{type3\_n30\_simulation\_2.ipynb} & \TIII, $N=30$: demos, D1--D6 \\
+\texttt{type3\_n10\_simulation\_2.ipynb} & same with $N=10$ \\
+\texttt{type3\_complicated.ipynb} & aware-society variant \\
+\texttt{run\_multiseed.py}, \texttt{multiseed/} & multi-seed runner for the 14 headline experiments \\
+\texttt{outputs/multiseed/raw/<exp>/seed\_*.json} & one result file per (experiment, seed) \\
+\texttt{outputs/multiseed/summary\_all.csv} & mean, sd, 95\% CI per (experiment, condition, metric) \\
+\texttt{report/make\_numbers.py} & summary $\to$ \texttt{numbers.tex} and \texttt{data/*.dat} for this report \\
+\texttt{report/make\_docx.py} & Word version of this report (\texttt{MGCF\_report.docx}) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\subsection{Commands}
+\begin{verbatim}
+python run_multiseed.py --list                         # list experiments
+python run_multiseed.py --seeds 20 --jobs 3            # run / resume all
+python run_multiseed.py --only T3_D5_where_hierarchy --seed-start 13 --seeds 7
+python run_multiseed.py --summarise                    # rebuild CSVs only
+python report/make_numbers.py                          # refresh report numbers
+\end{verbatim}
+Finished (experiment, seed) pairs are skipped, so an interrupted run can simply be restarted. Results from different machines are merged by copying their \texttt{raw/} folders together.
+
+\subsection{Seed convention}
+For seed $s$, every random seed that a notebook had fixed is shifted:
+\begin{itemize}
+  \item the organism or society seed becomes (notebook value $+\,s$);
+  \item per-trial noise seeds become (trial index $+\,1000s$);
+  \item the angular phase of start positions is drawn from seed $s$ (for $s=0$, the notebook value is kept).
+\end{itemize}
+Seed~0 therefore reproduces the notebook run (\cref{tab:validation}). In D4, seeds 0 and 1 correspond to the notebook's two seeds (3 and 4).
+
+\subsection{Run log}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+\toprule
+Machine & Experiments and seeds & Notes \\
+\midrule
+Laptop (macOS, 10 cores, Python 3.12, numpy 2.3) & all 14 experiments, seed 0; 8d and D4 seeds 1--19; D5 seeds 1--12; 8d-ctrl seeds 0--19 & run with 3 workers at low priority because of overheating \\
+Lab server (Ubuntu 22.04, 32 cores shared, numpy 2.4) & 5c, 5d, 8a, 8b, 8c, 8c-ext, 8e, D1, D2, D3, D6 seeds 1--19 (seed 0 also run, as a cross-check); D5 seeds 13--19 & 8 workers; code copied in temporarily and deleted afterwards \\
+\bottomrule
+\end{tabularx}
+\end{center}
+The machine behind every result file is recorded in \texttt{outputs/multiseed/run\_log.csv}.
+
+\paragraph{Cross-machine check.} Seed 0 of the 12 server experiments was also run on the laptop. Results were identical for 5c, 5d, 8a, 8b, 8c, 8c-ext, 8e, D1 and D3. D2 (combined mode only) and D6 differed, because floating-point differences grow along chaotic multi-agent trajectories (\cref{sec:issues}, item 6). For seed 0 the laptop files were kept; server files were used for seeds 1--19.
+
+\subsection{Statistics}
+For each (experiment, condition, metric) the runner computes the mean, the standard deviation, and the 95\% confidence interval $\bar x\pm t_{0.975,\,n-1}\,s/\sqrt n$ over seeds.

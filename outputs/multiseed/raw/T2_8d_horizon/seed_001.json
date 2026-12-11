@@ -1,0 +1,77 @@
+{
+ "experiment": "T2_8d_horizon",
+ "seed": 1,
+ "seconds": 42.59268283843994,
+ "rows": [
+  {
+   "cond": "k=0.005",
+   "metric": "tau50_TypeI",
+   "value": 380.0
+  },
+  {
+   "cond": "k=0.005",
+   "metric": "tau50_TypeII",
+   "value": 380.0
+  },
+  {
+   "cond": "k=0.01",
+   "metric": "tau50_TypeI",
+   "value": 280.0
+  },
+  {
+   "cond": "k=0.01",
+   "metric": "tau50_TypeII",
+   "value": 1400.0
+  },
+  {
+   "cond": "k=0.02",
+   "metric": "tau50_TypeI",
+   "value": 171.42857142857142
+  },
+  {
+   "cond": "k=0.02",
+   "metric": "tau50_TypeII",
+   "value": 1400.0
+  },
+  {
+   "cond": "lambda_w=0.001",
+   "metric": "tau50_TypeII",
+   "value": 2800.0
+  },
+  {
+   "cond": "lambda_w=0.001",
+   "metric": "tau50_times_lambda",
+   "value": 2.8000000000000003
+  },
+  {
+   "cond": "lambda_w=0.002",
+   "metric": "tau50_TypeII",
+   "value": 1400.0
+  },
+  {
+   "cond": "lambda_w=0.002",
+   "metric": "tau50_times_lambda",
+   "value": 2.8000000000000003
+  },
+  {
+   "cond": "lambda_w=0.004",
+   "metric": "tau50_TypeII",
+   "value": 700.0
+  },
+  {
+   "cond": "lambda_w=0.004",
+   "metric": "tau50_times_lambda",
+   "value": 2.8000000000000003
+  },
+  {
+   "cond": "lambda_w=0.008",
+   "metric": "tau50_TypeII",
+   "value": 300.0
+  },
+  {
+   "cond": "lambda_w=0.008",
+   "metric": "tau50_times_lambda",
+   "value": 2.4
+  }
+ ]
+}

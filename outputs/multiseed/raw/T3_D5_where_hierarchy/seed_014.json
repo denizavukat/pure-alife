@@ -1,0 +1,52 @@
+{
+ "experiment": "T3_D5_where_hierarchy",
+ "seed": 14,
+ "seconds": 525.5715234279633,
+ "rows": [
+  {
+   "cond": "dominance | control",
+   "metric": "kendall_tau",
+   "value": 0.7593869731800766
+  },
+  {
+   "cond": "dominance | remove 3 agents",
+   "metric": "kendall_tau",
+   "value": 0.765432098765432
+  },
+  {
+   "cond": "dominance | erase relations",
+   "metric": "kendall_tau",
+   "value": 0.08856577855465508
+  },
+  {
+   "cond": "prestige | control",
+   "metric": "kendall_tau",
+   "value": 0.671264367816092
+  },
+  {
+   "cond": "prestige | remove 3 agents",
+   "metric": "kendall_tau",
+   "value": 0.7559354226020893
+  },
+  {
+   "cond": "prestige | erase relations",
+   "metric": "kendall_tau",
+   "value": 0.3694365223403336
+  },
+  {
+   "cond": "combined | control",
+   "metric": "kendall_tau",
+   "value": 0.5195402298850574
+  },
+  {
+   "cond": "combined | remove 3 agents",
+   "metric": "kendall_tau",
+   "value": 0.5679012345679012
+  },
+  {
+   "cond": "combined | erase relations",
+   "metric": "kendall_tau",
+   "value": 0.06590038314176246
+  }
+ ]
+}

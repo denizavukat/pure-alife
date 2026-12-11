@@ -1,0 +1,52 @@
+{
+ "experiment": "T2_8c_extinction",
+ "seed": 3,
+ "seconds": 3.9831836223602295,
+ "rows": [
+  {
+   "cond": "lambda_w=0.002",
+   "metric": "mean_first_entry",
+   "value": 207.45000000000002
+  },
+  {
+   "cond": "lambda_w=0.002",
+   "metric": "frac_entered",
+   "value": 1.0
+  },
+  {
+   "cond": "lambda_w=0.002",
+   "metric": "mean_first_entry_times_lambda",
+   "value": 0.41490000000000005
+  },
+  {
+   "cond": "lambda_w=0.004",
+   "metric": "mean_first_entry",
+   "value": 127.25
+  },
+  {
+   "cond": "lambda_w=0.004",
+   "metric": "frac_entered",
+   "value": 1.0
+  },
+  {
+   "cond": "lambda_w=0.004",
+   "metric": "mean_first_entry_times_lambda",
+   "value": 0.509
+  },
+  {
+   "cond": "lambda_w=0.008",
+   "metric": "mean_first_entry",
+   "value": 90.75
+  },
+  {
+   "cond": "lambda_w=0.008",
+   "metric": "frac_entered",
+   "value": 1.0
+  },
+  {
+   "cond": "lambda_w=0.008",
+   "metric": "mean_first_entry_times_lambda",
+   "value": 0.726
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+\section{\TI\ experiments}
+\label{sec:typeI}
+
+Notebook: \texttt{type1\_simulation.ipynb}. A basic chemotaxis check (5a) is in \cref{app:extra}.
+
+\subsection{5b: History independence (implementation check)}
+\begin{card}
+\item[Question] Does the decision depend only on the current environment, as the paper's definition $T=f(e(t))$ requires?
+\item[Setup] Noise off. Cell A spends 500 steps at a food source; cell B spends them in an odourless corner. Both are then placed at the same 200 random points of the same odour field.
+\item[Measure] Difference between the headings of A and B at points where the gradient is above the sensing threshold.
+\item[Result] The difference is exactly 0 at every point.
+\item[Note] This holds by construction, since the rule has no other input. In this run cell B had run out of energy by the end of the history phase; see \cref{sec:issues}.
+\end{card}
+
+\subsection{5c: Signal cut-off and the \TI\ horizon}
+\begin{card}
+\item[Question] Is the \TI\ horizon bounded by how long the environmental signal lasts (paper A.2)?
+\item[Setup] A food source at the centre; 40 cells start 10--16 units away and move slowly towards it ($v_0=0.05$). The source is switched off at $t_0=20$. Repeated for odour decay rates $k\in\{0.01,0.015,0.02,0.03,0.05,0.08\}$.
+\item[Measure] Horizon $\tau$: time after switch-off until fewer than half of the cells can still sense a gradient. This is compared with the analytic upper bound $(1/k)\ln(\lVert g_0\rVert/g_{\mathrm{th}})$.
+\item[Result] $\tau$ is linear in the signal lifetime $1/k$, with slope \resci{T1-5c-horizon/fit/slope-tau-vs-1-k} and correlation $r=$\,\resci{T1-5c-horizon/fit/pearson-r} (\cref{fig:t1}). It always stays below the bound, because diffusion flattens the field faster than decay alone. Once the gradient is lost, the cells' movement is no longer aligned with the former source.
+\end{card}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.5\textwidth, height=0.36\textwidth, xlabel={signal lifetime $1/k$}, ylabel={horizon $\tau$},
+  legend pos=north west, legend style={font=\scriptsize, draw=none, fill=none}, ymin=0, tick label style={font=\scriptsize},
+  error bars/error bar style={thin}]
+  \addplot[cI, mark=*, mark size=1.5pt, error bars/.cd, y dir=both, y explicit]
+    table[x=invk, y=tau, y error plus=tau_ep, y error minus=tau_em]{data/t1_horizon.dat};
+  \addlegendentry{measured}
+  \addplot[cI, dashed] table[x=invk, y=bound]{data/t1_horizon.dat};
+  \addlegendentry{analytic upper bound}
+\end{axis}
+\end{tikzpicture}
+\caption{5c: the \TI\ horizon grows linearly with the lifetime of the odour signal. Error bars: 95\% CI over seeds.}
+\label{fig:t1}
+\end{figure}
+
+\subsection{5d: Satiety and danger (zero control)}
+\begin{card}
+\item[Question] Does the cell's internal state change what it pursues (paper: ``zero control at \TI'')?
+\item[Setup] Food at the centre of a danger zone of radius 8. The zone emits no odour, so a \TI\ cell cannot detect it. 40 cells start 20--30 units away. Initial energy $E_0\in\{0.3,0.6,1.0,1.5,2.0\}$; metabolism is set very low, so that only danger can kill. 200 time units.
+\item[Measure] Fraction of cells entering the zone; fraction dying.
+\item[Result] All cells entered at every energy level (P(enter) $=$ \res{T1-5d-satiety/E0-0-3/p-enter-danger} at $E_0=0.3$, \res{T1-5d-satiety/E0-2-0/p-enter-danger} at $E_0=2.0$), and all died. Satiety has no effect on behaviour.
+\item[Note] Also guaranteed by construction. It serves as the control for the \TII\ conflict experiment (8c).
+\end{card}

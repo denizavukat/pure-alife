@@ -1,0 +1,401 @@
+experiment,seed,cond,metric,value
+T3_D4_norm_generations,0,Type II (personal memory only),time_in_zone_after_founders,0.3073566666666667
+T3_D4_norm_generations,0,Type II (personal memory only),time_in_zone_400_1200,0.29945714285714287
+T3_D4_norm_generations,0,Type II (personal memory only),time_in_zone_1200_2400,0.31161025641025647
+T3_D4_norm_generations,0,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,0,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,0,"Type III, conformity c=0.05",time_in_zone_after_founders,0.09235666666666667
+T3_D4_norm_generations,0,"Type III, conformity c=0.05",time_in_zone_400_1200,0.026285714285714284
+T3_D4_norm_generations,0,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.12793333333333332
+T3_D4_norm_generations,0,"Type III, conformity c=0.05",final_norm_n,0.0281950793361164
+T3_D4_norm_generations,0,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,0,"Type III, conformity c=0.3",time_in_zone_after_founders,0.009716666666666667
+T3_D4_norm_generations,0,"Type III, conformity c=0.3",time_in_zone_400_1200,0.00421904761904762
+T3_D4_norm_generations,0,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.012676923076923077
+T3_D4_norm_generations,0,"Type III, conformity c=0.3",final_norm_n,0.17525964248829787
+T3_D4_norm_generations,0,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,0,"Type III, conformity c=0.6",time_in_zone_after_founders,0.011796666666666665
+T3_D4_norm_generations,0,"Type III, conformity c=0.6",time_in_zone_400_1200,0.005438095238095239
+T3_D4_norm_generations,0,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.01522051282051282
+T3_D4_norm_generations,0,"Type III, conformity c=0.6",final_norm_n,0.1746783150164748
+T3_D4_norm_generations,0,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,1,Type II (personal memory only),time_in_zone_after_founders,0.29302666666666666
+T3_D4_norm_generations,1,Type II (personal memory only),time_in_zone_400_1200,0.29596190476190476
+T3_D4_norm_generations,1,Type II (personal memory only),time_in_zone_1200_2400,0.2914461538461539
+T3_D4_norm_generations,1,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,1,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,1,"Type III, conformity c=0.05",time_in_zone_after_founders,0.09459
+T3_D4_norm_generations,1,"Type III, conformity c=0.05",time_in_zone_400_1200,0.0356952380952381
+T3_D4_norm_generations,1,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.1263025641025641
+T3_D4_norm_generations,1,"Type III, conformity c=0.05",final_norm_n,0.022006874901770675
+T3_D4_norm_generations,1,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,1,"Type III, conformity c=0.3",time_in_zone_after_founders,0.014503333333333335
+T3_D4_norm_generations,1,"Type III, conformity c=0.3",time_in_zone_400_1200,0.003971428571428572
+T3_D4_norm_generations,1,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.020174358974358972
+T3_D4_norm_generations,1,"Type III, conformity c=0.3",final_norm_n,0.1579324521710762
+T3_D4_norm_generations,1,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,1,"Type III, conformity c=0.6",time_in_zone_after_founders,0.011976666666666667
+T3_D4_norm_generations,1,"Type III, conformity c=0.6",time_in_zone_400_1200,0.0077619047619047615
+T3_D4_norm_generations,1,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.01424615384615385
+T3_D4_norm_generations,1,"Type III, conformity c=0.6",final_norm_n,0.1923838164673471
+T3_D4_norm_generations,1,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,2,Type II (personal memory only),time_in_zone_after_founders,0.29850000000000004
+T3_D4_norm_generations,2,Type II (personal memory only),time_in_zone_400_1200,0.3056380952380952
+T3_D4_norm_generations,2,Type II (personal memory only),time_in_zone_1200_2400,0.29465641025641026
+T3_D4_norm_generations,2,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,2,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,2,"Type III, conformity c=0.05",time_in_zone_after_founders,0.08181666666666666
+T3_D4_norm_generations,2,"Type III, conformity c=0.05",time_in_zone_400_1200,0.01579047619047619
+T3_D4_norm_generations,2,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.11736923076923077
+T3_D4_norm_generations,2,"Type III, conformity c=0.05",final_norm_n,0.021288163517772643
+T3_D4_norm_generations,2,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,2,"Type III, conformity c=0.3",time_in_zone_after_founders,0.014293333333333333
+T3_D4_norm_generations,2,"Type III, conformity c=0.3",time_in_zone_400_1200,0.005342857142857143
+T3_D4_norm_generations,2,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.019112820512820514
+T3_D4_norm_generations,2,"Type III, conformity c=0.3",final_norm_n,0.15984110259854692
+T3_D4_norm_generations,2,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,2,"Type III, conformity c=0.6",time_in_zone_after_founders,0.015503333333333333
+T3_D4_norm_generations,2,"Type III, conformity c=0.6",time_in_zone_400_1200,0.00800952380952381
+T3_D4_norm_generations,2,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.01953846153846154
+T3_D4_norm_generations,2,"Type III, conformity c=0.6",final_norm_n,0.17569053619792302
+T3_D4_norm_generations,2,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,3,Type II (personal memory only),time_in_zone_after_founders,0.29619999999999996
+T3_D4_norm_generations,3,Type II (personal memory only),time_in_zone_400_1200,0.28968571428571427
+T3_D4_norm_generations,3,Type II (personal memory only),time_in_zone_1200_2400,0.29970769230769234
+T3_D4_norm_generations,3,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,3,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,3,"Type III, conformity c=0.05",time_in_zone_after_founders,0.10811
+T3_D4_norm_generations,3,"Type III, conformity c=0.05",time_in_zone_400_1200,0.058314285714285714
+T3_D4_norm_generations,3,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.13492307692307692
+T3_D4_norm_generations,3,"Type III, conformity c=0.05",final_norm_n,0.016671377350541423
+T3_D4_norm_generations,3,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,3,"Type III, conformity c=0.3",time_in_zone_after_founders,0.01073
+T3_D4_norm_generations,3,"Type III, conformity c=0.3",time_in_zone_400_1200,0.007038095238095238
+T3_D4_norm_generations,3,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.012717948717948718
+T3_D4_norm_generations,3,"Type III, conformity c=0.3",final_norm_n,0.17620644636434274
+T3_D4_norm_generations,3,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,3,"Type III, conformity c=0.6",time_in_zone_after_founders,0.01601
+T3_D4_norm_generations,3,"Type III, conformity c=0.6",time_in_zone_400_1200,0.011257142857142856
+T3_D4_norm_generations,3,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.01856923076923077
+T3_D4_norm_generations,3,"Type III, conformity c=0.6",final_norm_n,0.18073707355063498
+T3_D4_norm_generations,3,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,4,Type II (personal memory only),time_in_zone_after_founders,0.2991766666666667
+T3_D4_norm_generations,4,Type II (personal memory only),time_in_zone_400_1200,0.3002095238095238
+T3_D4_norm_generations,4,Type II (personal memory only),time_in_zone_1200_2400,0.29862051282051283
+T3_D4_norm_generations,4,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,4,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,4,"Type III, conformity c=0.05",time_in_zone_after_founders,0.09653666666666669
+T3_D4_norm_generations,4,"Type III, conformity c=0.05",time_in_zone_400_1200,0.03795238095238095
+T3_D4_norm_generations,4,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.1280820512820513
+T3_D4_norm_generations,4,"Type III, conformity c=0.05",final_norm_n,0.02415022320223739
+T3_D4_norm_generations,4,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,4,"Type III, conformity c=0.3",time_in_zone_after_founders,0.017153333333333333
+T3_D4_norm_generations,4,"Type III, conformity c=0.3",time_in_zone_400_1200,0.008695238095238094
+T3_D4_norm_generations,4,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.02170769230769231
+T3_D4_norm_generations,4,"Type III, conformity c=0.3",final_norm_n,0.14787852542137378
+T3_D4_norm_generations,4,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,4,"Type III, conformity c=0.6",time_in_zone_after_founders,0.013923333333333333
+T3_D4_norm_generations,4,"Type III, conformity c=0.6",time_in_zone_400_1200,0.0034
+T3_D4_norm_generations,4,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.019589743589743587
+T3_D4_norm_generations,4,"Type III, conformity c=0.6",final_norm_n,0.15835055599583034
+T3_D4_norm_generations,4,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,5,Type II (personal memory only),time_in_zone_after_founders,0.3015
+T3_D4_norm_generations,5,Type II (personal memory only),time_in_zone_400_1200,0.3217523809523809
+T3_D4_norm_generations,5,Type II (personal memory only),time_in_zone_1200_2400,0.2905948717948718
+T3_D4_norm_generations,5,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,5,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,5,"Type III, conformity c=0.05",time_in_zone_after_founders,0.08804
+T3_D4_norm_generations,5,"Type III, conformity c=0.05",time_in_zone_400_1200,0.026933333333333333
+T3_D4_norm_generations,5,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.12094358974358974
+T3_D4_norm_generations,5,"Type III, conformity c=0.05",final_norm_n,0.023174459385606447
+T3_D4_norm_generations,5,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,5,"Type III, conformity c=0.3",time_in_zone_after_founders,0.017583333333333333
+T3_D4_norm_generations,5,"Type III, conformity c=0.3",time_in_zone_400_1200,0.011114285714285714
+T3_D4_norm_generations,5,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.021066666666666664
+T3_D4_norm_generations,5,"Type III, conformity c=0.3",final_norm_n,0.15820890088352252
+T3_D4_norm_generations,5,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,5,"Type III, conformity c=0.6",time_in_zone_after_founders,0.006320000000000001
+T3_D4_norm_generations,5,"Type III, conformity c=0.6",time_in_zone_400_1200,0.007342857142857143
+T3_D4_norm_generations,5,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.005769230769230768
+T3_D4_norm_generations,5,"Type III, conformity c=0.6",final_norm_n,0.2074760071524113
+T3_D4_norm_generations,5,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,6,Type II (personal memory only),time_in_zone_after_founders,0.29624666666666666
+T3_D4_norm_generations,6,Type II (personal memory only),time_in_zone_400_1200,0.2952761904761904
+T3_D4_norm_generations,6,Type II (personal memory only),time_in_zone_1200_2400,0.29676923076923073
+T3_D4_norm_generations,6,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,6,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,6,"Type III, conformity c=0.05",time_in_zone_after_founders,0.09935
+T3_D4_norm_generations,6,"Type III, conformity c=0.05",time_in_zone_400_1200,0.0307047619047619
+T3_D4_norm_generations,6,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.1363128205128205
+T3_D4_norm_generations,6,"Type III, conformity c=0.05",final_norm_n,0.02527204327571753
+T3_D4_norm_generations,6,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,6,"Type III, conformity c=0.3",time_in_zone_after_founders,0.008400000000000001
+T3_D4_norm_generations,6,"Type III, conformity c=0.3",time_in_zone_400_1200,0.001495238095238095
+T3_D4_norm_generations,6,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.012117948717948718
+T3_D4_norm_generations,6,"Type III, conformity c=0.3",final_norm_n,0.16106181307818065
+T3_D4_norm_generations,6,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,6,"Type III, conformity c=0.6",time_in_zone_after_founders,0.008293333333333333
+T3_D4_norm_generations,6,"Type III, conformity c=0.6",time_in_zone_400_1200,0.0062
+T3_D4_norm_generations,6,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.00942051282051282
+T3_D4_norm_generations,6,"Type III, conformity c=0.6",final_norm_n,0.18294884777257694
+T3_D4_norm_generations,6,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,7,Type II (personal memory only),time_in_zone_after_founders,0.2928233333333333
+T3_D4_norm_generations,7,Type II (personal memory only),time_in_zone_400_1200,0.31453333333333333
+T3_D4_norm_generations,7,Type II (personal memory only),time_in_zone_1200_2400,0.28113333333333335
+T3_D4_norm_generations,7,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,7,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,7,"Type III, conformity c=0.05",time_in_zone_after_founders,0.09258333333333332
+T3_D4_norm_generations,7,"Type III, conformity c=0.05",time_in_zone_400_1200,0.02662857142857143
+T3_D4_norm_generations,7,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.1280974358974359
+T3_D4_norm_generations,7,"Type III, conformity c=0.05",final_norm_n,0.025406053455733782
+T3_D4_norm_generations,7,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,7,"Type III, conformity c=0.3",time_in_zone_after_founders,0.01584
+T3_D4_norm_generations,7,"Type III, conformity c=0.3",time_in_zone_400_1200,0.014695238095238095
+T3_D4_norm_generations,7,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.016456410256410255
+T3_D4_norm_generations,7,"Type III, conformity c=0.3",final_norm_n,0.16161164479154236
+T3_D4_norm_generations,7,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,7,"Type III, conformity c=0.6",time_in_zone_after_founders,0.010166666666666668
+T3_D4_norm_generations,7,"Type III, conformity c=0.6",time_in_zone_400_1200,0.0017428571428571428
+T3_D4_norm_generations,7,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.014702564102564101
+T3_D4_norm_generations,7,"Type III, conformity c=0.6",final_norm_n,0.16085370311517844
+T3_D4_norm_generations,7,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,8,Type II (personal memory only),time_in_zone_after_founders,0.2943
+T3_D4_norm_generations,8,Type II (personal memory only),time_in_zone_400_1200,0.28135238095238096
+T3_D4_norm_generations,8,Type II (personal memory only),time_in_zone_1200_2400,0.3012717948717949
+T3_D4_norm_generations,8,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,8,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,8,"Type III, conformity c=0.05",time_in_zone_after_founders,0.09126333333333334
+T3_D4_norm_generations,8,"Type III, conformity c=0.05",time_in_zone_400_1200,0.028685714285714287
+T3_D4_norm_generations,8,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.12495897435897438
+T3_D4_norm_generations,8,"Type III, conformity c=0.05",final_norm_n,0.024659645937837055
+T3_D4_norm_generations,8,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,8,"Type III, conformity c=0.3",time_in_zone_after_founders,0.01592
+T3_D4_norm_generations,8,"Type III, conformity c=0.3",time_in_zone_400_1200,0.009790476190476191
+T3_D4_norm_generations,8,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.019220512820512823
+T3_D4_norm_generations,8,"Type III, conformity c=0.3",final_norm_n,0.1590765602431143
+T3_D4_norm_generations,8,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,8,"Type III, conformity c=0.6",time_in_zone_after_founders,0.00683
+T3_D4_norm_generations,8,"Type III, conformity c=0.6",time_in_zone_400_1200,0.0020666666666666663
+T3_D4_norm_generations,8,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.009394871794871794
+T3_D4_norm_generations,8,"Type III, conformity c=0.6",final_norm_n,0.19189866092878435
+T3_D4_norm_generations,8,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,9,Type II (personal memory only),time_in_zone_after_founders,0.2903233333333334
+T3_D4_norm_generations,9,Type II (personal memory only),time_in_zone_400_1200,0.2853333333333333
+T3_D4_norm_generations,9,Type II (personal memory only),time_in_zone_1200_2400,0.2930102564102564
+T3_D4_norm_generations,9,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,9,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,9,"Type III, conformity c=0.05",time_in_zone_after_founders,0.08817333333333334
+T3_D4_norm_generations,9,"Type III, conformity c=0.05",time_in_zone_400_1200,0.020504761904761904
+T3_D4_norm_generations,9,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.12461025641025641
+T3_D4_norm_generations,9,"Type III, conformity c=0.05",final_norm_n,0.02361461830676581
+T3_D4_norm_generations,9,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,9,"Type III, conformity c=0.3",time_in_zone_after_founders,0.008853333333333335
+T3_D4_norm_generations,9,"Type III, conformity c=0.3",time_in_zone_400_1200,0.008914285714285713
+T3_D4_norm_generations,9,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.00882051282051282
+T3_D4_norm_generations,9,"Type III, conformity c=0.3",final_norm_n,0.18007080452752225
+T3_D4_norm_generations,9,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,9,"Type III, conformity c=0.6",time_in_zone_after_founders,0.005946666666666667
+T3_D4_norm_generations,9,"Type III, conformity c=0.6",time_in_zone_400_1200,0.003295238095238095
+T3_D4_norm_generations,9,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.007374358974358975
+T3_D4_norm_generations,9,"Type III, conformity c=0.6",final_norm_n,0.20347290857642963
+T3_D4_norm_generations,9,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,10,Type II (personal memory only),time_in_zone_after_founders,0.29688
+T3_D4_norm_generations,10,Type II (personal memory only),time_in_zone_400_1200,0.2977904761904762
+T3_D4_norm_generations,10,Type II (personal memory only),time_in_zone_1200_2400,0.2963897435897435
+T3_D4_norm_generations,10,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,10,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,10,"Type III, conformity c=0.05",time_in_zone_after_founders,0.10196666666666668
+T3_D4_norm_generations,10,"Type III, conformity c=0.05",time_in_zone_400_1200,0.0366
+T3_D4_norm_generations,10,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.13716410256410258
+T3_D4_norm_generations,10,"Type III, conformity c=0.05",final_norm_n,0.02431129404441027
+T3_D4_norm_generations,10,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,10,"Type III, conformity c=0.3",time_in_zone_after_founders,0.011350000000000002
+T3_D4_norm_generations,10,"Type III, conformity c=0.3",time_in_zone_400_1200,0.005457142857142857
+T3_D4_norm_generations,10,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.014523076923076923
+T3_D4_norm_generations,10,"Type III, conformity c=0.3",final_norm_n,0.1646882748710782
+T3_D4_norm_generations,10,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,10,"Type III, conformity c=0.6",time_in_zone_after_founders,0.019393333333333335
+T3_D4_norm_generations,10,"Type III, conformity c=0.6",time_in_zone_400_1200,0.006104761904761905
+T3_D4_norm_generations,10,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.02654871794871795
+T3_D4_norm_generations,10,"Type III, conformity c=0.6",final_norm_n,0.13941743732821235
+T3_D4_norm_generations,10,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,11,Type II (personal memory only),time_in_zone_after_founders,0.2923733333333334
+T3_D4_norm_generations,11,Type II (personal memory only),time_in_zone_400_1200,0.2913809523809524
+T3_D4_norm_generations,11,Type II (personal memory only),time_in_zone_1200_2400,0.29290769230769226
+T3_D4_norm_generations,11,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,11,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,11,"Type III, conformity c=0.05",time_in_zone_after_founders,0.10688999999999997
+T3_D4_norm_generations,11,"Type III, conformity c=0.05",time_in_zone_400_1200,0.04935238095238096
+T3_D4_norm_generations,11,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.13787179487179488
+T3_D4_norm_generations,11,"Type III, conformity c=0.05",final_norm_n,0.021555234666349662
+T3_D4_norm_generations,11,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,11,"Type III, conformity c=0.3",time_in_zone_after_founders,0.01781333333333333
+T3_D4_norm_generations,11,"Type III, conformity c=0.3",time_in_zone_400_1200,0.013304761904761903
+T3_D4_norm_generations,11,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.02024102564102564
+T3_D4_norm_generations,11,"Type III, conformity c=0.3",final_norm_n,0.14746510963871248
+T3_D4_norm_generations,11,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,11,"Type III, conformity c=0.6",time_in_zone_after_founders,0.008006666666666667
+T3_D4_norm_generations,11,"Type III, conformity c=0.6",time_in_zone_400_1200,0.0047619047619047615
+T3_D4_norm_generations,11,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.009753846153846153
+T3_D4_norm_generations,11,"Type III, conformity c=0.6",final_norm_n,0.19605402173621558
+T3_D4_norm_generations,11,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,12,Type II (personal memory only),time_in_zone_after_founders,0.29499333333333333
+T3_D4_norm_generations,12,Type II (personal memory only),time_in_zone_400_1200,0.28346666666666664
+T3_D4_norm_generations,12,Type II (personal memory only),time_in_zone_1200_2400,0.3012
+T3_D4_norm_generations,12,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,12,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,12,"Type III, conformity c=0.05",time_in_zone_after_founders,0.08263000000000001
+T3_D4_norm_generations,12,"Type III, conformity c=0.05",time_in_zone_400_1200,0.02525714285714286
+T3_D4_norm_generations,12,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.11352307692307692
+T3_D4_norm_generations,12,"Type III, conformity c=0.05",final_norm_n,0.030826282861878863
+T3_D4_norm_generations,12,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,12,"Type III, conformity c=0.3",time_in_zone_after_founders,0.012593333333333331
+T3_D4_norm_generations,12,"Type III, conformity c=0.3",time_in_zone_400_1200,0.005380952380952381
+T3_D4_norm_generations,12,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.016476923076923077
+T3_D4_norm_generations,12,"Type III, conformity c=0.3",final_norm_n,0.17755324448982285
+T3_D4_norm_generations,12,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,12,"Type III, conformity c=0.6",time_in_zone_after_founders,0.009479999999999999
+T3_D4_norm_generations,12,"Type III, conformity c=0.6",time_in_zone_400_1200,0.014085714285714285
+T3_D4_norm_generations,12,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.006999999999999998
+T3_D4_norm_generations,12,"Type III, conformity c=0.6",final_norm_n,0.1751701641503847
+T3_D4_norm_generations,12,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,13,Type II (personal memory only),time_in_zone_after_founders,0.29988333333333334
+T3_D4_norm_generations,13,Type II (personal memory only),time_in_zone_400_1200,0.29504761904761906
+T3_D4_norm_generations,13,Type II (personal memory only),time_in_zone_1200_2400,0.30248717948717946
+T3_D4_norm_generations,13,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,13,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,13,"Type III, conformity c=0.05",time_in_zone_after_founders,0.08145333333333334
+T3_D4_norm_generations,13,"Type III, conformity c=0.05",time_in_zone_400_1200,0.010733333333333333
+T3_D4_norm_generations,13,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.11953333333333335
+T3_D4_norm_generations,13,"Type III, conformity c=0.05",final_norm_n,0.021479833010994202
+T3_D4_norm_generations,13,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,13,"Type III, conformity c=0.3",time_in_zone_after_founders,0.014953333333333336
+T3_D4_norm_generations,13,"Type III, conformity c=0.3",time_in_zone_400_1200,0.01219047619047619
+T3_D4_norm_generations,13,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.016441025641025644
+T3_D4_norm_generations,13,"Type III, conformity c=0.3",final_norm_n,0.16801770459445015
+T3_D4_norm_generations,13,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,13,"Type III, conformity c=0.6",time_in_zone_after_founders,0.01028
+T3_D4_norm_generations,13,"Type III, conformity c=0.6",time_in_zone_400_1200,0.011542857142857143
+T3_D4_norm_generations,13,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.0096
+T3_D4_norm_generations,13,"Type III, conformity c=0.6",final_norm_n,0.1725181694411039
+T3_D4_norm_generations,13,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,14,Type II (personal memory only),time_in_zone_after_founders,0.2952766666666667
+T3_D4_norm_generations,14,Type II (personal memory only),time_in_zone_400_1200,0.29955238095238096
+T3_D4_norm_generations,14,Type II (personal memory only),time_in_zone_1200_2400,0.292974358974359
+T3_D4_norm_generations,14,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,14,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,14,"Type III, conformity c=0.05",time_in_zone_after_founders,0.09652000000000001
+T3_D4_norm_generations,14,"Type III, conformity c=0.05",time_in_zone_400_1200,0.03617142857142857
+T3_D4_norm_generations,14,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.12901538461538462
+T3_D4_norm_generations,14,"Type III, conformity c=0.05",final_norm_n,0.02000479950835466
+T3_D4_norm_generations,14,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,14,"Type III, conformity c=0.3",time_in_zone_after_founders,0.01512
+T3_D4_norm_generations,14,"Type III, conformity c=0.3",time_in_zone_400_1200,0.0037238095238095238
+T3_D4_norm_generations,14,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.021256410256410254
+T3_D4_norm_generations,14,"Type III, conformity c=0.3",final_norm_n,0.15745494868935048
+T3_D4_norm_generations,14,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,14,"Type III, conformity c=0.6",time_in_zone_after_founders,0.009506666666666667
+T3_D4_norm_generations,14,"Type III, conformity c=0.6",time_in_zone_400_1200,0.003980952380952381
+T3_D4_norm_generations,14,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.012482051282051283
+T3_D4_norm_generations,14,"Type III, conformity c=0.6",final_norm_n,0.16926853015164595
+T3_D4_norm_generations,14,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,15,Type II (personal memory only),time_in_zone_after_founders,0.29280999999999996
+T3_D4_norm_generations,15,Type II (personal memory only),time_in_zone_400_1200,0.2878
+T3_D4_norm_generations,15,Type II (personal memory only),time_in_zone_1200_2400,0.2955076923076923
+T3_D4_norm_generations,15,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,15,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,15,"Type III, conformity c=0.05",time_in_zone_after_founders,0.08947333333333334
+T3_D4_norm_generations,15,"Type III, conformity c=0.05",time_in_zone_400_1200,0.027380952380952377
+T3_D4_norm_generations,15,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.12290769230769232
+T3_D4_norm_generations,15,"Type III, conformity c=0.05",final_norm_n,0.020638205587410103
+T3_D4_norm_generations,15,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,15,"Type III, conformity c=0.3",time_in_zone_after_founders,0.0101
+T3_D4_norm_generations,15,"Type III, conformity c=0.3",time_in_zone_400_1200,0.0018952380952380952
+T3_D4_norm_generations,15,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.014517948717948719
+T3_D4_norm_generations,15,"Type III, conformity c=0.3",final_norm_n,0.15285437783255135
+T3_D4_norm_generations,15,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,15,"Type III, conformity c=0.6",time_in_zone_after_founders,0.013023333333333335
+T3_D4_norm_generations,15,"Type III, conformity c=0.6",time_in_zone_400_1200,0.01341904761904762
+T3_D4_norm_generations,15,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.012810256410256408
+T3_D4_norm_generations,15,"Type III, conformity c=0.6",final_norm_n,0.1916150584795609
+T3_D4_norm_generations,15,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,16,Type II (personal memory only),time_in_zone_after_founders,0.2891566666666667
+T3_D4_norm_generations,16,Type II (personal memory only),time_in_zone_400_1200,0.2910285714285714
+T3_D4_norm_generations,16,Type II (personal memory only),time_in_zone_1200_2400,0.28814871794871794
+T3_D4_norm_generations,16,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,16,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,16,"Type III, conformity c=0.05",time_in_zone_after_founders,0.08539
+T3_D4_norm_generations,16,"Type III, conformity c=0.05",time_in_zone_400_1200,0.020885714285714285
+T3_D4_norm_generations,16,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.12012307692307693
+T3_D4_norm_generations,16,"Type III, conformity c=0.05",final_norm_n,0.02351657344344852
+T3_D4_norm_generations,16,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,16,"Type III, conformity c=0.3",time_in_zone_after_founders,0.013956666666666664
+T3_D4_norm_generations,16,"Type III, conformity c=0.3",time_in_zone_400_1200,0.007809523809523809
+T3_D4_norm_generations,16,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.017266666666666666
+T3_D4_norm_generations,16,"Type III, conformity c=0.3",final_norm_n,0.1543845137963258
+T3_D4_norm_generations,16,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,16,"Type III, conformity c=0.6",time_in_zone_after_founders,0.01257333333333333
+T3_D4_norm_generations,16,"Type III, conformity c=0.6",time_in_zone_400_1200,0.011333333333333334
+T3_D4_norm_generations,16,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.013241025641025642
+T3_D4_norm_generations,16,"Type III, conformity c=0.6",final_norm_n,0.1850857646767317
+T3_D4_norm_generations,16,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,17,Type II (personal memory only),time_in_zone_after_founders,0.29090666666666665
+T3_D4_norm_generations,17,Type II (personal memory only),time_in_zone_400_1200,0.3064666666666667
+T3_D4_norm_generations,17,Type II (personal memory only),time_in_zone_1200_2400,0.2825282051282051
+T3_D4_norm_generations,17,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,17,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,17,"Type III, conformity c=0.05",time_in_zone_after_founders,0.09645999999999999
+T3_D4_norm_generations,17,"Type III, conformity c=0.05",time_in_zone_400_1200,0.03192380952380952
+T3_D4_norm_generations,17,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.1312102564102564
+T3_D4_norm_generations,17,"Type III, conformity c=0.05",final_norm_n,0.027929844955133228
+T3_D4_norm_generations,17,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,17,"Type III, conformity c=0.3",time_in_zone_after_founders,0.018529999999999998
+T3_D4_norm_generations,17,"Type III, conformity c=0.3",time_in_zone_400_1200,0.008028571428571428
+T3_D4_norm_generations,17,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.024184615384615384
+T3_D4_norm_generations,17,"Type III, conformity c=0.3",final_norm_n,0.15715930245769186
+T3_D4_norm_generations,17,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,17,"Type III, conformity c=0.6",time_in_zone_after_founders,0.005566666666666668
+T3_D4_norm_generations,17,"Type III, conformity c=0.6",time_in_zone_400_1200,0.0032857142857142855
+T3_D4_norm_generations,17,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.006794871794871796
+T3_D4_norm_generations,17,"Type III, conformity c=0.6",final_norm_n,0.18528736483182903
+T3_D4_norm_generations,17,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,18,Type II (personal memory only),time_in_zone_after_founders,0.29407
+T3_D4_norm_generations,18,Type II (personal memory only),time_in_zone_400_1200,0.2842095238095238
+T3_D4_norm_generations,18,Type II (personal memory only),time_in_zone_1200_2400,0.2993794871794872
+T3_D4_norm_generations,18,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,18,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,18,"Type III, conformity c=0.05",time_in_zone_after_founders,0.09053000000000001
+T3_D4_norm_generations,18,"Type III, conformity c=0.05",time_in_zone_400_1200,0.02506666666666667
+T3_D4_norm_generations,18,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.12577948717948717
+T3_D4_norm_generations,18,"Type III, conformity c=0.05",final_norm_n,0.02739571361352301
+T3_D4_norm_generations,18,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,18,"Type III, conformity c=0.3",time_in_zone_after_founders,0.02288
+T3_D4_norm_generations,18,"Type III, conformity c=0.3",time_in_zone_400_1200,0.0106
+T3_D4_norm_generations,18,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.02949230769230769
+T3_D4_norm_generations,18,"Type III, conformity c=0.3",final_norm_n,0.14059324962637157
+T3_D4_norm_generations,18,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,18,"Type III, conformity c=0.6",time_in_zone_after_founders,0.015576666666666666
+T3_D4_norm_generations,18,"Type III, conformity c=0.6",time_in_zone_400_1200,0.014142857142857143
+T3_D4_norm_generations,18,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.01634871794871795
+T3_D4_norm_generations,18,"Type III, conformity c=0.6",final_norm_n,0.17587151754140345
+T3_D4_norm_generations,18,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,19,Type II (personal memory only),time_in_zone_after_founders,0.2907666666666667
+T3_D4_norm_generations,19,Type II (personal memory only),time_in_zone_400_1200,0.30515238095238095
+T3_D4_norm_generations,19,Type II (personal memory only),time_in_zone_1200_2400,0.2830205128205128
+T3_D4_norm_generations,19,Type II (personal memory only),final_norm_n,0.0
+T3_D4_norm_generations,19,Type II (personal memory only),t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,19,"Type III, conformity c=0.05",time_in_zone_after_founders,0.08058
+T3_D4_norm_generations,19,"Type III, conformity c=0.05",time_in_zone_400_1200,0.02101904761904762
+T3_D4_norm_generations,19,"Type III, conformity c=0.05",time_in_zone_1200_2400,0.11265128205128204
+T3_D4_norm_generations,19,"Type III, conformity c=0.05",final_norm_n,0.025995029928191703
+T3_D4_norm_generations,19,"Type III, conformity c=0.05",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,19,"Type III, conformity c=0.3",time_in_zone_after_founders,0.02673333333333333
+T3_D4_norm_generations,19,"Type III, conformity c=0.3",time_in_zone_400_1200,0.001438095238095238
+T3_D4_norm_generations,19,"Type III, conformity c=0.3",time_in_zone_1200_2400,0.04035384615384615
+T3_D4_norm_generations,19,"Type III, conformity c=0.3",final_norm_n,0.141915160627475
+T3_D4_norm_generations,19,"Type III, conformity c=0.3",t_last_founder_died,399.99999999998585
+T3_D4_norm_generations,19,"Type III, conformity c=0.6",time_in_zone_after_founders,0.010716666666666666
+T3_D4_norm_generations,19,"Type III, conformity c=0.6",time_in_zone_400_1200,0.005561904761904762
+T3_D4_norm_generations,19,"Type III, conformity c=0.6",time_in_zone_1200_2400,0.013492307692307692
+T3_D4_norm_generations,19,"Type III, conformity c=0.6",final_norm_n,0.1706179256464074
+T3_D4_norm_generations,19,"Type III, conformity c=0.6",t_last_founder_died,399.99999999998585

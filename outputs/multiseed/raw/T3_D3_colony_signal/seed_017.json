@@ -1,0 +1,67 @@
+{
+ "experiment": "T3_D3_colony_signal",
+ "seed": 17,
+ "seconds": 368.78486347198486,
+ "rows": [
+  {
+   "cond": "proto-Type III (store signal)",
+   "metric": "deliveries_per_agent_100t@deficit=0.0",
+   "value": 0.0
+  },
+  {
+   "cond": "proto-Type III (store signal)",
+   "metric": "deliveries_per_agent_100t@deficit=0.25",
+   "value": 0.0
+  },
+  {
+   "cond": "proto-Type III (store signal)",
+   "metric": "deliveries_per_agent_100t@deficit=0.5",
+   "value": 0.022222222222222223
+  },
+  {
+   "cond": "proto-Type III (store signal)",
+   "metric": "deliveries_per_agent_100t@deficit=0.75",
+   "value": 0.5055555555555555
+  },
+  {
+   "cond": "proto-Type III (store signal)",
+   "metric": "deliveries_per_agent_100t@deficit=1.0",
+   "value": 0.7055555555555556
+  },
+  {
+   "cond": "proto-Type III (store signal)",
+   "metric": "slope_deliveries_vs_deficit",
+   "value": 0.7666666666666669
+  },
+  {
+   "cond": "Type II (no signal)",
+   "metric": "deliveries_per_agent_100t@deficit=0.0",
+   "value": 0.0
+  },
+  {
+   "cond": "Type II (no signal)",
+   "metric": "deliveries_per_agent_100t@deficit=0.25",
+   "value": 0.0
+  },
+  {
+   "cond": "Type II (no signal)",
+   "metric": "deliveries_per_agent_100t@deficit=0.5",
+   "value": 0.0
+  },
+  {
+   "cond": "Type II (no signal)",
+   "metric": "deliveries_per_agent_100t@deficit=0.75",
+   "value": 0.0
+  },
+  {
+   "cond": "Type II (no signal)",
+   "metric": "deliveries_per_agent_100t@deficit=1.0",
+   "value": 0.0
+  },
+  {
+   "cond": "Type II (no signal)",
+   "metric": "slope_deliveries_vs_deficit",
+   "value": 0.0
+  }
+ ]
+}

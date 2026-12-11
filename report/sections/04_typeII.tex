@@ -1,0 +1,173 @@
+\section{\TII\ experiments}
+\label{sec:typeII}
+
+Notebook: \texttt{type2\_simulation.ipynb}. Standard positions: start $S_0=(30,30)$, food $A=(65,60)$. ``Teaching'' means walking the organism to a target with \texttt{forced\_target} and letting it eat or be harmed there, so that the weights are learned.
+
+\subsection{8a: Parts without memory, whole with memory}
+\begin{card}
+\item[Question] Is the memory a property of the cells or of the organism as a whole (paper A.5)?
+\item[Setup] Noise off. Organism A is taught food at $A$; organism B has learned nothing; both have the same position estimate. Both receive identical inputs at 200 random points after a blackout.
+\item[Measure] Cell level: largest difference between the cells' outputs (smell and place response). Organism level: difference in the chosen heading.
+\item[Result] Cells: \res{T2-8a-parts-vs-whole/cell/max-output-diff} difference. Organism: \resci{T2-8a-parts-vs-whole/organism/mean-heading-diff-deg}$^\circ$ mean difference, with a difference above $1^\circ$ at a fraction \res{T2-8a-parts-vs-whole/organism/frac-points-diff-gt-1deg} of the points.
+\item[Note] The cell result holds by construction. The informative part is that memory appears in the composite even though no part has any. A cell-deletion analysis (8f) is in \cref{app:extra}.
+\end{card}
+
+\subsection{8b: Returning to food with no signal left}
+\begin{card}
+\item[Question] Can the target persist when the environment no longer contains it (paper A.3, ``representational decoupling'')?
+\item[Setup] Teach food at $A$, then blackout. Move the organism to 8 points 35 units from $A$. Run it for 40 time units sated ($h=0$), then 100 time units hungry ($h=1$). Three groups: full \TII; \TII\ with food weights erased; a single \TI\ cell.
+\item[Measure] Success: comes within 4 units of $A$. Memory error: distance from $A$ of the position where it settles (mean over the last 30 time units). Approach while sated.
+\item[Result] See \cref{fig:t2behaviour}a.
+  \begin{itemize}
+    \item Full \TII: success \resci{T2-8b-recall/Type-II/success-rate}, memory error \resci{T2-8b-recall/Type-II/memory-error}.
+    \item Weights erased: success \resci{T2-8b-recall/Type-II-memory-erased/success-rate}.
+    \item \TI\ cell: success \resci{T2-8b-recall/Type-I/success-rate}.
+  \end{itemize}
+  While sated, the organism does not move towards $A$ (approach \res{T2-8b-recall/Type-II/approach-when-sated}): it holds the memory without pursuing it.
+\end{card}
+
+\subsection{8c: Hunger against learned danger}
+\begin{card}
+\item[Question] Do internal states decide which gradient is followed (paper A.3, ``partial control'')?
+\item[Setup] A danger zone $B$ (radius 8) at $(55,50)$. The organism is walked through it once, is harmed, and learns. Food is then placed at the centre of $B$ and the odour is allowed to spread. The organism is moved to 12 points 22 units from $B$ and run for 80 time units with hunger clamped at $h\in\{0,0.1,\dots,1\}$. Repeated for danger-memory weights $\kappa\in\{0,5,15,30\}$. Control: \TI\ cells from the same points.
+\item[Measure] P(enter $B$) as a function of $h$. Threshold $h^\ast$: first $h$ with P(enter) $\ge0.5$.
+\item[Result] See \cref{fig:t2behaviour}b. The threshold rises with $\kappa$:
+  \begin{itemize}
+    \item $\kappa=0$: $h^\ast=$\,\resci{T2-8c-conflict/kappa-0/h-star};
+    \item $\kappa=5$: $h^\ast=$\,\resci{T2-8c-conflict/kappa-5/h-star};
+    \item $\kappa=15$: $h^\ast=$\,\resci{T2-8c-conflict/kappa-15/h-star};
+    \item $\kappa=30$: the organism never enters.
+  \end{itemize}
+  \TI\ cells enter with probability \res{T2-8c-conflict/Type-I/P-enter} regardless of state.
+\end{card}
+
+\subsection{8c-ext: Avoidance after the threat is gone}
+\begin{card}
+\item[Question] Does avoidance outlast the threat (paper \S3.3: ``a fearful animal continues to avoid a location even after the threat has passed'')?
+\item[Setup] Same as 8c, but the danger is physically removed while food and odour remain. Hunger $h=0.6$, $\kappa=15$; at this setting the organism initially does not enter. Forgetting rate $\lambda_w\in\{0.002,0.004,0.008\}$, 4 start points, up to 2000 time units.
+\item[Measure] Time until the organism first enters $B$.
+\item[Result] Entry is delayed, and the delay shrinks with faster forgetting:
+  \begin{itemize}
+    \item $\lambda_w=0.002$: \resci{T2-8c-extinction/lambda-w-0-002/mean-first-entry} time units;
+    \item $\lambda_w=0.004$: \resci{T2-8c-extinction/lambda-w-0-004/mean-first-entry};
+    \item $\lambda_w=0.008$: \resci{T2-8c-extinction/lambda-w-0-008/mean-first-entry}.
+  \end{itemize}
+\item[Note] The delay grows more slowly than $1/\lambda_w$ because it includes the walk to the zone (roughly 30--60 time units), which does not depend on $\lambda_w$.
+\end{card}
+
+\subsection{8d: \TI\ and \TII\ horizons in the same protocol}
+\begin{card}
+\item[Question] Is the \TII\ horizon set by the memory rather than by the signal (paper A.3, A.6)?
+\item[Setup] Delayed search. Food at $(60,55)$; the source is switched off at $t=0$ and the odour starts to decay. After a delay $\Delta$ (14 values from 0 to 3200), the agent is released at 8 points 20 units away and searches hungry for 80 time units. While waiting, the \TII\ weights decay as $e^{-\lambda_w\Delta}$.
+  \begin{itemize}
+    \item \emph{$k$-scan.} Odour decay $k\in\{0.005,0.01,0.02\}$ with $\lambda_w=0.002$; \TI\ and \TII\ both tested.
+    \item \emph{$\lambda_w$-scan.} Blackout (no odour at all), $\lambda_w\in\{0.001,\dots,0.008\}$; \TII\ only.
+  \end{itemize}
+\item[Measure] $\tau_{50}$: the delay at which the success rate first falls below 50\%, by linear interpolation.
+\item[Result] See \cref{fig:t2horizon}.
+  \begin{itemize}
+    \item \TI\ follows the odour: $\tau_{50}=$ \resci{T2-8d-horizon/k-0-005/tau50-TypeI}, \resci{T2-8d-horizon/k-0-01/tau50-TypeI}, \resci{T2-8d-horizon/k-0-02/tau50-TypeI} for $k=0.005, 0.01, 0.02$.
+    \item \TII\ does not depend on $k$ (\resci{T2-8d-horizon/k-0-01/tau50-TypeII} at both $k=0.01$ and $0.02$) and scales exactly with the memory lifetime: $\tau_{50}\lambda_w=$ \res{T2-8d-horizon/lambda-w-0-001/tau50-times-lambda}, \res{T2-8d-horizon/lambda-w-0-002/tau50-times-lambda}, \res{T2-8d-horizon/lambda-w-0-004/tau50-times-lambda}, \res{T2-8d-horizon/lambda-w-0-008/tau50-times-lambda}.
+  \end{itemize}
+\item[Note] At slow decay ($k=0.005$), \TII\ success dips temporarily around $\Delta\approx400$ and recovers later, so $\tau_{50}=$\,\resci{T2-8d-horizon/k-0-005/tau50-TypeII} there. The control experiment below shows that this dip is caused by the arena walls, not by the memory.
+\end{card}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.8cm},
+  width=0.42\textwidth, height=0.33\textwidth, tick label style={font=\scriptsize},
+  label style={font=\small}, title style={font=\small}, legend style={font=\scriptsize, draw=none, fill=none},
+  error bars/error bar style={thin}, unbounded coords=jump]
+\nextgroupplot[title={(a) $k$-scan: same decaying odour}, xlabel={signal lifetime $1/k$}, ylabel={$\tau_{50}$}, legend pos=north east, ymin=0, ymax=1800]
+  \addplot[cI, mark=*, mark size=1.5pt, error bars/.cd, y dir=both, y explicit]
+    table[x=invk, y=tauI, y error plus=tauI_ep, y error minus=tauI_em]{data/t2_horizon_k.dat};
+  \addlegendentry{\TI}
+  \addplot[cII, mark=square*, mark size=1.5pt, error bars/.cd, y dir=both, y explicit]
+    table[x=invk, y=tauII, y error plus=tauII_ep, y error minus=tauII_em]{data/t2_horizon_k.dat};
+  \addlegendentry{\TII}
+\nextgroupplot[title={(b) $\lambda_w$-scan: blackout}, xlabel={memory lifetime $1/\lambda_w$}, ylabel={$\tau_{50}$}, ymin=0]
+  \addplot[cII, mark=square*, mark size=1.5pt, error bars/.cd, y dir=both, y explicit]
+    table[x=invlam, y=tau, y error plus=tau_ep, y error minus=tau_em]{data/t2_horizon_lambda.dat};
+\end{groupplot}
+\end{tikzpicture}
+\caption{8d: (a) In the same decaying odour, the \TI\ horizon follows the odour, while the \TII\ horizon is flat (the low point at $1/k=200$ is a wall effect, see 8d-ctrl). (b) In a blackout, the \TII\ horizon is proportional to the memory lifetime.}
+\label{fig:t2horizon}
+\end{figure}
+
+\subsection{8d-ctrl: The slow-decay dip is a wall effect}
+\begin{card}
+\item[Question] Why does \TII\ success dip at $\Delta\approx400$ when the odour decays slowly ($k=0.005$)?
+\item[Diagnosis] Three single-seed runs separated the two inputs of the decision. Between $\Delta=350$ and $650$, the success of the full organism equals the success of smell alone, while memory alone still succeeds in every trial. So the fading odour is overriding a memory that is still correct. The odour also points to the wrong place: near the food, its gradient points \emph{away} from the food. Organisms stop about 7 units from the food, outside the 4-unit success radius.
+\item[Mechanism] The arena has reflecting walls and the food at $(60,55)$ is off-centre. After the source is switched off, the odour that reflects off the nearer walls shifts the maximum of the field away from the food, towards the nearest corner. At the same time, each cell reports only the \emph{direction} of the gradient, not its strength (\cref{app:model}). A weak, misplaced gradient therefore enters the decision with full weight ($\lVert\bar{\mathbf{u}}\rVert\approx1$), while the memory term has already decayed ($\gamma\lVert\nabla M\rVert\approx0.2$--$0.4$). Once the gradient falls below the sensing threshold everywhere, only memory remains and success returns to 1.
+\item[Setup] Same protocol as 8d at $k\in\{0.005,0.01,0.02\}$, run twice: with the food at $(60,55)$ as in 8d, and at the arena centre $(50,50)$, where the walls are symmetric and cannot move the maximum. The organism is trained and tested relative to the new food position. Full success curves and the distance between the odour maximum and the food are recorded.
+\item[Result] See \cref{fig:t2dip}.
+  \begin{itemize}
+    \item Food at $(60,55)$: the odour maximum moves away from the food (\res{T2-8d-centred/orig-k-0-005/peak-offset-D400} units at $\Delta=400$, \res{T2-8d-centred/orig-k-0-005/peak-offset-D600} at $\Delta=600$). \TII\ success drops to \resci{T2-8d-centred/orig-k-0-005/succII-D400} at $\Delta=400$ and returns to \res{T2-8d-centred/orig-k-0-005/succII-D600} at $\Delta=600$.
+    \item Food at the centre: the maximum stays at the food while the odour is still sensed, and the dip is absent in all \resn{T2-8d-centred/centre-k-0-005/tau50-TypeII} seeds. \TII\ $\tau_{50}=$\,\res{T2-8d-centred/centre-k-0-005/tau50-TypeII} at $k=0.005$, \res{T2-8d-centred/centre-k-0-01/tau50-TypeII} at $k=0.01$ and \res{T2-8d-centred/centre-k-0-02/tau50-TypeII} at $k=0.02$ (sd $=0$), independent of $k$ as predicted.
+    \item \TI\ still follows the odour: $\tau_{50}=$\,\res{T2-8d-centred/centre-k-0-005/tau50-TypeI}, \resci{T2-8d-centred/centre-k-0-01/tau50-TypeI}, \resci{T2-8d-centred/centre-k-0-02/tau50-TypeI}. At $k=0.005$ the \TI\ horizon in 8d (\res{T2-8d-horizon/k-0-005/tau50-TypeI}) was therefore also shortened by the wall effect.
+  \end{itemize}
+\item[Note] The 8d claim holds once the wall effect is removed. The episode also shows a real property of the model: the \TII\ decision has no notion of how reliable the odour is, so any sensed gradient, however weak or misleading, outweighs a fading memory.
+\end{card}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=2 by 1, horizontal sep=1.8cm},
+  width=0.42\textwidth, height=0.33\textwidth, tick label style={font=\scriptsize},
+  label style={font=\small}, title style={font=\small}, legend style={font=\scriptsize, draw=none, fill=none},
+  error bars/error bar style={thin}, xmin=0, xmax=1700]
+\nextgroupplot[title={(a) success, $k=0.005$}, xlabel={delay $\Delta$}, ylabel={success rate}, ymin=-0.05, ymax=1.1, legend columns=2, legend style={at={(1.12,-0.32)}, anchor=north}]
+  \addplot[cII, mark=square*, mark size=1.3pt, error bars/.cd, y dir=both, y explicit]
+    table[x=D, y=oII, y error plus=oII_ep, y error minus=oII_em]{data/t2_dip.dat}; \addlegendentry{\TII, food $(60,55)$}
+  \addplot[cII, dashed, mark=o, mark size=1.3pt] table[x=D, y=cII]{data/t2_dip.dat}; \addlegendentry{\TII, food at centre}
+  \addplot[cI, mark=*, mark size=1.3pt, error bars/.cd, y dir=both, y explicit]
+    table[x=D, y=oI, y error plus=oI_ep, y error minus=oI_em]{data/t2_dip.dat}; \addlegendentry{\TI, food $(60,55)$}
+  \addplot[cI, dashed, mark=o, mark size=1.3pt] table[x=D, y=cI]{data/t2_dip.dat}; \addlegendentry{\TI, food at centre}
+\nextgroupplot[title={(b) odour maximum vs.\ food}, xlabel={delay $\Delta$}, ylabel={distance}, ymin=0, legend pos=north west, ymax=85]
+  \addplot[cIII, mark=square*, mark size=1.3pt] table[x=D, y=opk]{data/t2_dip.dat}; \addlegendentry{food $(60,55)$}
+  \addplot[cIII, dashed, mark=o, mark size=1.3pt] table[x=D, y=cpk]{data/t2_dip.dat}; \addlegendentry{food at centre}
+  \addplot[black, densely dotted, domain=0:1700] {4}; \addlegendentry{success radius}
+\end{groupplot}
+\end{tikzpicture}
+\caption{8d-ctrl. (a) With the food off-centre, \TII\ success dips at $\Delta=400$; with the food at the arena centre it does not. (b) Off-centre, the maximum of the fading odour moves away from the food because of the walls. Mean over 20 seeds; error bars: 95\% CI.}
+\label{fig:t2dip}
+\end{figure}
+
+\subsection{8e: Acting on the belief, not the world}
+\begin{card}
+\item[Question] Is behaviour driven by the internal representation (paper A.3)?
+\item[Setup] Path-integration noise $\sigma_\pi\in\{0,0.05,0.1,0.2,0.4\}$, so the position estimate drifts away from the true position. 8 organisms per seed are taught food at $A$, walked away 30 units after a blackout, and then made hungry for 120 time units.
+\item[Measure] Miss: distance between the settling point and the true food. Belief drift: how much the estimate's error changed since learning.
+\item[Result] See \cref{fig:t2behaviour}c. The miss grows with noise, from \res{T2-8e-internal-rep/sigma-pi-0-0/memory-error} to \resci{T2-8e-internal-rep/sigma-pi-0-4/memory-error}, and tracks the belief drift (\resci{T2-8e-internal-rep/sigma-pi-0-4/belief-drift}; within-run correlation $r=$\,\res{T2-8e-internal-rep/sigma-pi-0-4/corr-error-vs-drift}). The organism goes where it \emph{thinks} the food is.
+\end{card}
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}
+\begin{groupplot}[group style={group size=3 by 1, horizontal sep=1.45cm},
+  width=0.335\textwidth, height=0.31\textwidth, tick label style={font=\scriptsize},
+  label style={font=\small}, title style={font=\small}, legend style={font=\scriptsize, draw=none, fill=none},
+  error bars/error bar style={thin}, unbounded coords=jump]
+\nextgroupplot[title={(a) 8b recall}, ybar, bar width=12pt, ymin=0, ymax=1.1, ylabel={success rate},
+  xtick=data, xticklabels={\TII, erased, \TI}, x tick label style={font=\scriptsize}, enlarge x limits=0.3]
+  \addplot[fill=cII!60, draw=cII, error bars/.cd, y dir=both, y explicit]
+    table[x=x, y=succ, y error plus=succ_ep, y error minus=succ_em]{data/t2_recall.dat};
+\nextgroupplot[title={(b) 8c hunger vs.\ danger}, xlabel={hunger $h$}, ylabel={P(enter danger)}, ymin=-0.05, ymax=1.05, legend pos=south east]
+  \addplot[cIII!30, thick] table[x=h, y=p]{data/t2_conflict_k0.dat};  \addlegendentry{$\kappa=0$}
+  \addplot[cIII!55, thick] table[x=h, y=p]{data/t2_conflict_k5.dat};  \addlegendentry{$\kappa=5$}
+  \addplot[cIII!80, thick] table[x=h, y=p]{data/t2_conflict_k15.dat}; \addlegendentry{$\kappa=15$}
+  \addplot[cIII, thick] table[x=h, y=p]{data/t2_conflict_k30.dat};    \addlegendentry{$\kappa=30$}
+  \addplot[cI, dashed, domain=0:1] {\res{T2-8c-conflict/Type-I/P-enter}}; \addlegendentry{\TI}
+\nextgroupplot[title={(c) 8e belief vs.\ world}, xlabel={path-integration noise $\sigma_\pi$}, ylabel={distance}, legend pos=north west, ymin=0]
+  \addplot[cII, mark=square*, mark size=1.5pt, error bars/.cd, y dir=both, y explicit]
+    table[x=sigma, y=err, y error plus=err_ep, y error minus=err_em]{data/t2_internal.dat};
+  \addlegendentry{miss}
+  \addplot[cIIIb, mark=triangle*, mark size=1.5pt, error bars/.cd, y dir=both, y explicit]
+    table[x=sigma, y=drift, y error plus=drift_ep, y error minus=drift_em]{data/t2_internal.dat};
+  \addlegendentry{belief drift}
+\end{groupplot}
+\end{tikzpicture}
+\caption{\TII\ behaviour. (a) Return to remembered food after a blackout. (b) Learned danger raises the hunger at which the organism enters a dangerous food patch; \TI\ always enters. (c) The miss distance follows the drift of the organism's own position estimate.}
+\label{fig:t2behaviour}
+\end{figure}

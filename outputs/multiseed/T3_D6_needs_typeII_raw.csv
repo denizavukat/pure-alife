@@ -1,0 +1,321 @@
+experiment,seed,cond,metric,value
+T3_D6_needs_typeII,0,Full Type II agents,deliveries_total,125.0
+T3_D6_needs_typeII,0,Full Type II agents,G_plus,0.09490578463481253
+T3_D6_needs_typeII,0,Full Type II agents,social_drive,1.3833582902367751
+T3_D6_needs_typeII,0,Full Type II agents,landau_h_final,0.0796440489432703
+T3_D6_needs_typeII,0,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,0,No path integration,G_plus,0.27065287196452353
+T3_D6_needs_typeII,0,No path integration,social_drive,0.8205474451525638
+T3_D6_needs_typeII,0,No path integration,landau_h_final,0.08298109010011123
+T3_D6_needs_typeII,0,No social memory,deliveries_total,93.0
+T3_D6_needs_typeII,0,No social memory,G_plus,0.0
+T3_D6_needs_typeII,0,No social memory,social_drive,1.0
+T3_D6_needs_typeII,0,No social memory,landau_h_final,0.07541713014460512
+T3_D6_needs_typeII,0,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,0,Neither,G_plus,0.0
+T3_D6_needs_typeII,0,Neither,social_drive,0.013333333333333334
+T3_D6_needs_typeII,0,Neither,landau_h_final,0.09365962180200223
+T3_D6_needs_typeII,1,Full Type II agents,deliveries_total,116.0
+T3_D6_needs_typeII,1,Full Type II agents,G_plus,0.10408943791714696
+T3_D6_needs_typeII,1,Full Type II agents,social_drive,1.4142155348079029
+T3_D6_needs_typeII,1,Full Type II agents,landau_h_final,0.10656284760845385
+T3_D6_needs_typeII,1,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,1,No path integration,G_plus,0.27540153255424393
+T3_D6_needs_typeII,1,No path integration,social_drive,0.840797564147581
+T3_D6_needs_typeII,1,No path integration,landau_h_final,0.10767519466073415
+T3_D6_needs_typeII,1,No social memory,deliveries_total,92.0
+T3_D6_needs_typeII,1,No social memory,G_plus,0.0
+T3_D6_needs_typeII,1,No social memory,social_drive,1.0
+T3_D6_needs_typeII,1,No social memory,landau_h_final,0.135706340378198
+T3_D6_needs_typeII,1,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,1,Neither,G_plus,0.0
+T3_D6_needs_typeII,1,Neither,social_drive,0.013333333333333334
+T3_D6_needs_typeII,1,Neither,landau_h_final,0.10611790878754172
+T3_D6_needs_typeII,2,Full Type II agents,deliveries_total,135.0
+T3_D6_needs_typeII,2,Full Type II agents,G_plus,0.08481013861506252
+T3_D6_needs_typeII,2,Full Type II agents,social_drive,1.3120451992098308
+T3_D6_needs_typeII,2,Full Type II agents,landau_h_final,0.07897664071190212
+T3_D6_needs_typeII,2,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,2,No path integration,G_plus,0.2734145475418368
+T3_D6_needs_typeII,2,No path integration,social_drive,0.8211414927685616
+T3_D6_needs_typeII,2,No path integration,landau_h_final,0.060956618464961074
+T3_D6_needs_typeII,2,No social memory,deliveries_total,91.0
+T3_D6_needs_typeII,2,No social memory,G_plus,0.0
+T3_D6_needs_typeII,2,No social memory,social_drive,1.0
+T3_D6_needs_typeII,2,No social memory,landau_h_final,0.10411568409343716
+T3_D6_needs_typeII,2,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,2,Neither,G_plus,0.0
+T3_D6_needs_typeII,2,Neither,social_drive,0.02888888888888889
+T3_D6_needs_typeII,2,Neither,landau_h_final,0.06941045606229143
+T3_D6_needs_typeII,3,Full Type II agents,deliveries_total,115.0
+T3_D6_needs_typeII,3,Full Type II agents,G_plus,0.10896106526707387
+T3_D6_needs_typeII,3,Full Type II agents,social_drive,1.4888656651377146
+T3_D6_needs_typeII,3,Full Type II agents,landau_h_final,0.12525027808676306
+T3_D6_needs_typeII,3,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,3,No path integration,G_plus,0.24918550271801598
+T3_D6_needs_typeII,3,No path integration,social_drive,0.7816818958489008
+T3_D6_needs_typeII,3,No path integration,landau_h_final,0.0778642936596218
+T3_D6_needs_typeII,3,No social memory,deliveries_total,89.0
+T3_D6_needs_typeII,3,No social memory,G_plus,0.0
+T3_D6_needs_typeII,3,No social memory,social_drive,1.0
+T3_D6_needs_typeII,3,No social memory,landau_h_final,0.13147942157953282
+T3_D6_needs_typeII,3,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,3,Neither,G_plus,0.0
+T3_D6_needs_typeII,3,Neither,social_drive,0.01777777777777778
+T3_D6_needs_typeII,3,Neither,landau_h_final,0.08743047830923248
+T3_D6_needs_typeII,4,Full Type II agents,deliveries_total,119.0
+T3_D6_needs_typeII,4,Full Type II agents,G_plus,0.09862345422521576
+T3_D6_needs_typeII,4,Full Type II agents,social_drive,1.3890445111389067
+T3_D6_needs_typeII,4,Full Type II agents,landau_h_final,0.07897664071190212
+T3_D6_needs_typeII,4,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,4,No path integration,G_plus,0.2285617440183521
+T3_D6_needs_typeII,4,No path integration,social_drive,0.6856852320550562
+T3_D6_needs_typeII,4,No path integration,landau_h_final,0.11234705228031146
+T3_D6_needs_typeII,4,No social memory,deliveries_total,97.0
+T3_D6_needs_typeII,4,No social memory,G_plus,0.0
+T3_D6_needs_typeII,4,No social memory,social_drive,1.0
+T3_D6_needs_typeII,4,No social memory,landau_h_final,0.09655172413793103
+T3_D6_needs_typeII,4,Neither,deliveries_total,1.0
+T3_D6_needs_typeII,4,Neither,G_plus,0.0
+T3_D6_needs_typeII,4,Neither,social_drive,0.006666666666666667
+T3_D6_needs_typeII,4,Neither,landau_h_final,0.11635150166852058
+T3_D6_needs_typeII,5,Full Type II agents,deliveries_total,119.0
+T3_D6_needs_typeII,5,Full Type II agents,G_plus,0.10575850963935869
+T3_D6_needs_typeII,5,Full Type II agents,social_drive,1.4131466437940814
+T3_D6_needs_typeII,5,Full Type II agents,landau_h_final,0.07252502780867631
+T3_D6_needs_typeII,5,No path integration,deliveries_total,1.0
+T3_D6_needs_typeII,5,No path integration,G_plus,0.21995135009612177
+T3_D6_needs_typeII,5,No path integration,social_drive,0.6708763355107968
+T3_D6_needs_typeII,5,No path integration,landau_h_final,0.05205784204671858
+T3_D6_needs_typeII,5,No social memory,deliveries_total,95.0
+T3_D6_needs_typeII,5,No social memory,G_plus,0.0
+T3_D6_needs_typeII,5,No social memory,social_drive,1.0
+T3_D6_needs_typeII,5,No social memory,landau_h_final,0.1050055617352614
+T3_D6_needs_typeII,5,Neither,deliveries_total,1.0
+T3_D6_needs_typeII,5,Neither,G_plus,0.0
+T3_D6_needs_typeII,5,Neither,social_drive,0.006666666666666667
+T3_D6_needs_typeII,5,Neither,landau_h_final,0.0578420467185762
+T3_D6_needs_typeII,6,Full Type II agents,deliveries_total,119.0
+T3_D6_needs_typeII,6,Full Type II agents,G_plus,0.10452732941726008
+T3_D6_needs_typeII,6,Full Type II agents,social_drive,1.4304488062019838
+T3_D6_needs_typeII,6,Full Type II agents,landau_h_final,0.07185761957730813
+T3_D6_needs_typeII,6,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,6,No path integration,G_plus,0.28273750912147494
+T3_D6_needs_typeII,6,No path integration,social_drive,0.8650621300117389
+T3_D6_needs_typeII,6,No path integration,landau_h_final,0.08364849833147943
+T3_D6_needs_typeII,6,No social memory,deliveries_total,98.0
+T3_D6_needs_typeII,6,No social memory,G_plus,0.0
+T3_D6_needs_typeII,6,No social memory,social_drive,1.0
+T3_D6_needs_typeII,6,No social memory,landau_h_final,0.11345939933259178
+T3_D6_needs_typeII,6,Neither,deliveries_total,1.0
+T3_D6_needs_typeII,6,Neither,G_plus,0.0
+T3_D6_needs_typeII,6,Neither,social_drive,0.006666666666666667
+T3_D6_needs_typeII,6,Neither,landau_h_final,0.0885428253615128
+T3_D6_needs_typeII,7,Full Type II agents,deliveries_total,119.0
+T3_D6_needs_typeII,7,Full Type II agents,G_plus,0.09354771207620662
+T3_D6_needs_typeII,7,Full Type II agents,social_drive,1.362124899656848
+T3_D6_needs_typeII,7,Full Type II agents,landau_h_final,0.08164627363737487
+T3_D6_needs_typeII,7,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,7,No path integration,G_plus,0.2710703632498308
+T3_D6_needs_typeII,7,No path integration,social_drive,0.9032020875757223
+T3_D6_needs_typeII,7,No path integration,landau_h_final,0.07185761957730813
+T3_D6_needs_typeII,7,No social memory,deliveries_total,89.0
+T3_D6_needs_typeII,7,No social memory,G_plus,0.0
+T3_D6_needs_typeII,7,No social memory,social_drive,1.0
+T3_D6_needs_typeII,7,No social memory,landau_h_final,0.08342602892102337
+T3_D6_needs_typeII,7,Neither,deliveries_total,1.0
+T3_D6_needs_typeII,7,Neither,G_plus,0.0
+T3_D6_needs_typeII,7,Neither,social_drive,0.0044444444444444444
+T3_D6_needs_typeII,7,Neither,landau_h_final,0.07030033370411569
+T3_D6_needs_typeII,8,Full Type II agents,deliveries_total,117.0
+T3_D6_needs_typeII,8,Full Type II agents,G_plus,0.10282446750445944
+T3_D6_needs_typeII,8,Full Type II agents,social_drive,1.3886330865023782
+T3_D6_needs_typeII,8,Full Type II agents,landau_h_final,0.11813125695216908
+T3_D6_needs_typeII,8,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,8,No path integration,G_plus,0.22738359018892731
+T3_D6_needs_typeII,8,No path integration,social_drive,0.6868048060396287
+T3_D6_needs_typeII,8,No path integration,landau_h_final,0.06651835372636263
+T3_D6_needs_typeII,8,No social memory,deliveries_total,102.0
+T3_D6_needs_typeII,8,No social memory,G_plus,0.0
+T3_D6_needs_typeII,8,No social memory,social_drive,1.0
+T3_D6_needs_typeII,8,No social memory,landau_h_final,0.15127919911012236
+T3_D6_needs_typeII,8,Neither,deliveries_total,2.0
+T3_D6_needs_typeII,8,Neither,G_plus,0.0
+T3_D6_needs_typeII,8,Neither,social_drive,0.04444444444444444
+T3_D6_needs_typeII,8,Neither,landau_h_final,0.04916573971078977
+T3_D6_needs_typeII,9,Full Type II agents,deliveries_total,109.0
+T3_D6_needs_typeII,9,Full Type II agents,G_plus,0.0958900482303564
+T3_D6_needs_typeII,9,Full Type II agents,social_drive,1.3749016504234852
+T3_D6_needs_typeII,9,Full Type II agents,landau_h_final,0.07096774193548387
+T3_D6_needs_typeII,9,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,9,No path integration,G_plus,0.2624641479266035
+T3_D6_needs_typeII,9,No path integration,social_drive,0.8644992636282911
+T3_D6_needs_typeII,9,No path integration,landau_h_final,0.0778642936596218
+T3_D6_needs_typeII,9,No social memory,deliveries_total,91.0
+T3_D6_needs_typeII,9,No social memory,G_plus,0.0
+T3_D6_needs_typeII,9,No social memory,social_drive,1.0
+T3_D6_needs_typeII,9,No social memory,landau_h_final,0.06829810901001113
+T3_D6_needs_typeII,9,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,9,Neither,G_plus,0.0
+T3_D6_needs_typeII,9,Neither,social_drive,0.0
+T3_D6_needs_typeII,9,Neither,landau_h_final,0.07652947719688544
+T3_D6_needs_typeII,10,Full Type II agents,deliveries_total,116.0
+T3_D6_needs_typeII,10,Full Type II agents,G_plus,0.09449485768406908
+T3_D6_needs_typeII,10,Full Type II agents,social_drive,1.379531994052528
+T3_D6_needs_typeII,10,Full Type II agents,landau_h_final,0.060289210233592884
+T3_D6_needs_typeII,10,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,10,No path integration,G_plus,0.24582089575756477
+T3_D6_needs_typeII,10,No path integration,social_drive,0.7508969620814574
+T3_D6_needs_typeII,10,No path integration,landau_h_final,0.06407119021134594
+T3_D6_needs_typeII,10,No social memory,deliveries_total,99.0
+T3_D6_needs_typeII,10,No social memory,G_plus,0.0
+T3_D6_needs_typeII,10,No social memory,social_drive,1.0
+T3_D6_needs_typeII,10,No social memory,landau_h_final,0.11768631813125696
+T3_D6_needs_typeII,10,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,10,Neither,G_plus,0.0
+T3_D6_needs_typeII,10,Neither,social_drive,0.06222222222222222
+T3_D6_needs_typeII,10,Neither,landau_h_final,0.05005561735261402
+T3_D6_needs_typeII,11,Full Type II agents,deliveries_total,125.0
+T3_D6_needs_typeII,11,Full Type II agents,G_plus,0.11877561934073219
+T3_D6_needs_typeII,11,Full Type II agents,social_drive,1.5053680549449002
+T3_D6_needs_typeII,11,Full Type II agents,landau_h_final,0.12591768631813127
+T3_D6_needs_typeII,11,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,11,No path integration,G_plus,0.2736088772427916
+T3_D6_needs_typeII,11,No path integration,social_drive,0.8391855844296827
+T3_D6_needs_typeII,11,No path integration,landau_h_final,0.06518353726362626
+T3_D6_needs_typeII,11,No social memory,deliveries_total,102.0
+T3_D6_needs_typeII,11,No social memory,G_plus,0.0
+T3_D6_needs_typeII,11,No social memory,social_drive,1.0
+T3_D6_needs_typeII,11,No social memory,landau_h_final,0.05917686318131257
+T3_D6_needs_typeII,11,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,11,Neither,G_plus,0.0
+T3_D6_needs_typeII,11,Neither,social_drive,0.0
+T3_D6_needs_typeII,11,Neither,landau_h_final,0.049610678531701896
+T3_D6_needs_typeII,12,Full Type II agents,deliveries_total,124.0
+T3_D6_needs_typeII,12,Full Type II agents,G_plus,0.10073283094269611
+T3_D6_needs_typeII,12,Full Type II agents,social_drive,1.391174420583035
+T3_D6_needs_typeII,12,Full Type II agents,landau_h_final,0.10745272525027809
+T3_D6_needs_typeII,12,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,12,No path integration,G_plus,0.2838530127012272
+T3_D6_needs_typeII,12,No path integration,social_drive,0.9123777979054488
+T3_D6_needs_typeII,12,No path integration,landau_h_final,0.07452725250278087
+T3_D6_needs_typeII,12,No social memory,deliveries_total,93.0
+T3_D6_needs_typeII,12,No social memory,G_plus,0.0
+T3_D6_needs_typeII,12,No social memory,social_drive,1.0
+T3_D6_needs_typeII,12,No social memory,landau_h_final,0.0932146829810901
+T3_D6_needs_typeII,12,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,12,Neither,G_plus,0.0
+T3_D6_needs_typeII,12,Neither,social_drive,0.0044444444444444444
+T3_D6_needs_typeII,12,Neither,landau_h_final,0.08943270300333704
+T3_D6_needs_typeII,13,Full Type II agents,deliveries_total,123.0
+T3_D6_needs_typeII,13,Full Type II agents,G_plus,0.09664188749523753
+T3_D6_needs_typeII,13,Full Type II agents,social_drive,1.3814664325340393
+T3_D6_needs_typeII,13,Full Type II agents,landau_h_final,0.07007786429365963
+T3_D6_needs_typeII,13,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,13,No path integration,G_plus,0.28190252202693267
+T3_D6_needs_typeII,13,No path integration,social_drive,0.8596365014943753
+T3_D6_needs_typeII,13,No path integration,landau_h_final,0.11078976640711903
+T3_D6_needs_typeII,13,No social memory,deliveries_total,99.0
+T3_D6_needs_typeII,13,No social memory,G_plus,0.0
+T3_D6_needs_typeII,13,No social memory,social_drive,1.0
+T3_D6_needs_typeII,13,No social memory,landau_h_final,0.11190211345939934
+T3_D6_needs_typeII,13,Neither,deliveries_total,1.0
+T3_D6_needs_typeII,13,Neither,G_plus,0.0
+T3_D6_needs_typeII,13,Neither,social_drive,0.08444444444444446
+T3_D6_needs_typeII,13,Neither,landau_h_final,0.11635150166852058
+T3_D6_needs_typeII,14,Full Type II agents,deliveries_total,119.0
+T3_D6_needs_typeII,14,Full Type II agents,G_plus,0.10219398080316743
+T3_D6_needs_typeII,14,Full Type II agents,social_drive,1.3869814296823444
+T3_D6_needs_typeII,14,Full Type II agents,landau_h_final,0.10300333704115684
+T3_D6_needs_typeII,14,No path integration,deliveries_total,1.0
+T3_D6_needs_typeII,14,No path integration,G_plus,0.2543286554323569
+T3_D6_needs_typeII,14,No path integration,social_drive,0.8714709290276902
+T3_D6_needs_typeII,14,No path integration,landau_h_final,0.06629588431590656
+T3_D6_needs_typeII,14,No social memory,deliveries_total,96.0
+T3_D6_needs_typeII,14,No social memory,G_plus,0.0
+T3_D6_needs_typeII,14,No social memory,social_drive,1.0
+T3_D6_needs_typeII,14,No social memory,landau_h_final,0.10923248053392659
+T3_D6_needs_typeII,14,Neither,deliveries_total,1.0
+T3_D6_needs_typeII,14,Neither,G_plus,0.0
+T3_D6_needs_typeII,14,Neither,social_drive,0.02888888888888889
+T3_D6_needs_typeII,14,Neither,landau_h_final,0.07185761957730813
+T3_D6_needs_typeII,15,Full Type II agents,deliveries_total,110.0
+T3_D6_needs_typeII,15,Full Type II agents,G_plus,0.11389142456450725
+T3_D6_needs_typeII,15,Full Type II agents,social_drive,1.421250316736831
+T3_D6_needs_typeII,15,Full Type II agents,landau_h_final,0.11546162402669634
+T3_D6_needs_typeII,15,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,15,No path integration,G_plus,0.2405340917993723
+T3_D6_needs_typeII,15,No path integration,social_drive,0.7438792131534394
+T3_D6_needs_typeII,15,No path integration,landau_h_final,0.08275862068965517
+T3_D6_needs_typeII,15,No social memory,deliveries_total,98.0
+T3_D6_needs_typeII,15,No social memory,G_plus,0.0
+T3_D6_needs_typeII,15,No social memory,social_drive,1.0
+T3_D6_needs_typeII,15,No social memory,landau_h_final,0.11635150166852058
+T3_D6_needs_typeII,15,Neither,deliveries_total,1.0
+T3_D6_needs_typeII,15,Neither,G_plus,0.0
+T3_D6_needs_typeII,15,Neither,social_drive,0.022222222222222223
+T3_D6_needs_typeII,15,Neither,landau_h_final,0.06518353726362626
+T3_D6_needs_typeII,16,Full Type II agents,deliveries_total,113.0
+T3_D6_needs_typeII,16,Full Type II agents,G_plus,0.09926519334084069
+T3_D6_needs_typeII,16,Full Type II agents,social_drive,1.384959786068547
+T3_D6_needs_typeII,16,Full Type II agents,landau_h_final,0.08253615127919911
+T3_D6_needs_typeII,16,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,16,No path integration,G_plus,0.23461879381951178
+T3_D6_needs_typeII,16,No path integration,social_drive,0.710486281642174
+T3_D6_needs_typeII,16,No path integration,landau_h_final,0.0578420467185762
+T3_D6_needs_typeII,16,No social memory,deliveries_total,101.0
+T3_D6_needs_typeII,16,No social memory,G_plus,0.0
+T3_D6_needs_typeII,16,No social memory,social_drive,1.0
+T3_D6_needs_typeII,16,No social memory,landau_h_final,0.10144605116796442
+T3_D6_needs_typeII,16,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,16,Neither,G_plus,0.0
+T3_D6_needs_typeII,16,Neither,social_drive,0.02
+T3_D6_needs_typeII,16,Neither,landau_h_final,0.05628476084538376
+T3_D6_needs_typeII,17,Full Type II agents,deliveries_total,118.0
+T3_D6_needs_typeII,17,Full Type II agents,G_plus,0.09797904815780505
+T3_D6_needs_typeII,17,Full Type II agents,social_drive,1.3734733762541547
+T3_D6_needs_typeII,17,Full Type II agents,landau_h_final,0.09432703003337041
+T3_D6_needs_typeII,17,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,17,No path integration,G_plus,0.22691304284639371
+T3_D6_needs_typeII,17,No path integration,social_drive,0.6838063670335884
+T3_D6_needs_typeII,17,No path integration,landau_h_final,0.04538375973303671
+T3_D6_needs_typeII,17,No social memory,deliveries_total,101.0
+T3_D6_needs_typeII,17,No social memory,G_plus,0.0
+T3_D6_needs_typeII,17,No social memory,social_drive,1.0
+T3_D6_needs_typeII,17,No social memory,landau_h_final,0.1296996662958843
+T3_D6_needs_typeII,17,Neither,deliveries_total,1.0
+T3_D6_needs_typeII,17,Neither,G_plus,0.0
+T3_D6_needs_typeII,17,Neither,social_drive,0.015555555555555555
+T3_D6_needs_typeII,17,Neither,landau_h_final,0.03982202447163515
+T3_D6_needs_typeII,18,Full Type II agents,deliveries_total,124.0
+T3_D6_needs_typeII,18,Full Type II agents,G_plus,0.09292222467677758
+T3_D6_needs_typeII,18,Full Type II agents,social_drive,1.3497775682003725
+T3_D6_needs_typeII,18,Full Type II agents,landau_h_final,0.06384872080088988
+T3_D6_needs_typeII,18,No path integration,deliveries_total,0.0
+T3_D6_needs_typeII,18,No path integration,G_plus,0.26120024029153643
+T3_D6_needs_typeII,18,No path integration,social_drive,0.8648480305409567
+T3_D6_needs_typeII,18,No path integration,landau_h_final,0.12324805339265851
+T3_D6_needs_typeII,18,No social memory,deliveries_total,94.0
+T3_D6_needs_typeII,18,No social memory,G_plus,0.0
+T3_D6_needs_typeII,18,No social memory,social_drive,1.0
+T3_D6_needs_typeII,18,No social memory,landau_h_final,0.09699666295884317
+T3_D6_needs_typeII,18,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,18,Neither,G_plus,0.0
+T3_D6_needs_typeII,18,Neither,social_drive,0.013333333333333334
+T3_D6_needs_typeII,18,Neither,landau_h_final,0.08453837597330367
+T3_D6_needs_typeII,19,Full Type II agents,deliveries_total,118.0
+T3_D6_needs_typeII,19,Full Type II agents,G_plus,0.10516325375314925
+T3_D6_needs_typeII,19,Full Type II agents,social_drive,1.44246490027579
+T3_D6_needs_typeII,19,Full Type II agents,landau_h_final,0.08253615127919911
+T3_D6_needs_typeII,19,No path integration,deliveries_total,1.0
+T3_D6_needs_typeII,19,No path integration,G_plus,0.20289506444365293
+T3_D6_needs_typeII,19,No path integration,social_drive,0.627993864845339
+T3_D6_needs_typeII,19,No path integration,landau_h_final,0.08409343715239155
+T3_D6_needs_typeII,19,No social memory,deliveries_total,89.0
+T3_D6_needs_typeII,19,No social memory,G_plus,0.0
+T3_D6_needs_typeII,19,No social memory,social_drive,1.0
+T3_D6_needs_typeII,19,No social memory,landau_h_final,0.08987764182424916
+T3_D6_needs_typeII,19,Neither,deliveries_total,0.0
+T3_D6_needs_typeII,19,Neither,G_plus,0.0
+T3_D6_needs_typeII,19,Neither,social_drive,0.0688888888888889
+T3_D6_needs_typeII,19,Neither,landau_h_final,0.10700778642936597

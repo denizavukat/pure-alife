@@ -1,0 +1,83 @@
+\section{The project in brief}
+\label{sec:summary}
+
+This first section tells the whole story without technical detail: what we wanted to know, what we built, how we tested it, what came out, and what we think it means. Everything after it is the technical record.
+
+\subsection{The question}
+
+A bacterium swimming towards sugar, a rat running back to a place where it once found food, and an ant carrying food to the nest when it is not hungry itself are all behaving as if they had a goal. What differs is \emph{where} that goal is kept. For the bacterium it is out in the world, in the sugar it can sense right now. For the rat it is inside the animal, in what it has learned and what it needs. For the ant it is partly in the colony, in signals and relations that no single ant holds.
+
+The ERDAMG paper (Z.~D.~Erden, \emph{A Motivational Gradient Control Perspective on Major Evolutionary Transitions}) builds on this observation. It calls whatever tells an agent which way is ``better'' a \emph{gradient}, and distinguishes three kinds:
+\begin{itemize}
+  \item a \textbf{physical} gradient (\TI), which lives in the environment, like a smell;
+  \item an \textbf{internalised} gradient (\TII), which lives inside the organism, in its memory and its needs;
+  \item a \textbf{social} gradient (\TIII), which lives in the relations between members of a group, like status or a shared rule.
+\end{itemize}
+
+The paper makes two main claims about them. The first is that each kind lets behaviour stay directed at a goal for longer than the one before. A smell guides you only as long as the smell is there; a memory, as long as you remember; a social rule, as long as the group keeps it alive, even after everyone who first learned it is gone. The paper calls this span the \emph{temporal horizon}. The second claim is that each kind is built out of the one below. Organisms are made of cells and societies of organisms, and the new kind of gradient belongs to the whole, not to any of its parts.
+
+The paper argues for these ideas and gives formal definitions, but it does not test them. Our question was simple: if we actually build the three levels as working simulations, do they behave the way the paper says?
+
+\subsection{What we built}
+
+We wrote one simulation with three levels, each made out of the level below without changing it (\cref{fig:architecture}).
+
+At the bottom is a single \textbf{cell} in a square world where food gives off a smell that spreads and slowly fades. The cell does only one thing: it moves towards stronger smell. It has no memory, and although it has an energy level, that energy has no say in where it goes.
+
+The \textbf{organism} is 25 of these cells joined into one body. Each cell still follows the same rule and still remembers nothing. The organism adds three things: a sense of where it is, kept by tracking its own movements; connections between its cells that grow stronger where it eats or gets hurt; and hunger. Its memory of where food and danger are exists only in those connections.
+
+The \textbf{society} is 30 of these organisms living around a shared nest. Each member is exactly the organism described above. On top of that we added only things that exist \emph{between} members: who has beaten whom in contests (dominance), who is respected for bringing food home (prestige), a shared rule about keeping out of a certain area (a norm), a common food store, and generations, so that members die and are replaced by newcomers who know nothing.
+
+Because every level reuses the level below as it is, anything new that appears at a level must come from the way the parts are put together. We checked this directly: with the social layer switched off, a member of the society behaves exactly like a stand-alone organism, down to the last digit.
+
+\begin{figure}[!htb]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw, rounded corners=2pt, align=center, font=\small, minimum height=1.1cm, text width=5.6cm, inner sep=4pt},
+  lab/.style={font=\footnotesize\itshape, align=left, text width=5.2cm},
+  arr/.style={-{Stealth[length=2.2mm]}, thick}]
+\node[box, fill=cI!12]   (t1) {\textbf{Cell} (\TI)\\ moves towards stronger smell};
+\node[box, fill=cII!12, above=0.9cm of t1]  (t2) {\textbf{Organism} (\TII)\\ 25 cells + learned connections\\ + sense of position + hunger};
+\node[box, fill=cIII!12, above=0.9cm of t2] (t3) {\textbf{Society} (\TIII)\\ 30 organisms + dominance, prestige,\\ a shared rule, a nest store, generations};
+\draw[arr] (t1) -- (t2); \draw[arr] (t2) -- (t3);
+\node[lab, right=0.5cm of t1] {Goal = the smell right now.\\ No memory.};
+\node[lab, right=0.5cm of t2] {Goal = smell + what it has learned + what it needs.\\ The cells themselves still remember nothing.};
+\node[lab, right=0.5cm of t3] {Goal = status and rules, held in the relations between members, who die and are replaced.};
+\end{tikzpicture}
+\caption{The three levels of the simulation. An arrow means ``built from, without modification''.}
+\label{fig:architecture}
+\end{figure}
+
+\subsection{How we tested it}
+
+We turned the paper's claims into concrete questions, each answered by one experiment. For example: if the smell disappears completely, can the organism still find the food? Will a hungry organism go back into a place where it was once hurt? Once every member who learned a rule has died, does the group still follow it? If we erase the relations between members but keep the members, does their ranking survive?
+
+Each experiment compares cases that the paper says should differ: a cell against an organism, an organism with its memory against one without, a group with its social layer on and off. Fourteen experiments test the claims directly, and a fifteenth was added later to explain an unexpected result.
+
+Simulations involve chance, for instance where agents start and small random variations in how they move. A result from a single run could therefore be a lucky accident. We repeated every experiment \res{meta/all/n-seeds-min} times with different random settings and report the average. The technical sections also give how far the average could plausibly be off (a 95\% confidence interval), which in almost all cases turned out to be small.
+
+\subsection{What we found}
+
+\paragraph{Goals last longer at each level.} The cell loses its way soon after the smell fades, and how long it keeps going is set almost entirely by how long the smell lasts. The organism keeps finding food long after the smell is gone: in a world wiped clean of all smell, it found its way back to remembered food in \respct{T2-8b-recall/Type-II/success-rate} of trials, while a single cell succeeded in \respct{T2-8b-recall/Type-I/success-rate}. How long it can keep doing this depends on how fast it forgets: when it forgets twice as fast, the horizon is half as long. In the society, we first taught the founding members to avoid a dangerous area, then removed the danger and let the generations turn over. After the last founder had died, members who had never been harmed there still kept away. They spent \respct{T3-D4-norm-generations/Type-III-conformity-c-0-3/time-in-zone-after-founders} of their time in the area, compared with \respct{T3-D4-norm-generations/Type-II-personal-memory-only/time-in-zone-after-founders} in a group without the shared rule. The rule survived more than five lifetimes, although it slowly weakened. So what limits the horizon moves outwards with each level: from the environment, to the organism's memory, to the group.
+
+\paragraph{The new property belongs to the whole, not to the parts.} We gave two organisms exactly the same inputs; one had learned where the food was and the other had not. Their cells responded identically, to the last digit, yet the two organisms set off in directions that differed by \res{T2-8a-parts-vs-whole/organism/mean-heading-diff-deg} degrees on average. The memory was real, but it was in no single cell. The same holds one level up. When three members left a society, the ranking among the others stayed as it was. When everyone stayed but the relations between them were erased, the ranking was gone (the agreement between the old and new rankings fell from \res{T3-D5-where-hierarchy/dominance-control/kendall-tau} to \res{T3-D5-where-hierarchy/dominance-erase-relations/kendall-tau} on a scale where 1 is identical and 0 is unrelated). Status lives in the relations, not in the individuals.
+
+\paragraph{Inner states begin to decide.} A cell walks into danger regardless of its state. The organism weighs hunger against what it has learned. The more it had learned to fear a place, the hungrier it had to be before it would go there for food: on a hunger scale from 0 to 1, from about \res{T2-8c-conflict/kappa-0/h-star} with no fear to \res{T2-8c-conflict/kappa-15/h-star} with strong fear, and never with very strong fear. It also went on avoiding the place after the danger had gone, for longer the more slowly it forgot. And it acts on what it \emph{believes} rather than on where it really is: when we made its sense of position less accurate, it missed the food by about as much as its belief was off.
+
+\paragraph{Social goals do not need hunger.} With every member fully fed, the social layer still kept members moving and competing for status. Telling fed members that the colony's store was low made them go out and forage, as in the paper's ant example. A rule held only socially disappeared when the group was not around, whereas a food location that a member had learned by following another member stayed with it. This is exactly the line the paper draws between a social goal and a learned one. Finally, the social level depends on the abilities of the organisms underneath: members that lost their sense of position almost stopped delivering food to the nest, and members that could not remember whom they had met no longer felt any pull from status.
+
+\paragraph{One surprise, and its explanation.} In one experiment the organism did worse for a while when the smell was fading slowly, and then recovered. We traced this to the walls of the simulated world. Smell bouncing back from the nearer walls moved the strongest point of the fading smell away from the food, and the organism followed it. With the food placed in the middle of the world, the problem disappeared in every run. The episode also shows something real about the model: the organism cannot tell a strong, reliable smell from a faint, misleading one, so even a faint smell overrides a memory that is still correct.
+
+\subsection{What this tells us}
+
+Taken together, the simulations support the paper's main picture. Wherever we could test it, a higher level kept a goal alive for longer than the level below it, and the property that defines each level (memory for the organism, status and shared rules for the society) existed only in the whole and not in its parts.
+
+Two cautions are needed. First, a few of the confirmations are true simply because of how the model is written. A cell cannot depend on its past, for example, because we gave it nowhere to store one. We treat such results as checks that the code does what it should, not as evidence for the paper (\cref{sec:issues}). The results that carry weight are those that arise from the dynamics rather than being written in: how the horizon scales, the trade-off between hunger and fear, rules outliving their founders, and status living in relations. Second, this is one particular model with particular settings. It shows that the paper's account can be made to work and is consistent with itself. It does not show that real organisms or societies work this way.
+
+Not everything came out equally strong. Prestige on its own produced differences in status but very little social pull, and the inherited rule faded slowly rather than lasting indefinitely. Both are reported in full in \cref{sec:typeIII}.
+
+\subsection{What is still open}
+
+A few loose ends remain. One check should be repeated with corrected settings, and two results deserve a closer look, one because it came out identical in every run and one because it varied unusually widely. Some additional analyses from the original notebooks have not yet been repeated over many runs. A single protocol that measures the horizon of all three levels in the same way would let the three horizons be shown side by side. The full list is in \cref{sec:issues}.
+
+\paragraph{How the rest of this report is organised.} \Cref{sec:setup} describes the model and how the experiments were run, and lists all experiments in one table. \Cref{sec:typeI,sec:typeII,sec:typeIII} describe each experiment: the question, the setup, what was measured and the result. \Cref{sec:issues} records the problems we found along the way. The appendices give the equations, every parameter value, the checks on the code and the details of the runs.

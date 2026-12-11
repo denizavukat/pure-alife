@@ -1,0 +1,252 @@
+{
+ "experiment": "T2_8c_conflict",
+ "seed": 19,
+ "seconds": 48.47870063781738,
+ "rows": [
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.0",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.1",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.2",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.3",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.4",
+   "value": 0.25
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.5",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.6",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.7",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.8",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=0.9",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "P_enter@h=1.0",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=0",
+   "metric": "h_star",
+   "value": 0.5
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.0",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.1",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.2",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.3",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.4",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.5",
+   "value": 0.75
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.6",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.7",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.8",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=0.9",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "P_enter@h=1.0",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=5",
+   "metric": "h_star",
+   "value": 0.5
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.0",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.1",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.2",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.3",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.4",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.5",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.6",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.7",
+   "value": 0.5
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.8",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=0.9",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "P_enter@h=1.0",
+   "value": 1.0
+  },
+  {
+   "cond": "kappa=15",
+   "metric": "h_star",
+   "value": 0.7
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.0",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.1",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.2",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.3",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.4",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.5",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.6",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.7",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.8",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=0.9",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "P_enter@h=1.0",
+   "value": 0.0
+  },
+  {
+   "cond": "kappa=30",
+   "metric": "h_star",
+   "value": null
+  },
+  {
+   "cond": "Type I",
+   "metric": "P_enter",
+   "value": 1.0
+  }
+ ]
+}

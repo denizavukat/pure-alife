@@ -1,0 +1,37 @@
+{
+ "experiment": "T3_D1_dependence",
+ "seed": 14,
+ "seconds": 58.25138735771179,
+ "rows": [
+  {
+   "cond": "(a) social learning (Type II)",
+   "metric": "goal_kept_group_present",
+   "value": 1.0
+  },
+  {
+   "cond": "(a) social learning (Type II)",
+   "metric": "goal_kept_group_absent",
+   "value": 1.0
+  },
+  {
+   "cond": "(b) norm (Type III)",
+   "metric": "goal_kept_group_present",
+   "value": 1.0
+  },
+  {
+   "cond": "(b) norm (Type III)",
+   "metric": "goal_kept_group_absent",
+   "value": 0.0
+  },
+  {
+   "cond": "(b) norm (Type III)",
+   "metric": "newbie_norm_n",
+   "value": 0.7957632237877361
+  },
+  {
+   "cond": "(b) norm (Type III)",
+   "metric": "newbie_w_danger_max",
+   "value": 0.0
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+{
+ "experiment": "T3_D6_needs_typeII",
+ "seed": 13,
+ "seconds": 214.62815189361572,
+ "rows": [
+  {
+   "cond": "Full Type II agents",
+   "metric": "deliveries_total",
+   "value": 123.0
+  },
+  {
+   "cond": "Full Type II agents",
+   "metric": "G_plus",
+   "value": 0.09664188749523753
+  },
+  {
+   "cond": "Full Type II agents",
+   "metric": "social_drive",
+   "value": 1.3814664325340393
+  },
+  {
+   "cond": "Full Type II agents",
+   "metric": "landau_h_final",
+   "value": 0.07007786429365963
+  },
+  {
+   "cond": "No path integration",
+   "metric": "deliveries_total",
+   "value": 0.0
+  },
+  {
+   "cond": "No path integration",
+   "metric": "G_plus",
+   "value": 0.28190252202693267
+  },
+  {
+   "cond": "No path integration",
+   "metric": "social_drive",
+   "value": 0.8596365014943753
+  },
+  {
+   "cond": "No path integration",
+   "metric": "landau_h_final",
+   "value": 0.11078976640711903
+  },
+  {
+   "cond": "No social memory",
+   "metric": "deliveries_total",
+   "value": 99.0
+  },
+  {
+   "cond": "No social memory",
+   "metric": "G_plus",
+   "value": 0.0
+  },
+  {
+   "cond": "No social memory",
+   "metric": "social_drive",
+   "value": 1.0
+  },
+  {
+   "cond": "No social memory",
+   "metric": "landau_h_final",
+   "value": 0.11190211345939934
+  },
+  {
+   "cond": "Neither",
+   "metric": "deliveries_total",
+   "value": 1.0
+  },
+  {
+   "cond": "Neither",
+   "metric": "G_plus",
+   "value": 0.0
+  },
+  {
+   "cond": "Neither",
+   "metric": "social_drive",
+   "value": 0.08444444444444446
+  },
+  {
+   "cond": "Neither",
+   "metric": "landau_h_final",
+   "value": 0.11635150166852058
+  }
+ ]
+}

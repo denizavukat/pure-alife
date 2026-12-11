@@ -1,0 +1,80 @@
+\section{Supplementary results from the notebooks}
+\label{app:extra}
+The analyses below come from the original notebook runs (one seed each). The figures are taken directly from the notebooks. \note{Turkish labels; to be redrawn.}
+
+\subsection{\TI}
+
+\paragraph{Steady field and chemotaxis (5a).} With a source at the centre, the field relaxes to a steady state with length scale $\sqrt{D/k}$ (\cref{fig:app:t1}, left). Thirty cells placed 25--35 units from the source move towards it; their mean alignment with the source direction is positive, and their energy rises on arrival (\cref{fig:app:t1}, right).
+
+\paragraph{History independence (5b).} After 500 steps, cell A (at the source) had energy 2.0, and cell B (in an odourless corner) had run out of energy. At the 200 test points where the gradient was above threshold, their headings were identical ($\max|\theta_A-\theta_B|=0$).
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.42\textwidth]{t1_field.png}\hfill
+\includegraphics[width=0.52\textwidth]{t1_chemotaxis.png}
+\caption{\TI\ basics. Left: steady odour field $C(x,y)$. Right: distance to the source over time for 30 cells (thin) and their mean (thick).}
+\label{fig:app:t1}
+\end{figure}
+
+\subsection{\TII}
+
+\paragraph{Topographic mapping.} Cell $i$'s place on the body and its preferred region in space follow the same layout (\cref{fig:app:topography}). The mapping is fixed; only the weights change with experience.
+
+\paragraph{Resolution trade-off (8b).} We varied the body size while keeping the map range $R$ fixed. More cells give a more precise memory: the settling error falls from 3.21 (9 cells) to 1.19 (25), 0.68 (49) and 0.39 (100). Range shrinks, however, because each cell's region narrows: return succeeds from at least 50 units with 9--49 cells, but only from 30 units with 100 cells (\cref{fig:app:t2extra}a).
+
+\paragraph{Reach of the map.} A food site within the map's range (relative position (35, 30)) is learned with maximum weight 0.86 and found again in 100\% of trials. A site outside it (80, 80) produces a maximum weight of 0.004 and is never found.
+
+\paragraph{Forgetting (6.4.6).} Without reinforcement the weights decay as $e^{-\lambda_w t}$. The memory becomes unreadable when $\lVert\nabla M\rVert<m_{\mathrm{th}}$, which sets the \TII\ horizon measured in 8d (\cref{fig:app:t2extra}b).
+
+\paragraph{Where in the body is the memory? (8f).} The weight of a cell correlates with its importance for recall ($r=0.72$). Deleting the two heaviest cells raises the settling error from 2.4 to 20.1, and deleting all connections raises it to 30.7, the level of an organism with no memory (\cref{fig:app:t2extra}c,d). Removing cells with small weights has little effect. The memory therefore lives in the pattern of connections, concentrated in, but not reducible to, the cells whose regions cover the food site.
+
+\paragraph{Cell--cell connections.} The $25\times25$ matrix $W_{cc}$ acquires block structure along the visited path (\cref{fig:app:wcc}). It is recorded but not used by the decision; it is a candidate substrate for sequence memory in future work.
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.6\textwidth]{t2_topography.png}
+\caption{Topographic mapping between body position and preferred region.}
+\label{fig:app:topography}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{t2_resolution.png}\caption{resolution trade-off}\end{subfigure}\hfill
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{t2_forgetting.png}\caption{forgetting}\end{subfigure}\\[4pt]
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{t2_where_memory.png}\caption{weight map over the body}\end{subfigure}\hfill
+\begin{subfigure}{0.49\textwidth}\includegraphics[width=\linewidth]{t2_cell_deletion.png}\caption{cell deletion}\end{subfigure}
+\caption{\TII\ supplementary analyses.}
+\label{fig:app:t2extra}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.55\textwidth]{t2_wcc.png}
+\caption{Cell--cell connection matrix $W_{cc}$ after learning.}
+\label{fig:app:wcc}
+\end{figure}
+
+\subsection{\TIII: hierarchy demonstrations}
+
+Each hierarchy mechanism was run for 1000 time units in the four-food world ($N=30$, one seed, \cref{fig:app:demos}). \Cref{fig:app:mechanisms} compares hierarchy measures across the three mechanisms.
+\begin{itemize}
+  \item \textbf{Dominance} produces many contests, a steep but non-linear order, and a few starvation deaths, because agents spend effort on contests instead of food.
+  \item \textbf{Prestige} produces no contests, only deliveries, and the most linear and stable order.
+  \item \textbf{Combined} lies in between, with the least stable ranking. This is consistent with its lower control $\tau$ in D5.
+\end{itemize}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.32\textwidth]{t3_demo_dominance.png}\hfill
+\includegraphics[width=0.32\textwidth]{t3_demo_prestige.png}\hfill
+\includegraphics[width=0.32\textwidth]{t3_demo_combined.png}
+\caption{Demonstration runs: dominance, prestige, combined.}
+\label{fig:app:demos}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.85\textwidth]{t3_mechanisms.png}
+\caption{Hierarchy measures for the three mechanisms.}
+\label{fig:app:mechanisms}
+\end{figure}

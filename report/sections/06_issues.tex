@@ -1,0 +1,34 @@
+\section{Issues found and open items}
+\label{sec:issues}
+
+\subsection{Issues found while running the experiments}
+\begin{enumerate}
+  \item \textbf{8d: a dip caused by the arena walls (resolved).} With slow odour decay ($k=0.005$), \TII\ success dropped temporarily around $\Delta\approx400$ in every seed. In the original notebook seed it touched exactly 50\% and so was not counted by $\tau_{50}$, which is why it went unnoticed. The control experiment 8d-ctrl (\cref{sec:typeII}) showed the cause. Reflecting walls move the maximum of the fading odour away from the off-centre food, and the \TII\ decision follows any sensed gradient with full weight. With the food at the centre, the dip disappears and the \TII\ horizon is independent of $k$. For future protocols: place targets at the arena centre or far from walls, or use an absorbing boundary.
+  \item \textbf{Module and notebook parameters had diverged.} \texttt{mgcf\_type3.py} sets the encounter and perception radii to 30 and 35, whereas the $N=30$ notebook that produced the main results used 8 and 15. With the module values, D2 and D6 give different results; for example, D6 deliveries drop from 125 to 22. The runner sets 8 and 15 explicitly. The aware-society variant (\cref{app:aware}) was run with 30 and 35.
+  \item \textbf{5b: one of the two cells was dead.} In the history-independence test, cell B had run out of energy by the end of its history phase. The comparison still tests the decision rule, but it should be repeated with both cells alive.
+  \item \textbf{D5: seeds depended on run order.} Per-agent random seeds in D5 depend on agent ids. The notebook never reset the id counter, so the result depended on which cells had run before. The runner now resets the counter, which makes D5 reproducible; seed~0 therefore differs slightly from the notebook value, but the pattern is the same.
+  \item \textbf{Single-seed results.} Before this project's multi-seed runs, every notebook result came from one seed (D4 from two). The main patterns hold over 20 seeds, but 8d (item 1) shows that a single seed can hide a qualitative effect.
+  \item \textbf{Results are not bit-identical across machines.} Seed 0 was run on both the laptop and the server for 12 experiments. Ten gave identical numbers. D2 (combined mode) and D6 did not: for example, D6 deliveries were 118 vs.\ 125. These are the multi-agent runs in which contests and encounters make small differences grow quickly, and a difference in the last digit of a floating-point operation (different numpy version and CPU) leads to a different trajectory. Each run is still a valid sample from the same model, so pooling seeds across machines is sound; for seed 0 the laptop result, which matches the notebook, is kept. Exact reproduction of a given seed therefore requires the same software environment (\cref{app:runs}).
+\end{enumerate}
+
+\subsection{Results that hold by construction}
+Some results are guaranteed by how the model is written, so they confirm the implementation rather than the claim:
+\begin{itemize}
+  \item 5b and 5d: the \TI\ rule has no input other than the local gradient;
+  \item 8a, cell level: the cell rules are stateless;
+  \item D1(b): the norm acts through the disapproval of agents who are currently visible;
+  \item D6, ``no path integration'': an agent that cannot locate the nest cannot deliver to it.
+\end{itemize}
+The informative results are those that depend on dynamics not written in to produce them: 5c, 8b, 8c, 8d (with 8d-ctrl), 8e, D1 (the contrast between (a) and (b)), D2, D4 and D5.
+
+\subsection{Open items}
+\begin{itemize}
+  \item Repeat 5b with both cells alive.
+  \item Add 8f (cell deletion) and the hierarchy-demo comparison to the multi-seed runner.
+  \item D5 (prestige): check why relation erasure leaves part of the order intact in some seeds.
+  \item D1(b) gives the same result for every seed; if spread is wanted, randomise the newborn's encounter history (e.g.\ start positions).
+  \item Decide whether the aware-society variant should use radii 8/15 and $N=30$, like the main model.
+  \item Optional: run $N=10$ through the runner (about one third of the cost of $N=30$).
+  \item Optional: a single horizon protocol shared by all three levels, so that the three horizons can be shown on one axis.
+  \item Regenerate the notebook figures in the appendices with English labels.
+\end{itemize}

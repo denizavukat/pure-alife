@@ -1,0 +1,75 @@
+\section{Model and methods}
+\label{sec:setup}
+
+From here on, the report gives the technical detail behind \cref{sec:summary}. This section lists the experiments, describes the model more precisely and explains how the runs were done.
+
+\subsection{The experiments at a glance}
+
+\Cref{tab:summary} lists every experiment with the question it answers, the part of the paper it tests and the outcome. The experiment IDs (5c, 8a, D1, \dots) follow the numbering of the original notebooks and are used throughout the rest of the report.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Experiments at a glance. ``Paper'' gives the section of the ERDAMG paper whose claim is tested. \yes: the behaviour the paper predicts appears. $n$: number of independent runs (seeds) behind the result.}
+\label{tab:summary}
+\begin{tabularx}{\textwidth}{@{}l >{\raggedright\arraybackslash}X l >{\raggedright\arraybackslash}p{4.3cm} c r@{}}
+\toprule
+ID & Question & Paper & Outcome & & $n$ \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{\TI\ (\cref{sec:typeI})}} \\
+5c & Is the horizon set by how long the signal lasts? & A.2 & $\tau\propto1/k$, $r=$\,\res{T1-5c-horizon/fit/pearson-r} & \yes & \res{meta/T1-5c-horizon/n-seeds} \\
+5d & Does satiety change what a \TI\ cell pursues? & A.2 & no: P(enter danger) $=1$ at every energy & \yes & \res{meta/T1-5d-satiety/n-seeds} \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{\TII\ (\cref{sec:typeII})}} \\
+8a & Is memory in the cells or in the whole? & A.3, A.5 & cells identical; organism differs by \res{T2-8a-parts-vs-whole/organism/mean-heading-diff-deg}$^\circ$ & \yes & \res{meta/T2-8a-parts-vs-whole/n-seeds} \\
+8b & Can it return to food with no signal left? & A.3 & success \res{T2-8b-recall/Type-II/success-rate} (\TI: \res{T2-8b-recall/Type-I/success-rate}) & \yes & \res{meta/T2-8b-recall/n-seeds} \\
+8c & Do hunger and learned danger decide what is pursued? & A.3 & threshold $h^\ast$ rises with $\kappa$ & \yes & \res{meta/T2-8c-conflict/n-seeds} \\
+8c-ext & Does avoidance outlast the threat? & \S3.3 & yes, delay shrinks as $\lambda_w$ grows & \yes & \res{meta/T2-8c-extinction/n-seeds} \\
+8d & Is the horizon set by memory, not signal? & A.3, A.6 & $\tau_{50}\lambda_w\approx$\,\res{T2-8d-horizon/lambda-w-0-002/tau50-times-lambda}; slow-decay dip is a wall effect (8d-ctrl) & \yes & \res{meta/T2-8d-horizon/n-seeds} \\
+8d-ctrl & What causes the slow-decay dip in 8d? & -- & arena walls; no dip with food at centre & \yes & \res{meta/T2-8d-centred/n-seeds} \\
+8e & Does it act on its belief or on the world? & A.3 & on its belief & \yes & \res{meta/T2-8e-internal-rep/n-seeds} \\
+\midrule
+\multicolumn{6}{@{}l}{\emph{\TIII\ (\cref{sec:typeIII})}} \\
+D1 & Does the goal need the group to exist? & A.4 & norm: yes; social learning: no & \yes & \res{meta/T3-D1-dependence/n-seeds} \\
+D2 & Do social gradients persist with all needs met? & \S3.4 & $\langle G^+\rangle>0$ in all social modes & \yes & \res{meta/T3-D2-abundance/n-seeds} \\
+D3 & Does a colony signal override satiety? & \S4.4 & deliveries rise with deficit & \yes & \res{meta/T3-D3-colony-signal/n-seeds} \\
+D4 & Does a norm outlive the people who learned it? & A.4, A.6 & yes, for $\ge$5 lifespans; slowly fading & \yes & \res{meta/T3-D4-norm-generations/n-seeds} \\
+D5 & Is status in the agents or in the relations? & \S4.4 & in the relations & \yes & \res{meta/T3-D5-where-hierarchy/n-seeds} \\
+D6 & Does \TIII\ need \TII\ capacities? & A.5 & yes, social drive collapses & \yes & \res{meta/T3-D6-needs-typeII/n-seeds} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{The three models}
+The structure is shown in \cref{fig:architecture}. With the social layer switched off, a \TIII\ agent behaves bit-identically to a stand-alone \TII\ organism (\cref{app:validation}).
+
+
+\paragraph{World.} The world is a $100\times100$ grid with reflecting walls. Food items emit odour, which spreads and decays according to $\partial_t C = D\nabla^2 C - kC + S$. When a source is switched off, the odour fades on a time scale of $1/k$. Danger zones are discs that do not emit odour. A \emph{blackout} removes all food and odour at once, so that the world carries no information.
+
+\paragraph{\TI\ cell.} The cell reads the odour gradient at its own position and moves along it with some noise. If the gradient is below the sensing threshold, it moves in a random direction. It has an energy variable, but the energy is never used in the decision.
+
+\paragraph{\TII\ organism.} The organism is a $5\times5$ body of \TI\ cells. Each cell has two fixed properties: its position on the body, and a ``preferred region'' of space. A cell is active when the organism believes it is in that region. All cells run the same memoryless rule. The organism adds three things:
+\begin{itemize}
+  \item a position estimate $\xhat$, updated from its own movement (path integration), which is the only place information it uses;
+  \item food and danger weights $w_i$, learned by a local Hebbian rule and slowly forgotten at rate $\lambda_w$;
+  \item hunger $h$.
+\end{itemize}
+The decision combines the cells' averaged smell, the gradient of the weight map at $\xhat$ (pulling towards remembered food, pushing away from remembered danger), and hunger, which controls how strongly food is pursued.
+
+\paragraph{\TIII\ society.} Each agent is an unmodified \TII\ organism. A social layer adds one extra term to its decision, driven by state that lives \emph{between} agents:
+\begin{itemize}
+  \item \textbf{Relations.} Dominance $D_{ij}$ grows when $i$ wins a contest against $j$. Prestige $P_{ij}$ grows when $j$ sees $i$ deliver food to the nest. An agent's status is the sum of what others give it. Each agent perceives only its relations with agents it has recently met.
+  \item \textbf{Norm.} A disapproval value $n_i$ about a marked zone. It rises when the agent is harmed there, spreads by conformity in encounters (the young learn from the old), and pushes agents away from the zone in proportion to the disapproval of whoever is \emph{currently visible}.
+  \item \textbf{Nest store.} Agents sense the store's deficit at the nest and carry that signal, which makes them forage independently of hunger.
+  \item \textbf{Generations.} With a finite lifespan, dead agents are replaced by newborns with empty memory.
+\end{itemize}
+Three hierarchy modes are compared: \texttt{dominance}, \texttt{prestige} and \texttt{combined}. Mode \texttt{off} disables the relational layer. Full equations are given in \cref{app:model}, and every parameter value in \cref{app:configs}.
+
+\subsection{How experiments were run}
+
+\paragraph{Code.} The model code is in \texttt{mgcf\_common.py}, \texttt{mgcf\_type2.py} and \texttt{mgcf\_type3.py}. Each level also has a notebook that explains the model and contains the original experiments. The 14 headline experiments were then extracted into \texttt{multiseed/exp\_type\{1,2,3\}.py} as functions \texttt{f(seed)~$\to$~results}, so that they can be repeated without the notebooks.
+
+\paragraph{Seeds.} A seed fixes every random choice in one run: the organism or society, the start positions and all behavioural noise. For seed $s$, every seed that the notebook had fixed is shifted by $s$, so seed~0 reproduces the notebook run exactly; this was checked for every experiment (\cref{app:validation}). Each seed is therefore an independent repetition of the same experiment.
+
+\paragraph{Statistics.} For each measured quantity we report the mean over seeds and, where there are at least two seeds, a 95\% confidence interval (Student $t$). The interval is shown in square brackets, e.g.\ $0.50~[0.45,\,0.55]$, and as error bars in figures.
+
+\paragraph{Runner.} \texttt{run\_multiseed.py} distributes (experiment, seed) tasks over CPU cores and writes each result to its own file, so a run can be stopped and resumed. \texttt{report/make\_numbers.py} converts the results into the numbers and figure data used in this report; no result in the text is typed by hand. Runs were split between a laptop and the lab server (\cref{app:runs}).

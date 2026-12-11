@@ -1,0 +1,11 @@
+experiment,cond,metric,n,mean,sd,median,min,max,n_seeds,sem,ci95_lo,ci95_hi
+T1_5d_satiety,E0=0.3,p_enter_danger,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T1_5d_satiety,E0=0.3,p_dead,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T1_5d_satiety,E0=0.6,p_enter_danger,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T1_5d_satiety,E0=0.6,p_dead,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T1_5d_satiety,E0=1.0,p_enter_danger,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T1_5d_satiety,E0=1.0,p_dead,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T1_5d_satiety,E0=1.5,p_enter_danger,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T1_5d_satiety,E0=1.5,p_dead,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T1_5d_satiety,E0=2.0,p_enter_danger,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T1_5d_satiety,E0=2.0,p_dead,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0

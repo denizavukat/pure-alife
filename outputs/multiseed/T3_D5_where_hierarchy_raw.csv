@@ -1,0 +1,181 @@
+experiment,seed,cond,metric,value
+T3_D5_where_hierarchy,0,dominance | control,kendall_tau,0.7149425287356322
+T3_D5_where_hierarchy,0,dominance | remove 3 agents,kendall_tau,0.6647673314339981
+T3_D5_where_hierarchy,0,dominance | erase relations,kendall_tau,0.07094618653294961
+T3_D5_where_hierarchy,0,prestige | control,kendall_tau,0.8590038314176245
+T3_D5_where_hierarchy,0,prestige | remove 3 agents,kendall_tau,0.8708452041785376
+T3_D5_where_hierarchy,0,prestige | erase relations,kendall_tau,0.21391947883175955
+T3_D5_where_hierarchy,0,combined | control,kendall_tau,0.5218390804597701
+T3_D5_where_hierarchy,0,combined | remove 3 agents,kendall_tau,0.49002849002848997
+T3_D5_where_hierarchy,0,combined | erase relations,kendall_tau,-0.0007662835249042099
+T3_D5_where_hierarchy,1,dominance | control,kendall_tau,0.6068965517241379
+T3_D5_where_hierarchy,1,dominance | remove 3 agents,kendall_tau,0.6712793379460047
+T3_D5_where_hierarchy,1,dominance | erase relations,kendall_tau,0.08596697879991866
+T3_D5_where_hierarchy,1,prestige | control,kendall_tau,0.878927203065134
+T3_D5_where_hierarchy,1,prestige | remove 3 agents,kendall_tau,0.8784425451092117
+T3_D5_where_hierarchy,1,prestige | erase relations,kendall_tau,-0.20114942528735633
+T3_D5_where_hierarchy,1,combined | control,kendall_tau,0.6199233716475097
+T3_D5_where_hierarchy,1,combined | remove 3 agents,kendall_tau,0.5716999050332383
+T3_D5_where_hierarchy,1,combined | erase relations,kendall_tau,-0.02375478927203065
+T3_D5_where_hierarchy,2,dominance | control,kendall_tau,0.727875770256193
+T3_D5_where_hierarchy,2,dominance | remove 3 agents,kendall_tau,0.7008547008547009
+T3_D5_where_hierarchy,2,dominance | erase relations,kendall_tau,0.053818837509048846
+T3_D5_where_hierarchy,2,prestige | control,kendall_tau,0.6452107279693486
+T3_D5_where_hierarchy,2,prestige | remove 3 agents,kendall_tau,0.6771130104463438
+T3_D5_where_hierarchy,2,prestige | erase relations,kendall_tau,-0.09603840138431331
+T3_D5_where_hierarchy,2,combined | control,kendall_tau,0.5241379310344828
+T3_D5_where_hierarchy,2,combined | remove 3 agents,kendall_tau,0.5185185185185186
+T3_D5_where_hierarchy,2,combined | erase relations,kendall_tau,0.09348659003831418
+T3_D5_where_hierarchy,3,dominance | control,kendall_tau,0.6980842911877394
+T3_D5_where_hierarchy,3,dominance | remove 3 agents,kendall_tau,0.6999050332383666
+T3_D5_where_hierarchy,3,dominance | erase relations,kendall_tau,-0.048614356845725036
+T3_D5_where_hierarchy,3,prestige | control,kendall_tau,0.8030651340996168
+T3_D5_where_hierarchy,3,prestige | remove 3 agents,kendall_tau,0.8195631528964863
+T3_D5_where_hierarchy,3,prestige | erase relations,kendall_tau,0.08905757647896013
+T3_D5_where_hierarchy,3,combined | control,kendall_tau,0.4176245210727969
+T3_D5_where_hierarchy,3,combined | remove 3 agents,kendall_tau,0.3969610636277303
+T3_D5_where_hierarchy,3,combined | erase relations,kendall_tau,0.08582375478927202
+T3_D5_where_hierarchy,4,dominance | control,kendall_tau,0.70727969348659
+T3_D5_where_hierarchy,4,dominance | remove 3 agents,kendall_tau,0.7331433998100665
+T3_D5_where_hierarchy,4,dominance | erase relations,kendall_tau,0.0901442519907481
+T3_D5_where_hierarchy,4,prestige | control,kendall_tau,0.9272030651340996
+T3_D5_where_hierarchy,4,prestige | remove 3 agents,kendall_tau,0.9249762583095916
+T3_D5_where_hierarchy,4,prestige | erase relations,kendall_tau,0.4287119313435103
+T3_D5_where_hierarchy,4,combined | control,kendall_tau,0.6045977011494253
+T3_D5_where_hierarchy,4,combined | remove 3 agents,kendall_tau,0.6543209876543209
+T3_D5_where_hierarchy,4,combined | erase relations,kendall_tau,0.1739463601532567
+T3_D5_where_hierarchy,5,dominance | control,kendall_tau,0.5306637004078606
+T3_D5_where_hierarchy,5,dominance | remove 3 agents,kendall_tau,0.5546058879392212
+T3_D5_where_hierarchy,5,dominance | erase relations,kendall_tau,0.05746086479713023
+T3_D5_where_hierarchy,5,prestige | control,kendall_tau,0.9494252873563219
+T3_D5_where_hierarchy,5,prestige | remove 3 agents,kendall_tau,0.96011396011396
+T3_D5_where_hierarchy,5,prestige | erase relations,kendall_tau,0.5804885777662546
+T3_D5_where_hierarchy,5,combined | control,kendall_tau,0.2973180076628353
+T3_D5_where_hierarchy,5,combined | remove 3 agents,kendall_tau,0.34093067426400764
+T3_D5_where_hierarchy,5,combined | erase relations,kendall_tau,0.0068965517241379335
+T3_D5_where_hierarchy,6,dominance | control,kendall_tau,0.7386973180076629
+T3_D5_where_hierarchy,6,dominance | remove 3 agents,kendall_tau,0.7132003798670467
+T3_D5_where_hierarchy,6,dominance | erase relations,kendall_tau,0.11694820721452827
+T3_D5_where_hierarchy,6,prestige | control,kendall_tau,0.8681992337164752
+T3_D5_where_hierarchy,6,prestige | remove 3 agents,kendall_tau,0.8708452041785376
+T3_D5_where_hierarchy,6,prestige | erase relations,kendall_tau,0.21724386724386724
+T3_D5_where_hierarchy,6,combined | control,kendall_tau,0.48045977011494245
+T3_D5_where_hierarchy,6,combined | remove 3 agents,kendall_tau,0.4748338081671415
+T3_D5_where_hierarchy,6,combined | erase relations,kendall_tau,0.08199233716475096
+T3_D5_where_hierarchy,7,dominance | control,kendall_tau,0.7187739463601531
+T3_D5_where_hierarchy,7,dominance | remove 3 agents,kendall_tau,0.7654320987654321
+T3_D5_where_hierarchy,7,dominance | erase relations,kendall_tau,0.0664846956281884
+T3_D5_where_hierarchy,7,prestige | control,kendall_tau,0.7057471264367816
+T3_D5_where_hierarchy,7,prestige | remove 3 agents,kendall_tau,0.6989553656220323
+T3_D5_where_hierarchy,7,prestige | erase relations,kendall_tau,0.1486051941364752
+T3_D5_where_hierarchy,7,combined | control,kendall_tau,0.5701149425287356
+T3_D5_where_hierarchy,7,combined | remove 3 agents,kendall_tau,0.560303893637227
+T3_D5_where_hierarchy,7,combined | erase relations,kendall_tau,0.18237547892720307
+T3_D5_where_hierarchy,8,dominance | control,kendall_tau,0.6927203065134099
+T3_D5_where_hierarchy,8,dominance | remove 3 agents,kendall_tau,0.7245963912630579
+T3_D5_where_hierarchy,8,dominance | erase relations,kendall_tau,0.18515102986699425
+T3_D5_where_hierarchy,8,prestige | control,kendall_tau,0.9417624521072797
+T3_D5_where_hierarchy,8,prestige | remove 3 agents,kendall_tau,0.9335232668566001
+T3_D5_where_hierarchy,8,prestige | erase relations,kendall_tau,0.8011695906432749
+T3_D5_where_hierarchy,8,combined | control,kendall_tau,0.48352490421455946
+T3_D5_where_hierarchy,8,combined | remove 3 agents,kendall_tau,0.5574548907882241
+T3_D5_where_hierarchy,8,combined | erase relations,kendall_tau,0.09348659003831418
+T3_D5_where_hierarchy,9,dominance | control,kendall_tau,0.7355368398749933
+T3_D5_where_hierarchy,9,dominance | remove 3 agents,kendall_tau,0.7320689187355853
+T3_D5_where_hierarchy,9,dominance | erase relations,kendall_tau,0.22288907708006298
+T3_D5_where_hierarchy,9,prestige | control,kendall_tau,0.7724137931034484
+T3_D5_where_hierarchy,9,prestige | remove 3 agents,kendall_tau,0.7891737891737892
+T3_D5_where_hierarchy,9,prestige | erase relations,kendall_tau,0.44070443571351015
+T3_D5_where_hierarchy,9,combined | control,kendall_tau,0.4666666666666666
+T3_D5_where_hierarchy,9,combined | remove 3 agents,kendall_tau,0.4824311490978157
+T3_D5_where_hierarchy,9,combined | erase relations,kendall_tau,-0.06436781609195402
+T3_D5_where_hierarchy,10,dominance | control,kendall_tau,0.5026819923371648
+T3_D5_where_hierarchy,10,dominance | remove 3 agents,kendall_tau,0.5375118708452042
+T3_D5_where_hierarchy,10,dominance | erase relations,kendall_tau,0.09331245614376109
+T3_D5_where_hierarchy,10,prestige | control,kendall_tau,0.7463601532567049
+T3_D5_where_hierarchy,10,prestige | remove 3 agents,kendall_tau,0.7397910731244065
+T3_D5_where_hierarchy,10,prestige | erase relations,kendall_tau,0.33344688388713545
+T3_D5_where_hierarchy,10,combined | control,kendall_tau,0.45517241379310347
+T3_D5_where_hierarchy,10,combined | remove 3 agents,kendall_tau,0.5308641975308642
+T3_D5_where_hierarchy,10,combined | erase relations,kendall_tau,-0.04980842911877394
+T3_D5_where_hierarchy,11,dominance | control,kendall_tau,0.635249042145594
+T3_D5_where_hierarchy,11,dominance | remove 3 agents,kendall_tau,0.6391263057929725
+T3_D5_where_hierarchy,11,dominance | erase relations,kendall_tau,0.0755707399756343
+T3_D5_where_hierarchy,11,prestige | control,kendall_tau,0.6812260536398468
+T3_D5_where_hierarchy,11,prestige | remove 3 agents,kendall_tau,0.7369420702754036
+T3_D5_where_hierarchy,11,prestige | erase relations,kendall_tau,-0.16512292738707834
+T3_D5_where_hierarchy,11,combined | control,kendall_tau,0.4421455938697318
+T3_D5_where_hierarchy,11,combined | remove 3 agents,kendall_tau,0.4748338081671415
+T3_D5_where_hierarchy,11,combined | erase relations,kendall_tau,-0.06666666666666667
+T3_D5_where_hierarchy,12,dominance | control,kendall_tau,0.842911877394636
+T3_D5_where_hierarchy,12,dominance | remove 3 agents,kendall_tau,0.8205128205128204
+T3_D5_where_hierarchy,12,dominance | erase relations,kendall_tau,-0.008806963645673323
+T3_D5_where_hierarchy,12,prestige | control,kendall_tau,0.6444444444444444
+T3_D5_where_hierarchy,12,prestige | remove 3 agents,kendall_tau,0.6562203228869895
+T3_D5_where_hierarchy,12,prestige | erase relations,kendall_tau,-0.15718611693454457
+T3_D5_where_hierarchy,12,combined | control,kendall_tau,0.5486590038314175
+T3_D5_where_hierarchy,12,combined | remove 3 agents,kendall_tau,0.5546058879392213
+T3_D5_where_hierarchy,12,combined | erase relations,kendall_tau,0.04827586206896553
+T3_D5_where_hierarchy,13,dominance | control,kendall_tau,0.6850574712643679
+T3_D5_where_hierarchy,13,dominance | remove 3 agents,kendall_tau,0.6600189933523267
+T3_D5_where_hierarchy,13,dominance | erase relations,kendall_tau,0.11749251568958652
+T3_D5_where_hierarchy,13,prestige | control,kendall_tau,0.8068965517241379
+T3_D5_where_hierarchy,13,prestige | remove 3 agents,kendall_tau,0.8537511870845204
+T3_D5_where_hierarchy,13,prestige | erase relations,kendall_tau,-0.11278659611992947
+T3_D5_where_hierarchy,13,combined | control,kendall_tau,0.5103448275862069
+T3_D5_where_hierarchy,13,combined | remove 3 agents,kendall_tau,0.50332383665717
+T3_D5_where_hierarchy,13,combined | erase relations,kendall_tau,-0.07356321839080461
+T3_D5_where_hierarchy,14,dominance | control,kendall_tau,0.7593869731800766
+T3_D5_where_hierarchy,14,dominance | remove 3 agents,kendall_tau,0.765432098765432
+T3_D5_where_hierarchy,14,dominance | erase relations,kendall_tau,0.08856577855465508
+T3_D5_where_hierarchy,14,prestige | control,kendall_tau,0.671264367816092
+T3_D5_where_hierarchy,14,prestige | remove 3 agents,kendall_tau,0.7559354226020893
+T3_D5_where_hierarchy,14,prestige | erase relations,kendall_tau,0.3694365223403336
+T3_D5_where_hierarchy,14,combined | control,kendall_tau,0.5195402298850574
+T3_D5_where_hierarchy,14,combined | remove 3 agents,kendall_tau,0.5679012345679012
+T3_D5_where_hierarchy,14,combined | erase relations,kendall_tau,0.06590038314176246
+T3_D5_where_hierarchy,15,dominance | control,kendall_tau,0.7210727969348659
+T3_D5_where_hierarchy,15,dominance | remove 3 agents,kendall_tau,0.7616334283000948
+T3_D5_where_hierarchy,15,dominance | erase relations,kendall_tau,0.04428296284525427
+T3_D5_where_hierarchy,15,prestige | control,kendall_tau,0.7900383141762451
+T3_D5_where_hierarchy,15,prestige | remove 3 agents,kendall_tau,0.7796771130104464
+T3_D5_where_hierarchy,15,prestige | erase relations,kendall_tau,0.3043631806789701
+T3_D5_where_hierarchy,15,combined | control,kendall_tau,0.6
+T3_D5_where_hierarchy,15,combined | remove 3 agents,kendall_tau,0.5811965811965812
+T3_D5_where_hierarchy,15,combined | erase relations,kendall_tau,0.026053639846743294
+T3_D5_where_hierarchy,16,dominance | control,kendall_tau,0.6927203065134099
+T3_D5_where_hierarchy,16,dominance | remove 3 agents,kendall_tau,0.6904083570750238
+T3_D5_where_hierarchy,16,dominance | erase relations,kendall_tau,0.11005469592335294
+T3_D5_where_hierarchy,16,prestige | control,kendall_tau,0.9233716475095787
+T3_D5_where_hierarchy,16,prestige | remove 3 agents,kendall_tau,0.9297245963912631
+T3_D5_where_hierarchy,16,prestige | erase relations,kendall_tau,-0.28584392014519056
+T3_D5_where_hierarchy,16,combined | control,kendall_tau,0.5777777777777778
+T3_D5_where_hierarchy,16,combined | remove 3 agents,kendall_tau,0.5688509021842355
+T3_D5_where_hierarchy,16,combined | erase relations,kendall_tau,0.1111111111111111
+T3_D5_where_hierarchy,17,dominance | control,kendall_tau,0.7164750957854406
+T3_D5_where_hierarchy,17,dominance | remove 3 agents,kendall_tau,0.6505223171889839
+T3_D5_where_hierarchy,17,dominance | erase relations,kendall_tau,0.012424051008048102
+T3_D5_where_hierarchy,17,prestige | control,kendall_tau,0.6727969348659003
+T3_D5_where_hierarchy,17,prestige | remove 3 agents,kendall_tau,0.6809116809116809
+T3_D5_where_hierarchy,17,prestige | erase relations,kendall_tau,-0.1965482921457764
+T3_D5_where_hierarchy,17,combined | control,kendall_tau,0.2636015325670498
+T3_D5_where_hierarchy,17,combined | remove 3 agents,kendall_tau,0.32668566001899335
+T3_D5_where_hierarchy,17,combined | erase relations,kendall_tau,-0.0038314176245210683
+T3_D5_where_hierarchy,18,dominance | control,kendall_tau,0.7524904214559386
+T3_D5_where_hierarchy,18,dominance | remove 3 agents,kendall_tau,0.7720797720797722
+T3_D5_where_hierarchy,18,dominance | erase relations,kendall_tau,0.013615657608983527
+T3_D5_where_hierarchy,18,prestige | control,kendall_tau,0.8620689655172414
+T3_D5_where_hierarchy,18,prestige | remove 3 agents,kendall_tau,0.842355175688509
+T3_D5_where_hierarchy,18,prestige | erase relations,kendall_tau,-0.14942528735632185
+T3_D5_where_hierarchy,18,combined | control,kendall_tau,0.40996168582375475
+T3_D5_where_hierarchy,18,combined | remove 3 agents,kendall_tau,0.4510921177587845
+T3_D5_where_hierarchy,18,combined | erase relations,kendall_tau,-0.027586206896551727
+T3_D5_where_hierarchy,19,dominance | control,kendall_tau,0.6613026819923372
+T3_D5_where_hierarchy,19,dominance | remove 3 agents,kendall_tau,0.6571699905033238
+T3_D5_where_hierarchy,19,dominance | erase relations,kendall_tau,0.020776587939176003
+T3_D5_where_hierarchy,19,prestige | control,kendall_tau,0.8306513409961687
+T3_D5_where_hierarchy,19,prestige | remove 3 agents,kendall_tau,0.8328584995251661
+T3_D5_where_hierarchy,19,prestige | erase relations,kendall_tau,0.08114688283506555
+T3_D5_where_hierarchy,19,combined | control,kendall_tau,0.43908045977011495
+T3_D5_where_hierarchy,19,combined | remove 3 agents,kendall_tau,0.5308641975308642
+T3_D5_where_hierarchy,19,combined | erase relations,kendall_tau,0.260536398467433

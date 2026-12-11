@@ -1,0 +1,47 @@
+{
+ "experiment": "T3_D2_abundance",
+ "seed": 5,
+ "seconds": 328.38315653800964,
+ "rows": [
+  {
+   "cond": "dominance",
+   "metric": "G_plus_late",
+   "value": 0.2902726662882
+  },
+  {
+   "cond": "dominance",
+   "metric": "status_var_late",
+   "value": 0.3282980684391709
+  },
+  {
+   "cond": "prestige",
+   "metric": "G_plus_late",
+   "value": 0.010133133965797448
+  },
+  {
+   "cond": "prestige",
+   "metric": "status_var_late",
+   "value": 1.462668283348475
+  },
+  {
+   "cond": "combined",
+   "metric": "G_plus_late",
+   "value": 0.10712660361931244
+  },
+  {
+   "cond": "combined",
+   "metric": "status_var_late",
+   "value": 9.069416678973433
+  },
+  {
+   "cond": "off",
+   "metric": "G_plus_late",
+   "value": 0.0
+  },
+  {
+   "cond": "off",
+   "metric": "status_var_late",
+   "value": 0.0
+  }
+ ]
+}

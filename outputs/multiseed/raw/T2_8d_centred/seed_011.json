@@ -1,0 +1,467 @@
+{
+ "experiment": "T2_8d_centred",
+ "seed": 11,
+ "seconds": 27.413148880004883,
+ "rows": [
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D0",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D0",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D0",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D25",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D25",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D25",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D50",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D50",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D50",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D100",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D100",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D100",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D150",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D150",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D150",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D200",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D200",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D200",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D300",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D300",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D300",
+   "value": 2.23606797749979
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D400",
+   "value": 0.5
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D400",
+   "value": 0.25
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D400",
+   "value": 5.385164807134504
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D600",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D600",
+   "value": 0.125
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D600",
+   "value": 19.313207915827967
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D800",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D800",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D800",
+   "value": 42.5440947723653
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D1200",
+   "value": 1.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D1200",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D1200",
+   "value": 58.7962583843564
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D1600",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D1600",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D1600",
+   "value": 58.7962583843564
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D2400",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D2400",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D2400",
+   "value": 58.7962583843564
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succII_D3200",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "succI_D3200",
+   "value": 0.0
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "peak_offset_D3200",
+   "value": 58.7962583843564
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "tau50_TypeI",
+   "value": 366.6666666666667
+  },
+  {
+   "cond": "orig k=0.005",
+   "metric": "tau50_TypeII",
+   "value": 1400.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D0",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D0",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D0",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D25",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D25",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D25",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D50",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D50",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D50",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D100",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D100",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D100",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D150",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D150",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D150",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D200",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D200",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D200",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D300",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D300",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D300",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D400",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D400",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D400",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D600",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D600",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D600",
+   "value": 1.4142135623730951
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D800",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D800",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D800",
+   "value": 1.4142135623730951
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D1200",
+   "value": 1.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D1200",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D1200",
+   "value": 7.0710678118654755
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D1600",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D1600",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D1600",
+   "value": 28.284271247461902
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D2400",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D2400",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D2400",
+   "value": 69.29646455628166
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succII_D3200",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "succI_D3200",
+   "value": 0.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "peak_offset_D3200",
+   "value": 69.29646455628166
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "tau50_TypeI",
+   "value": 500.0
+  },
+  {
+   "cond": "centre k=0.005",
+   "metric": "tau50_TypeII",
+   "value": 1400.0
+  },
+  {
+   "cond": "centre k=0.01",
+   "metric": "tau50_TypeI",
+   "value": 266.6666666666667
+  },
+  {
+   "cond": "centre k=0.01",
+   "metric": "tau50_TypeII",
+   "value": 1400.0
+  },
+  {
+   "cond": "centre k=0.02",
+   "metric": "tau50_TypeI",
+   "value": 166.66666666666666
+  },
+  {
+   "cond": "centre k=0.02",
+   "metric": "tau50_TypeII",
+   "value": 1400.0
+  }
+ ]
+}

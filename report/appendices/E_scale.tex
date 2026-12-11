@@ -1,0 +1,21 @@
+\section{Group size: $N=10$ vs.\ $N=30$}
+\label{app:scale}
+
+All \TIII\ experiments were also run with $N=10$; the code is identical apart from $N$. \Cref{tab:scale} compares the original single-seed runs. Every qualitative conclusion of \cref{sec:typeIII} holds at both sizes. Two quantitative differences stand out:
+\begin{itemize}
+  \item \textbf{D4.} At low conformity ($c=0.05$), the small group keeps the norm much less well.
+  \item \textbf{D5.} In the small group, relation erasure leaves some rank order intact under dominance. This is expected, since with fewer agents positional cues alone reconstruct part of the order more easily.
+\end{itemize}
+
+\begin{table}[h]
+\centering\small
+\caption{\TIII\ results for $N=10$ and $N=30$ (original notebook runs, one seed each).}
+\label{tab:scale}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Measure & $N=10$ & $N=30$ \\
+\midrule
+\csname @@input\endcsname data/scale_table.tex
+\bottomrule
+\end{tabular}
+\end{table}

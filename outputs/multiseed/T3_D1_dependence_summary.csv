@@ -1,0 +1,7 @@
+experiment,cond,metric,n,mean,sd,median,min,max,n_seeds,sem,ci95_lo,ci95_hi
+T3_D1_dependence,(a) social learning (Type II),goal_kept_group_present,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T3_D1_dependence,(a) social learning (Type II),goal_kept_group_absent,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T3_D1_dependence,(b) norm (Type III),goal_kept_group_present,20,1.0,0.0,1.0,1.0,1.0,20,0.0,1.0,1.0
+T3_D1_dependence,(b) norm (Type III),goal_kept_group_absent,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0
+T3_D1_dependence,(b) norm (Type III),newbie_norm_n,20,0.7957632237881563,2.9735795527492227e-13,0.7957632237882137,0.7957632237875923,0.7957632237885567,20,6.649126016450683e-14,0.7957632237880172,0.7957632237882954
+T3_D1_dependence,(b) norm (Type III),newbie_w_danger_max,20,0.0,0.0,0.0,0.0,0.0,20,0.0,0.0,0.0

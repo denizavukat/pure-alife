@@ -1,0 +1,34 @@
+\documentclass[11pt,a4paper]{article}
+\input{preamble}
+
+\title{MGCF Simulations: Project Report\\[4pt]
+\large Experiments testing the gradient types of the ERDAMG paper}
+\author{\AUTHOR}
+\date{\today}
+
+\begin{document}
+\maketitle
+\tableofcontents
+\clearpage
+
+\input{sections/01_summary}
+\clearpage
+\input{sections/02_setup}
+\input{sections/03_typeI}
+\input{sections/04_typeII}
+\input{sections/05_typeIII}
+\input{sections/06_issues}
+
+\clearpage
+\appendix
+\counterwithin{figure}{section}
+\counterwithin{table}{section}
+\input{appendices/A_model}
+\input{appendices/B_configs}
+\input{appendices/C_validation}
+\input{appendices/D_extra}
+\input{appendices/E_scale}
+\input{appendices/F_aware}
+\input{appendices/G_runs}
+
+\end{document}

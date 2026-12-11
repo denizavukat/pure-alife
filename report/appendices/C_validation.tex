@@ -1,0 +1,24 @@
+\section{Validation of the implementation}
+\label{app:validation}
+
+The checks below are about the code, not the framework. They establish that each level really is built from the one below and that no level has access to information it should not have. Values are from the original notebook runs.
+
+\begin{table}[h]
+\centering\small
+\caption{Implementation checks.}
+\label{tab:validation}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{4.2cm} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}p{3.4cm}@{}}
+\toprule
+Check & How & Result \\
+\midrule
+\TI\ decision uses only the current gradient & Cells with opposite histories (one sated, one starved) placed at the same 200 points, noise off (5b) & max $|\theta_A-\theta_B|=0$ \\
+\TII\ cells are memoryless & Organisms with and without learned food given identical inputs; compare $\mathbf{u}_i$, $a_i$ (8a) & max difference $=$ \res{T2-8a-parts-vs-whole/cell/max-output-diff} \\
+Hebbian rule integrates correctly & Simulated weight of one cell after 200 time units vs.\ closed-form solution of \cref{eq:hebb} & 0.6352 vs.\ 0.6353 \\
+\TII\ decision does not read the world & Inputs of the decision function checked: only $\bar{\mathbf{u}}$, the read-outs of $w$ at $\xhat$, and $h$ enter (notebook \S6.3) & confirmed \\
+Memory read-out is the sum of cell contributions & Decomposition of $\nabla M$ at a test point into per-cell terms & largest terms from cells nearest the food \\
+\TIII\ agent $=$ \TII\ organism & One agent in a society with the social layer off vs.\ a stand-alone organism with the same seed, 300 time units, compare $\mathbf{x}_o$, $w$, $E$ & max difference $=0$ (bit-identical) \\
+Aware-society bookkeeping & With no delay and no noise, every agent's known ranking equals the broadcast ranking & mean Kendall $\tau=1.000$ \\
+Multi-seed runner reproduces notebooks & \texttt{run\_multiseed.py} at seed 0 vs.\ saved notebook results & identical for 5c, 5d, 8a--8e, D1, D2, D3, D6; D4 seed 0 $=$ notebook seed 3; D5 differs slightly (agent-id offset, \cref{app:runs}) \\
+\bottomrule
+\end{tabularx}
+\end{table}

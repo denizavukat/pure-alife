@@ -1,0 +1,181 @@
+experiment,seed,cond,metric,value
+T2_8b_recall,0,Type II,success_rate,1.0
+T2_8b_recall,0,Type II,memory_error,1.1901040693975455
+T2_8b_recall,0,Type II,approach_when_sated,0.06269470906894714
+T2_8b_recall,0,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,0,"Type II, memory erased",memory_error,34.58410289292111
+T2_8b_recall,0,"Type II, memory erased",approach_when_sated,0.06269470906894714
+T2_8b_recall,0,Type I,success_rate,0.0
+T2_8b_recall,0,Type I,memory_error,34.93006786568566
+T2_8b_recall,0,Type I,approach_when_sated,-0.3659175236546721
+T2_8b_recall,1,Type II,success_rate,1.0
+T2_8b_recall,1,Type II,memory_error,1.272296954049822
+T2_8b_recall,1,Type II,approach_when_sated,-0.359273325941718
+T2_8b_recall,1,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,1,"Type II, memory erased",memory_error,34.763159536947974
+T2_8b_recall,1,"Type II, memory erased",approach_when_sated,-0.359273325941718
+T2_8b_recall,1,Type I,success_rate,0.0
+T2_8b_recall,1,Type I,memory_error,35.23521494556526
+T2_8b_recall,1,Type I,approach_when_sated,-0.5423375091369014
+T2_8b_recall,2,Type II,success_rate,1.0
+T2_8b_recall,2,Type II,memory_error,1.1295129481072599
+T2_8b_recall,2,Type II,approach_when_sated,-0.4192441700134628
+T2_8b_recall,2,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,2,"Type II, memory erased",memory_error,36.35436282247636
+T2_8b_recall,2,"Type II, memory erased",approach_when_sated,-0.4192441700134628
+T2_8b_recall,2,Type I,success_rate,0.0
+T2_8b_recall,2,Type I,memory_error,35.83533918296884
+T2_8b_recall,2,Type I,approach_when_sated,-0.26141376814221307
+T2_8b_recall,3,Type II,success_rate,1.0
+T2_8b_recall,3,Type II,memory_error,1.1839260171999948
+T2_8b_recall,3,Type II,approach_when_sated,0.14503253289386997
+T2_8b_recall,3,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,3,"Type II, memory erased",memory_error,35.11220117305041
+T2_8b_recall,3,"Type II, memory erased",approach_when_sated,0.14503253289386997
+T2_8b_recall,3,Type I,success_rate,0.0
+T2_8b_recall,3,Type I,memory_error,33.65540731154974
+T2_8b_recall,3,Type I,approach_when_sated,-0.07453382862265023
+T2_8b_recall,4,Type II,success_rate,1.0
+T2_8b_recall,4,Type II,memory_error,1.1794826119507416
+T2_8b_recall,4,Type II,approach_when_sated,-0.1320682216647322
+T2_8b_recall,4,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,4,"Type II, memory erased",memory_error,34.826395310319256
+T2_8b_recall,4,"Type II, memory erased",approach_when_sated,-0.1320682216647322
+T2_8b_recall,4,Type I,success_rate,0.0
+T2_8b_recall,4,Type I,memory_error,34.18067515999105
+T2_8b_recall,4,Type I,approach_when_sated,0.1752599140423845
+T2_8b_recall,5,Type II,success_rate,1.0
+T2_8b_recall,5,Type II,memory_error,1.0848204350299997
+T2_8b_recall,5,Type II,approach_when_sated,-0.4136256832894958
+T2_8b_recall,5,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,5,"Type II, memory erased",memory_error,35.848496681554494
+T2_8b_recall,5,"Type II, memory erased",approach_when_sated,-0.4136256832894958
+T2_8b_recall,5,Type I,success_rate,0.0
+T2_8b_recall,5,Type I,memory_error,35.10011885691128
+T2_8b_recall,5,Type I,approach_when_sated,-0.2331590708018414
+T2_8b_recall,6,Type II,success_rate,1.0
+T2_8b_recall,6,Type II,memory_error,1.3302657797600463
+T2_8b_recall,6,Type II,approach_when_sated,-0.47788954857379284
+T2_8b_recall,6,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,6,"Type II, memory erased",memory_error,34.7172364457594
+T2_8b_recall,6,"Type II, memory erased",approach_when_sated,-0.47788954857379284
+T2_8b_recall,6,Type I,success_rate,0.0
+T2_8b_recall,6,Type I,memory_error,34.57988372621494
+T2_8b_recall,6,Type I,approach_when_sated,-0.6540005942404106
+T2_8b_recall,7,Type II,success_rate,1.0
+T2_8b_recall,7,Type II,memory_error,1.2308325597417236
+T2_8b_recall,7,Type II,approach_when_sated,-0.8931842073256444
+T2_8b_recall,7,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,7,"Type II, memory erased",memory_error,34.98178101807308
+T2_8b_recall,7,"Type II, memory erased",approach_when_sated,-0.8931842073256444
+T2_8b_recall,7,Type I,success_rate,0.0
+T2_8b_recall,7,Type I,memory_error,35.56160933893375
+T2_8b_recall,7,Type I,approach_when_sated,-0.17794092178189702
+T2_8b_recall,8,Type II,success_rate,1.0
+T2_8b_recall,8,Type II,memory_error,1.2529721376316798
+T2_8b_recall,8,Type II,approach_when_sated,-0.23057502112506967
+T2_8b_recall,8,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,8,"Type II, memory erased",memory_error,35.47247504094874
+T2_8b_recall,8,"Type II, memory erased",approach_when_sated,-0.23057502112506967
+T2_8b_recall,8,Type I,success_rate,0.0
+T2_8b_recall,8,Type I,memory_error,35.797234261849795
+T2_8b_recall,8,Type I,approach_when_sated,-0.49317709101189333
+T2_8b_recall,9,Type II,success_rate,1.0
+T2_8b_recall,9,Type II,memory_error,1.1077369338111764
+T2_8b_recall,9,Type II,approach_when_sated,-0.25163717372855743
+T2_8b_recall,9,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,9,"Type II, memory erased",memory_error,35.19833219656704
+T2_8b_recall,9,"Type II, memory erased",approach_when_sated,-0.25163717372855743
+T2_8b_recall,9,Type I,success_rate,0.0
+T2_8b_recall,9,Type I,memory_error,34.544116566661266
+T2_8b_recall,9,Type I,approach_when_sated,-0.39586657775133727
+T2_8b_recall,10,Type II,success_rate,1.0
+T2_8b_recall,10,Type II,memory_error,1.2259971919143318
+T2_8b_recall,10,Type II,approach_when_sated,1.2047778907478217
+T2_8b_recall,10,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,10,"Type II, memory erased",memory_error,33.55955635222117
+T2_8b_recall,10,"Type II, memory erased",approach_when_sated,1.2047778907478217
+T2_8b_recall,10,Type I,success_rate,0.0
+T2_8b_recall,10,Type I,memory_error,34.20397315977995
+T2_8b_recall,10,Type I,approach_when_sated,-0.046126449565639493
+T2_8b_recall,11,Type II,success_rate,1.0
+T2_8b_recall,11,Type II,memory_error,1.2478670382625023
+T2_8b_recall,11,Type II,approach_when_sated,0.44713722527174804
+T2_8b_recall,11,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,11,"Type II, memory erased",memory_error,33.905281378428164
+T2_8b_recall,11,"Type II, memory erased",approach_when_sated,0.44713722527174804
+T2_8b_recall,11,Type I,success_rate,0.0
+T2_8b_recall,11,Type I,memory_error,32.924567737815174
+T2_8b_recall,11,Type I,approach_when_sated,0.3250921140657925
+T2_8b_recall,12,Type II,success_rate,1.0
+T2_8b_recall,12,Type II,memory_error,1.2244606575355355
+T2_8b_recall,12,Type II,approach_when_sated,-0.49949516005412375
+T2_8b_recall,12,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,12,"Type II, memory erased",memory_error,35.52343527701141
+T2_8b_recall,12,"Type II, memory erased",approach_when_sated,-0.49949516005412375
+T2_8b_recall,12,Type I,success_rate,0.0
+T2_8b_recall,12,Type I,memory_error,34.24554336940685
+T2_8b_recall,12,Type I,approach_when_sated,0.40206441990788466
+T2_8b_recall,13,Type II,success_rate,1.0
+T2_8b_recall,13,Type II,memory_error,1.2148257130791795
+T2_8b_recall,13,Type II,approach_when_sated,-0.16570037017231076
+T2_8b_recall,13,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,13,"Type II, memory erased",memory_error,34.96442063387846
+T2_8b_recall,13,"Type II, memory erased",approach_when_sated,-0.16570037017231076
+T2_8b_recall,13,Type I,success_rate,0.0
+T2_8b_recall,13,Type I,memory_error,35.55311389897384
+T2_8b_recall,13,Type I,approach_when_sated,-0.35951973234795265
+T2_8b_recall,14,Type II,success_rate,1.0
+T2_8b_recall,14,Type II,memory_error,1.1265408421249874
+T2_8b_recall,14,Type II,approach_when_sated,-0.24207061453472312
+T2_8b_recall,14,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,14,"Type II, memory erased",memory_error,35.29287123552412
+T2_8b_recall,14,"Type II, memory erased",approach_when_sated,-0.24207061453472312
+T2_8b_recall,14,Type I,success_rate,0.0
+T2_8b_recall,14,Type I,memory_error,34.455427491192296
+T2_8b_recall,14,Type I,approach_when_sated,-0.2632611976311101
+T2_8b_recall,15,Type II,success_rate,1.0
+T2_8b_recall,15,Type II,memory_error,1.2773882830485395
+T2_8b_recall,15,Type II,approach_when_sated,0.0870653455946333
+T2_8b_recall,15,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,15,"Type II, memory erased",memory_error,34.82091243556626
+T2_8b_recall,15,"Type II, memory erased",approach_when_sated,0.0870653455946333
+T2_8b_recall,15,Type I,success_rate,0.0
+T2_8b_recall,15,Type I,memory_error,34.128181728439735
+T2_8b_recall,15,Type I,approach_when_sated,0.16507221102705527
+T2_8b_recall,16,Type II,success_rate,1.0
+T2_8b_recall,16,Type II,memory_error,1.2197163460812679
+T2_8b_recall,16,Type II,approach_when_sated,-0.0676403256065794
+T2_8b_recall,16,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,16,"Type II, memory erased",memory_error,35.51693890326875
+T2_8b_recall,16,"Type II, memory erased",approach_when_sated,-0.0676403256065794
+T2_8b_recall,16,Type I,success_rate,0.0
+T2_8b_recall,16,Type I,memory_error,33.873181011236156
+T2_8b_recall,16,Type I,approach_when_sated,-0.03542239746181908
+T2_8b_recall,17,Type II,success_rate,1.0
+T2_8b_recall,17,Type II,memory_error,1.0310679349817684
+T2_8b_recall,17,Type II,approach_when_sated,-0.8579037970431904
+T2_8b_recall,17,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,17,"Type II, memory erased",memory_error,34.63991731723527
+T2_8b_recall,17,"Type II, memory erased",approach_when_sated,-0.8579037970431904
+T2_8b_recall,17,Type I,success_rate,0.0
+T2_8b_recall,17,Type I,memory_error,35.46620857317061
+T2_8b_recall,17,Type I,approach_when_sated,-0.5318870813500478
+T2_8b_recall,18,Type II,success_rate,1.0
+T2_8b_recall,18,Type II,memory_error,1.2396207908180745
+T2_8b_recall,18,Type II,approach_when_sated,-0.05623560646938053
+T2_8b_recall,18,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,18,"Type II, memory erased",memory_error,34.33548746004399
+T2_8b_recall,18,"Type II, memory erased",approach_when_sated,-0.05623560646938053
+T2_8b_recall,18,Type I,success_rate,0.0
+T2_8b_recall,18,Type I,memory_error,34.92844264337016
+T2_8b_recall,18,Type I,approach_when_sated,-0.1366174920716361
+T2_8b_recall,19,Type II,success_rate,1.0
+T2_8b_recall,19,Type II,memory_error,1.093079416814681
+T2_8b_recall,19,Type II,approach_when_sated,0.16689615869225527
+T2_8b_recall,19,"Type II, memory erased",success_rate,0.0
+T2_8b_recall,19,"Type II, memory erased",memory_error,35.24176225627234
+T2_8b_recall,19,"Type II, memory erased",approach_when_sated,0.16689615869225527
+T2_8b_recall,19,Type I,success_rate,0.0
+T2_8b_recall,19,Type I,memory_error,34.55980225082463
+T2_8b_recall,19,Type I,approach_when_sated,0.09484701787532313

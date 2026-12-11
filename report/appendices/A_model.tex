@@ -1,0 +1,55 @@
+\section{Model details}
+\label{app:model}
+
+All code is in \texttt{mgcf\_common.py} (world and \TI), \texttt{mgcf\_type2.py} (\TII) and \texttt{mgcf\_type3.py} (\TIII). The notebooks contain the same code with explanations. Time is continuous with step $dt=0.2$; space is a $100\times100$ grid with reflecting borders.
+
+\subsection{World}
+The odour field obeys $\partial_t C = D\nabla^2 C - kC + S(\mathbf{x},t)$ with zero-flux boundaries and is integrated with an explicit scheme. The stability condition $dt\le 1/(4D)$ holds for all runs. Each active food item contributes a Gaussian source of width $\sigma_{\mathrm{src}}=2$. Gradients are computed by central differences and interpolated bilinearly at continuous positions. A \emph{blackout} switches all sources off and sets $C\equiv0$ at once. Danger zones are discs that emit no odour.
+
+\subsection{\TI\ cell}
+Per step, a cell (1) reads $\mathbf{g}=\nabla C(\mathbf{x})$; (2) chooses $\theta=\arg\mathbf{g}+\sigma_\theta\xi$ if $\lVert\mathbf{g}\rVert\ge g_{\mathrm{th}}$, otherwise a uniformly random direction; (3) moves $v_0\,dt$ and reflects at the borders; and (4) updates its energy $E \leftarrow \min(E - m\,dt + \text{bite} - \delta\,dt\,\mathbb{1}_{\mathrm{danger}},\,2)$, dying when $E\le0$. A cell eats when it is within $r_{\mathrm{eat}}$ of an active source.
+
+\subsection{\TII\ organism}
+\paragraph{Body.} The 25 cells sit on a $5\times5$ grid with unit spacing ($\mathbf{r}_i$). Their preferred regions $\mathbf{c}_i$ form a $5\times5$ grid spanning $[-R,R]^2$ in the organism's own frame, with $R=45$, so that cell $i$ is ``about'' the part of space that matches its place on the body (topographic mapping, \cref{fig:app:topography}). The place-field width is $\sigma_p=0.6\times$ the grid spacing.
+
+\paragraph{Learning and decision.}
+\begin{equation}
+\dot w_i^{\mathrm{food}} = \eta_f\, a_i\, I_{\mathrm{eat}}\,(1-w_i^{\mathrm{food}}) - \lambda_w w_i^{\mathrm{food}}
+\label{eq:hebb}
+\end{equation}
+(and likewise for danger with $I_{\mathrm{harm}}$), with $a_i=\exp(-\lVert\xhat-\mathbf{c}_i\rVert^2/2\sigma_p^2)$ and the map $M(\xhat)=\sum_i w_i a_i(\xhat)$. The motor decision is
+\begin{equation}
+\mathbf{d} = h\bigl(\alpha\,\bar{\mathbf{u}} + \gamma\,\nabla M^{\mathrm{food}}\bigr) - \kappa\,\nabla M^{\mathrm{danger}} + (1-h)\,\varepsilon\,\boldsymbol{\zeta},\qquad \theta=\arg\mathbf{d}+\sigma_\theta\xi.
+\label{eq:decide}
+\end{equation}
+
+\paragraph{One step.}
+\begin{enumerate}
+  \item Each cell smells at its own world location: $\mathbf{u}_i=\mathbf{g}/\lVert\mathbf{g}\rVert$ if the gradient is above threshold, otherwise $\mathbf{0}$. The organism averages these, $\bar{\mathbf{u}}=\frac1{25}\sum_i\mathbf{u}_i$.
+  \item Each cell responds to the position estimate with $a_i(\xhat)$. The memory read-outs are $M^{\mathrm{food}}=\sum_i w^{\mathrm{food}}_i a_i$ and $\nabla M^{\mathrm{food}}=\sum_i w_i^{\mathrm{food}}\nabla_{\xhat}a_i$, and likewise for danger. Gradients with norm below $m_{\mathrm{th}}$ are treated as unreadable and set to zero.
+  \item The decision follows \cref{eq:decide}; $\boldsymbol\zeta$ is a random unit vector (exploration when sated).
+  \item The organism moves, then updates $\xhat$ from its own displacement plus noise $\sigma_\pi$.
+  \item It eats or is harmed, and its energy is updated.
+  \item The weights are learned with \cref{eq:hebb}. The cell--cell matrix is updated by $\dot W_{ij}=\eta_c a_ia_j-\lambda_c W_{ij}$; it is recorded but not used by the decision (\cref{fig:app:wcc}, \cref{app:extra}).
+\end{enumerate}
+
+\paragraph{Information constraint.} The decision rule never reads the organism's true position $\mathbf{x}_o$ or the size of the world. All world knowledge enters through $\mathbf{u}_i$ (the odour at the cell's location), $I_{\mathrm{eat}}$ and $I_{\mathrm{harm}}$. This is verified in \cref{app:validation}.
+
+\paragraph{Experimenter controls.} A few controls are not part of the organism's own dynamics: \texttt{h\_clamp} fixes hunger; \texttt{forced\_target} walks the organism to a point during a teaching phase; \texttt{transport} moves it, and the organism ``feels'' the move, so that $\xhat$ shifts by the same amount.
+
+\subsection{\TIII\ social shell}
+\paragraph{Encounters.} Every pair closer than $r_{\mathrm{enc}}$ meets at most once per cooldown period. Agents see others within $r_{\mathrm{perc}}$.
+\paragraph{Dominance contest.} $P(i\text{ wins})=\sigma\bigl((D_{ij}-D_{ji})/T_c\bigr)$. The winner updates $D_{wl}\leftarrow D_{wl}+\eta_D(1-D_{wl})$, the reverse relation shrinks by $D_{lw}\leftarrow (1-\eta_D)D_{lw}$, and the loser is pushed 3 units away.
+\paragraph{Prestige.} On delivery at the nest, every witness $j$ within $r_{\mathrm{perc}}$ updates $P_{ij}\leftarrow P_{ij}+\eta_P(1-P_{ij})$.
+\paragraph{Social drive.} The term added to \cref{eq:decide} is
+\[
+\mathbf{d}_{\mathrm{soc}} =
+\underbrace{\bigl[(b_0+\beta G^+)(1-h)\,\mathbb{1}_{\mathrm{prest}} + \kappa_{\mathrm{col}}\,\chi\bigr]\,\hat{\mathbf{v}}_{\mathrm{task}}}_{\text{contribute}}
++ \underbrace{\beta G^+\,\hat{\mathbf{v}}_{\mathrm{other}}\,\mathbb{1}_{\mathrm{dom}}}_{\text{challenge}}
++ \mathbf{n}_{\mathrm{push}},
+\]
+where $\hat{\mathbf{v}}_{\mathrm{task}}$ points to the nest ($-\xhat$) when carrying and along the agent's own food gradient ($\alpha\bar{\mathbf{u}}+\gamma\nabla M^{\mathrm{food}}$) otherwise; $\chi$ is the colony-deficit signal the agent carries; and $\hat{\mathbf{v}}_{\mathrm{other}}$ points to the nearest visible agent.
+\paragraph{Norm.} $\dot n_i = \eta_n I_{\mathrm{harm}} - \lambda_n n_i$, capped at 1. On encounter, $n_i \leftarrow n_i + c_i(n_j-n_i)$ with $c_i=c$ if $j$ is older and $c\cdot c_{\mathrm{up}}$ otherwise. Within $\text{zone radius}+6$ of the zone, the push is $\kappa_s\langle n_j\rangle_{j\,\mathrm{visible}}$ directed away from the zone centre. An agent seen inside the zone by $j$ with $n_j>0.05$ loses prestige: $P_{ij}\leftarrow\max(0,P_{ij}-\eta_s n_j)$.
+\paragraph{Generations.} With a finite lifespan, initial ages are spread uniformly. A newborn appears at the nest with empty weights, $n=0$, and its row and column of $D$, $P$ reset.
+\paragraph{Measures.} Status $s_i=\sum_j(D_{ij}+P_{ij})$. Rank stability: Kendall's $\tau$ between rankings. Hierarchy linearity: Landau's $h$ computed from the pairwise dominance relation. Triad transitivity: the fraction of fully known triads that are transitive.
+

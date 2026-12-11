@@ -1,0 +1,22 @@
+{
+ "experiment": "T2_8a_parts_vs_whole",
+ "seed": 1,
+ "seconds": 0.16460394859313965,
+ "rows": [
+  {
+   "cond": "cell",
+   "metric": "max_output_diff",
+   "value": 0.0
+  },
+  {
+   "cond": "organism",
+   "metric": "mean_heading_diff_deg",
+   "value": 78.10640563263568
+  },
+  {
+   "cond": "organism",
+   "metric": "frac_points_diff_gt_1deg",
+   "value": 0.975
+  }
+ ]
+}
